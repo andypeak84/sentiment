@@ -1,6 +1,6 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1795906108,
+  "generated_ts": 1795923946,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
@@ -20,9 +20,51 @@
     }
   },
   "scorers_24h": {
-    "rules": 17
+    "rules": 20
   },
   "headlines": [
+    {
+      "title": "Zelenskyy rejects Trump\u2019s deal that \u2018makes Ukraine pay for war\u2019",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1795921428.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.368942
+    },
+    {
+      "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1795910447.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.25937
+    },
+    {
+      "title": "Iran warns Iraq against becoming Trump\u2019s \u2018instrument\u2019 amid border crackdown",
+      "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1795910267.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.257876
+    },
     {
       "title": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
       "url": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
@@ -35,7 +77,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.591366
+      "base_w": 0.333622
     },
     {
       "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
@@ -49,7 +91,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.511783
+      "base_w": 0.288725
     },
     {
       "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
@@ -63,7 +105,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.23227
+      "base_w": 0.131036
     },
     {
       "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
@@ -77,7 +119,7 @@
       "driver": "energy",
       "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.231943
+      "base_w": 0.130852
     },
     {
       "title": "AI data center boom strains construction labor across the U.S.",
@@ -91,7 +133,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.216897
+      "base_w": 0.122364
     },
     {
       "title": "Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up\u00a0now",
@@ -105,7 +147,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.21533
+      "base_w": 0.12148
     },
     {
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
@@ -119,7 +161,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.17278
+      "base_w": 0.097475
     },
     {
       "title": "Putin unveils new nuclear submarine",
@@ -133,7 +175,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.137229
+      "base_w": 0.077419
     },
     {
       "title": "Court rejects Argentina\u2019s request to stop UK oil activity near Falklands",
@@ -147,7 +189,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.135015
+      "base_w": 0.076169
     },
     {
       "title": "Argentina fails to block oil drilling off Falkland Islands",
@@ -161,7 +203,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.235262
+      "base_w": 0.132724
     },
     {
       "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
@@ -175,7 +217,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.128048
+      "base_w": 0.072239
     },
     {
       "title": "US oligarchs enriched by \u2018transactional\u2019 Trump face fierce scrutiny in new Congress",
@@ -189,7 +231,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.201089
+      "base_w": 0.113445
     },
     {
       "title": "Under the influence: how creator marketing upended advertising",
@@ -203,7 +245,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.179138
+      "base_w": 0.101062
     },
     {
       "title": "Why is Trump backing Iraq\u2019s anti-smuggling campaign?",
@@ -217,7 +259,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.097008
+      "base_w": 0.054727
     },
     {
       "title": "Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst",
@@ -231,7 +273,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.112839
+      "base_w": 0.063659
     },
     {
       "title": "Trump\u2019s tariffs have become America\u2019s new normal",
@@ -245,7 +287,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.064077
+      "base_w": 0.03615
     },
     {
       "title": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
@@ -259,10 +301,10 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.089549
+      "base_w": 0.05052
     }
   ],
-  "neutral_stories_24h": 16,
+  "neutral_stories_24h": 19,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,

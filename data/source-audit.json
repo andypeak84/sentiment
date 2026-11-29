@@ -1,5 +1,5 @@
 {
-  "generated_ts": 1795906108,
+  "generated_ts": 1795923946,
   "window_hours": 72,
   "note": "Report only. Nothing is removed or re-weighted by this file; the owner decides which sites to drop.",
   "thresholds": {
@@ -10,9 +10,9 @@
   },
   "sources": {
     "Al Jazeera": {
-      "stories": 28,
+      "stories": 29,
       "directional": 4,
-      "kept": 27,
+      "kept": 28,
       "absorbed": 1,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
@@ -23,9 +23,9 @@
       "cross_conflict_rate": null
     },
     "CNBC World Markets": {
-      "stories": 25,
+      "stories": 23,
       "directional": 2,
-      "kept": 23,
+      "kept": 21,
       "absorbed": 2,
       "weight_share_24h": 1.0,
       "self_conflicts": 0,
