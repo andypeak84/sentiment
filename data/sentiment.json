@@ -1,22 +1,22 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1795993735,
+  "generated_ts": 1796012160,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
-      "score": 1.0,
-      "label": "strongly bullish",
-      "articles": 1
+      "score": -0.174,
+      "label": "mildly bearish",
+      "articles": 2
     },
     "6h": {
-      "score": 1.0,
-      "label": "strongly bullish",
-      "articles": 1
+      "score": -0.174,
+      "label": "mildly bearish",
+      "articles": 2
     },
     "24h": {
-      "score": 0.54,
-      "label": "strongly bullish",
-      "articles": 2
+      "score": -0.223,
+      "label": "mildly bearish",
+      "articles": 3
     }
   },
   "scorers_24h": {
@@ -24,20 +24,64 @@
   },
   "headlines": [
     {
-      "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump\u2019s Washington",
-      "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+      "title": "Trump, Meloni hail S\u00e1nchez defeat as Spain's conservative party wins election",
+      "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
       "title_withheld": false,
       "source": "CNBC World Markets",
       "also_reported_by": [
         "Al Jazeera"
       ],
-      "published_ts": 1795991205.0,
+      "published_ts": 1796011920.0,
       "direction": 1,
       "confidence": 0.45,
       "driver": "politics",
       "reason": "US political uncertainty: negative for that currency, bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.553201
+      "base_w": 0.595386
+    },
+    {
+      "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1796011796.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "inflation",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.494185
+    },
+    {
+      "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Business",
+      "also_reported_by": [],
+      "published_ts": 1796011796.0,
+      "direction": -1,
+      "confidence": 0.55,
+      "driver": "energy",
+      "reason": "UK gas or energy prices rising, a rise of unstated size (owner ruling): negative for the pound, bearish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.691858
+    },
+    {
+      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [
+        "CNBC Economy"
+      ],
+      "published_ts": 1796009194.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "inflation",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.545516
     },
     {
       "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
@@ -51,7 +95,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.409967
+      "base_w": 0.22697
     },
     {
       "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
@@ -65,7 +109,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.424473
+      "base_w": 0.235001
     },
     {
       "title": "The Guardian view on pharmacy closures in England: jeopardising plans for a neighbourhood health service | Editorial",
@@ -79,7 +123,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.364656
+      "base_w": 0.201885
     },
     {
       "title": "\u2018Big bang\u2019 reform of UK electricity prices needed to revive industry, firms say",
@@ -93,7 +137,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.243363
+      "base_w": 0.134733
     },
     {
       "title": "Iran\u2019s currency hits grim new milestone of 3 million rials to the dollar",
@@ -107,7 +151,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.13508
+      "base_w": 0.074784
     },
     {
       "title": "The Jensen Huang saga shows how Trump\u2019s crony capitalism endangers America | Robert Reich",
@@ -121,7 +165,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.216805
+      "base_w": 0.12003
     },
     {
       "title": "The AI trade is faltering. Analysts like these stocks that don't depend on the technology",
@@ -135,7 +179,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.172883
+      "base_w": 0.095713
     },
     {
       "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
@@ -149,7 +193,7 @@
       "driver": "growth",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.167439
+      "base_w": 0.092699
     },
     {
       "title": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling the Russian president a 'friend'",
@@ -163,7 +207,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.157383
+      "base_w": 0.087132
     },
     {
       "title": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
@@ -177,7 +221,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.181104
+      "base_w": 0.100264
     },
     {
       "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
@@ -191,7 +235,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.177087
+      "base_w": 0.09804
     },
     {
       "title": "Trump\u2019s Nvidia intervention shows disdain for voters\u2019 corruption concerns",
@@ -205,7 +249,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.172051
+      "base_w": 0.095252
     },
     {
       "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
@@ -219,7 +263,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.096539
+      "base_w": 0.053447
     },
     {
       "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
@@ -233,7 +277,7 @@
       "driver": "energy",
       "reason": "UK gas or energy prices rising, a rise of unstated size (owner ruling): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.135049
+      "base_w": 0.074767
     },
     {
       "title": "Lego octopus believed to be from cargo spill 29 years ago found on beach",
@@ -247,7 +291,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.080981
+      "base_w": 0.044833
     },
     {
       "title": "\u2018You\u2019re constantly on alert\u2019: keeping Ukraine\u2019s trains running under threat of drone attacks",
@@ -261,52 +305,10 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.096554
-    },
-    {
-      "title": "Zelenskyy rejects Trump\u2019s deal that \u2018makes Ukraine pay for war\u2019",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1795921428.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.039295
-    },
-    {
-      "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1795910447.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.027625
-    },
-    {
-      "title": "Iran warns Iraq against becoming Trump\u2019s \u2018instrument\u2019 amid border crackdown",
-      "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1795910267.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.027466
+      "base_w": 0.053455
     }
   ],
-  "neutral_stories_24h": 18,
+  "neutral_stories_24h": 17,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
