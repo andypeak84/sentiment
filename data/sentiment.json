@@ -1,28 +1,258 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1796057798,
+  "generated_ts": 1796111040,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
       "score": 0.0,
       "label": "neutral",
-      "articles": 0
+      "articles": 1
     },
     "6h": {
-      "score": -0.813,
+      "score": -0.424,
       "label": "strongly bearish",
-      "articles": 3
+      "articles": 2
     },
     "24h": {
-      "score": -0.602,
+      "score": -0.612,
       "label": "strongly bearish",
       "articles": 7
     }
   },
   "scorers_24h": {
-    "rules": 34
+    "rules": 41
   },
   "headlines": [
+    {
+      "title": "UK annual house price growth stalls in November as higher living costs and mortgage rates bite \u2013 business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796110496.0,
+      "direction": 0,
+      "confidence": 0.3,
+      "driver": "housing",
+      "reason": "House prices (owner ruling): not a currency driver, neutral for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.687865
+    },
+    {
+      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [
+        "BBC Business"
+      ],
+      "published_ts": 1796110056.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.484444
+    },
+    {
+      "title": "Thames Water creditors put forward \u00a310bn \u2018final\u2019 rescue offer",
+      "url": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796109255.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.66101
+    },
+    {
+      "title": "Christmas gift campaign to also give out blankets",
+      "url": "https://www.bbc.co.uk/news/articles/c6d014yp5mjko?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Business",
+      "also_reported_by": [],
+      "published_ts": 1796105140.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.579241
+    },
+    {
+      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+      "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [
+        "CNBC Economy"
+      ],
+      "published_ts": 1796101674.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.44423
+    },
+    {
+      "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+      "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1796099627.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "inflation",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.346656
+    },
+    {
+      "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+      "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796096828.0,
+      "direction": -1,
+      "confidence": 0.6,
+      "driver": "energy",
+      "reason": "Middle East oil disruption (owner: generally negative for the pound): negative for the pound, bearish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.253501
+    },
+    {
+      "title": "Will big AI regret its big Maga bet? \u2013 podcast",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/01/will-big-ai-regret-its-big-maga-bet-podcast",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796094011.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.405284
+    },
+    {
+      "title": "Estonia shuts its border with Russia",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796091815.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.215832
+    },
+    {
+      "title": "US issues rare warning over risks of doing business in China",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [
+        "BBC Business"
+      ],
+      "published_ts": 1796090103.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.255368
+    },
+    {
+      "title": "U.S. judge delays execution of Fort Hood shooter Nidal Hasan",
+      "url": "https://www.cnbc.com/2026/11/30/us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1796077831.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "rates",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.20669
+    },
+    {
+      "title": "US warns of \u2018significant deterioration in China\u2019s investment climate\u2019",
+      "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796076616.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.132524
+    },
+    {
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1796076204.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "politics",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.163479
+    },
+    {
+      "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+      "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1796076035.0,
+      "direction": -1,
+      "confidence": 0.55,
+      "driver": "politics",
+      "reason": "US news reads strong, which is bearish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.195114
+    },
+    {
+      "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796073837.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.21213
+    },
+    {
+      "title": "US judge rules pro-Palestinian scholar Badar Khan Suri can be deported",
+      "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796071895.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.113894
+    },
     {
       "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
       "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
@@ -35,7 +265,21 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.592767
+      "base_w": 0.107368
+    },
+    {
+      "title": "Trump family\u2019s crypto venture under pressure after main token loses over half its value",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-family-crypto-venture-token-value",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796057358.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.125009
     },
     {
       "title": "Rosebank will only earn pocket money for the UK. Burnham must ask himself: is it really worth the backlash? | Polly Toynbee",
@@ -49,7 +293,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.660692
+      "base_w": 0.119671
     },
     {
       "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
@@ -63,7 +307,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.504749
+      "base_w": 0.091425
     },
     {
       "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
@@ -77,7 +321,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.408676
+      "base_w": 0.074023
     },
     {
       "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
@@ -91,7 +335,7 @@
       "driver": "energy",
       "reason": "UK gas or energy prices rising, a rise of unstated size (owner ruling): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.572147
+      "base_w": 0.103633
     },
     {
       "title": "Scottish Mortgage manager warns over \u2018fraudulent\u2019 claims it is in liquidation",
@@ -105,7 +349,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.546345
+      "base_w": 0.098959
     },
     {
       "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
@@ -119,7 +363,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.461863
+      "base_w": 0.083657
     },
     {
       "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
@@ -133,7 +377,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.376023
+      "base_w": 0.068109
     },
     {
       "title": "Targa to buy Kinetik in $13.3 billion deal to expand Permian gas footprint",
@@ -147,7 +391,7 @@
       "driver": "energy",
       "reason": "Could not tell whether this is UK or US news.",
       "in_24h": true,
-      "base_w": 0.4177
+      "base_w": 0.075658
     },
     {
       "title": "Vistry shares plunge as housebuilder seeks \u00a3500m cash injection",
@@ -161,7 +405,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.421573
+      "base_w": 0.076359
     },
     {
       "title": "Chancellor to write to households advising them to fix energy bill tariffs",
@@ -175,7 +419,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.419967
+      "base_w": 0.076068
     },
     {
       "title": "S\u00e1nchez's defeat puts Spain on course for a rightward shift \u2014 and a reset with Trump",
@@ -189,7 +433,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.353867
+      "base_w": 0.064096
     },
     {
       "title": "Iraq considers suspending OPEC membership amid capacity clash: Reuters",
@@ -203,7 +447,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.350668
+      "base_w": 0.063516
     },
     {
       "title": "\u2018Almost impossible to escape\u2019: how Amazon won millions of customers \u2013 then ensnared them",
@@ -217,7 +461,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.396078
+      "base_w": 0.071741
     },
     {
       "title": "Trump to Gaza: How will Spain\u2019s right-wing win change its foreign policy?",
@@ -231,7 +475,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.216846
+      "base_w": 0.039277
     },
     {
       "title": "India\u2019s economy expands 7.9%, making room for a central bank rate hike",
@@ -245,7 +489,7 @@
       "driver": "rates",
       "reason": "Could not tell whether this is UK or US news.",
       "in_24h": true,
-      "base_w": 0.305764
+      "base_w": 0.055383
     },
     {
       "title": "A simple way Democrats can ease energy prices \u2013 and fight the climate crisis | Aaron Regunberg",
@@ -259,7 +503,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.352933
+      "base_w": 0.063927
     },
     {
       "title": "Nvidia\u2019s Jensen Huang to face House questioning after affair with alleged Chinese spy",
@@ -273,7 +517,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.352922
+      "base_w": 0.063925
     },
     {
       "title": "Trump allies are battling over an \u2018extinction-level event\u2019 for U.S. hemp industry",
@@ -287,7 +531,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.301952
+      "base_w": 0.054692
     },
     {
       "title": "Office for Budget Responsibility appoints two new non-executive members",
@@ -301,7 +545,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.503237
+      "base_w": 0.091151
     },
     {
       "title": "Should I fix my energy bill? Four things to consider as prices soar",
@@ -317,7 +561,7 @@
       "driver": "energy",
       "reason": "Energy prices rising or supply tightening: negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.321994
+      "base_w": 0.058323
     },
     {
       "title": "Bank of England statement: Bank Sepah International Plc",
@@ -331,7 +575,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.42317
+      "base_w": 0.076648
     },
     {
       "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
@@ -345,7 +589,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.204732
+      "base_w": 0.037083
     },
     {
       "title": "US finance giants to back new British Defence Finance Charter",
@@ -359,154 +603,10 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.27585
-    },
-    {
-      "title": "British Gas told me I must pay \u00a3920 a month bill",
-      "url": "https://www.theguardian.com/money/2026/nov/30/british-gas-told-me-i-must-pay-920-a-month-bill",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1796022031.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "energy",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.222134
-    },
-    {
-      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-      "title_withheld": false,
-      "source": "CNBC Economy",
-      "also_reported_by": [],
-      "published_ts": 1796020994.0,
-      "direction": 0,
-      "confidence": 0.1,
-      "driver": "inflation",
-      "reason": "Could not tell whether this is UK or US news.",
-      "in_24h": true,
-      "base_w": 0.184169
-    },
-    {
-      "title": "UK house prices forecast to hit 25-year low relative to incomes",
-      "url": "https://www.theguardian.com/money/2026/nov/30/uk-house-prices-forecast-to-hit-25-year-low-relative-to-incomes",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1796018430.0,
-      "direction": 0,
-      "confidence": 0.3,
-      "driver": "housing",
-      "reason": "House prices (owner ruling): not a currency driver, neutral for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.197893
-    },
-    {
-      "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it \u2018dead\u2019 last year",
-      "url": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1796015488.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "growth",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.154341
-    },
-    {
-      "title": "Trump, Meloni hail S\u00e1nchez defeat as Spain's conservative party wins election",
-      "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [
-        "Al Jazeera"
-      ],
-      "published_ts": 1796011920.0,
-      "direction": 1,
-      "confidence": 0.45,
-      "driver": "politics",
-      "reason": "US political uncertainty: negative for that currency, bullish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.137644
-    },
-    {
-      "title": "Chancellor to advise households to fix energy prices ahead of January increase",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1796011796.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "inflation",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.114248
-    },
-    {
-      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
-      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [
-        "CNBC Economy"
-      ],
-      "published_ts": 1796009194.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "inflation",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.126114
-    },
-    {
-      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1795987549.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "energy",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.052472
-    },
-    {
-      "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
-      "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1795982951.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "energy",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.054328
-    },
-    {
-      "title": "The Guardian view on pharmacy closures in England: jeopardising plans for a neighbourhood health service | Editorial",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-pharmacy-closures-in-england-jeopardising-plans-for-a-neighbourhood-health-service",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1795973414.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.046673
+      "base_w": 0.049965
     }
   ],
-  "neutral_stories_24h": 31,
+  "neutral_stories_24h": 37,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
