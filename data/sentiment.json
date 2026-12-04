@@ -1,28 +1,344 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1796304493,
+  "generated_ts": 1796375441,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
-      "score": -1.0,
-      "label": "strongly bearish",
-      "articles": 1
+      "score": 0.0,
+      "label": "neutral",
+      "articles": 0
     },
     "6h": {
-      "score": -1.0,
+      "score": -0.812,
       "label": "strongly bearish",
       "articles": 2
     },
     "24h": {
-      "score": -0.831,
-      "label": "strongly bearish",
-      "articles": 4
+      "score": -0.314,
+      "label": "mildly bearish",
+      "articles": 6
     }
   },
   "scorers_24h": {
-    "rules": 25
+    "rules": 36
   },
   "headlines": [
+    {
+      "title": "Stocks hit as OpenAI \u2018missing revenue targets\u2019, and encryption fears hurt bitcoin \u2013 business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796374158.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.671745
+    },
+    {
+      "title": "US 'concerned' by proposals to extend BBC licence fee to streaming users",
+      "url": "https://news.sky.com/story/us-concerned-by-proposals-to-extend-bbc-licence-fee-to-streaming-users-13619827",
+      "title_withheld": false,
+      "source": "Sky News Business",
+      "also_reported_by": [],
+      "published_ts": 1796369400.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.576626
+    },
+    {
+      "title": "The chancellor wants us all to fix our energy bills. But what\u2019s the best deal for you?",
+      "url": "https://www.theguardian.com/money/2026/dec/04/the-chancellor-wants-us-all-to-fix-our-energy-bills-but-whats-the-best-deal-for-you",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796367638.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "politics",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.544927
+    },
+    {
+      "title": "Trump seems more than willing to hand control to the Huang gang",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796367637.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.544909
+    },
+    {
+      "title": "Who are the winners and losers from the Scottish Budget?",
+      "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [
+        "BBC Business"
+      ],
+      "published_ts": 1796365560.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "politics",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.364124
+    },
+    {
+      "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [
+        "CNBC Economy"
+      ],
+      "published_ts": 1796364217.0,
+      "direction": 0,
+      "confidence": 0.1,
+      "driver": "inflation",
+      "reason": "Could not tell whether this is UK or US news.",
+      "in_24h": true,
+      "base_w": 0.418518
+    },
+    {
+      "title": "With or without Rosebank, the UK needs to let the dream of being an oil nation go | Andy Beckett",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/04/rosebank-oil-nation-uk-economy-north-sea",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796364037.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "energy",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.485459
+    },
+    {
+      "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+      "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796361765.0,
+      "direction": -1,
+      "confidence": 0.7,
+      "driver": "energy",
+      "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.257899
+    },
+    {
+      "title": "Cop31 host Turkey leads push to sink shipping carbon levy",
+      "url": "https://www.theguardian.com/environment/2026/dec/04/turkey-global-shipping-carbon-levy",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796360436.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "inflation",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.432481
+    },
+    {
+      "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
+      "url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1796360256.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.368563
+    },
+    {
+      "title": "US State Department\u2019s top lawyer Brock Dahl resigns amid wave of exits",
+      "url": "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796350896.0,
+      "direction": 1,
+      "confidence": 0.45,
+      "driver": "politics",
+      "reason": "US political uncertainty: negative for that currency, bullish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.181959
+    },
+    {
+      "title": "Trump issues 63 pardons and commutations, White House says",
+      "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796347359.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.162435
+    },
+    {
+      "title": "The Papers: David Jason says he is 'not a sexual predator' and Trump on 'Netflix tax'",
+      "url": "https://www.bbc.co.uk/news/articles/crn4k2w03pp5o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1796344594.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.185804
+    },
+    {
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [
+        "CNBC Economy"
+      ],
+      "published_ts": 1796338201.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.18161
+    },
+    {
+      "title": "\u2018You sold out your country\u2019: Six takeaways from the Nvidia CEO\u2019s Senate hearing",
+      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1796335689.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.167545
+    },
+    {
+      "title": "The six biggest moments from Jensen Huang\u2019s grilling in Congress",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796333326.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.181195
+    },
+    {
+      "title": "The big November jobs report will be released Friday. Here's what to expect",
+      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [
+        "CNBC Economy"
+      ],
+      "published_ts": 1796333290.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "jobs",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.155131
+    },
+    {
+      "title": "Weekly quiz: Who gave Trump a rug with his face woven into it?",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy48g38gvdo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1796325481.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.10062
+    },
+    {
+      "title": "Scottish Budget 2027-28: What could you be paying in tax?",
+      "url": "https://www.bbc.co.uk/news/articles/cw9876neegg6o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Business",
+      "also_reported_by": [],
+      "published_ts": 1796324854.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "politics",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.138062
+    },
+    {
+      "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1796323697.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.095022
+    },
+    {
+      "title": "'There's nothing tangible in this Budget - it's performative empathy'",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Business",
+      "also_reported_by": [],
+      "published_ts": 1796320836.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "politics",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.121361
+    },
+    {
+      "title": "Drilling down into the grounds for Rosebank oilfield | Letters",
+      "url": "https://www.theguardian.com/environment/2026/dec/03/drilling-down-into-the-grounds-for-rosebank-oilfield",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796319256.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.115361
+    },
     {
       "title": "Boss of Great Britain\u2019s grid operator resigns amid concern over power blackouts",
       "url": "https://www.theguardian.com/business/2026/dec/03/neso-grid-operator-fintan-slye-resigns-concern-power-blackouts",
@@ -35,7 +351,7 @@
       "driver": "politics",
       "reason": "UK political uncertainty: negative for that currency, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.688425
+      "base_w": 0.070645
     },
     {
       "title": "UK minister says \u2018nobody is underestimating\u2019 cyber threat after US tech giants urge switch to advanced encryption \u2013 business live",
@@ -49,7 +365,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.688403
+      "base_w": 0.070642
     },
     {
       "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
@@ -63,7 +379,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.574145
+      "base_w": 0.058918
     },
     {
       "title": "Vinted \u2018in talks to double valuation to \u20ac16bn\u2019 as secondhand sales boom",
@@ -77,7 +393,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.642055
+      "base_w": 0.065886
     },
     {
       "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
@@ -91,7 +407,23 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.442392
+      "base_w": 0.045397
+    },
+    {
+      "title": "Sure, the Greens would win seats if Labour approves Rosebank. But the climate vandals would win too | Zack Polanski",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/03/greens-win-seats-labour-rosebank-climate-vandals",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [
+        "Al Jazeera"
+      ],
+      "published_ts": 1796299250.0,
+      "direction": 1,
+      "confidence": 0.5,
+      "driver": "energy",
+      "reason": "UK developing its own gas/oil (owner ruling): easing energy supply, positive for the pound, bullish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.060708
     },
     {
       "title": "Trump\u2019s cyber chief pick bought Oracle shares before announcing $7bn deal",
@@ -105,7 +437,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.331136
+      "base_w": 0.033981
     },
     {
       "title": "London Green council to propose 30% council tax rise amid \u00a3150m shortfall",
@@ -119,7 +451,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.527029
+      "base_w": 0.054083
     },
     {
       "title": "Arm CEO \u2018negotiates hundreds of millions in pay\u2019 after rejecting Nvidia approach",
@@ -133,7 +465,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.520407
+      "base_w": 0.053403
     },
     {
       "title": "Thames Water reports rise in serious pollution at sewage works as heatwaves hit profits",
@@ -147,7 +479,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.481307
+      "base_w": 0.049391
     },
     {
       "title": "Betfred to cut head office jobs after gambling tax hikes",
@@ -161,7 +493,7 @@
       "driver": "jobs",
       "reason": "Job cuts blamed on tax rises (owner ruling): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.468792
+      "base_w": 0.048106
     },
     {
       "title": "Business insights and impact on the UK economy: 3 December 2026",
@@ -175,7 +507,7 @@
       "driver": "growth",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.632115
+      "base_w": 0.064866
     },
     {
       "title": "Effects of taxes and benefits on UK household income: financial year ending 2025",
@@ -189,7 +521,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.632115
+      "base_w": 0.064866
     },
     {
       "title": "Experiences of NHS healthcare services in England: 03 December 2026",
@@ -203,178 +535,10 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.632115
-    },
-    {
-      "title": "Is the US economy too dependent on AI?",
-      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/3/is-the-us-economy-too-dependent-on-ai?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1796286827.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "growth",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.226907
-    },
-    {
-      "title": "Heavyweight great Louis given posthumous pardon by Trump",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1796284637.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.264385
-    },
-    {
-      "title": "'I'm on a low income - this economy's like a bin fire'",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Business",
-      "also_reported_by": [],
-      "published_ts": 1796279950.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "growth",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.318452
-    },
-    {
-      "title": "Five things that could shape this year's Scottish Budget",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly5z0xnz58o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1796279507.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "politics",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.224255
-    },
-    {
-      "title": "UK petrol prices fall by record 16p a litre in November",
-      "url": "https://www.theguardian.com/money/2026/dec/03/uk-petrol-prices-fall-by-record-16p-a-litre-in-november",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1796277642.0,
-      "direction": -1,
-      "confidence": 0.55,
-      "driver": "inflation",
-      "reason": "UK news reads weak, which is bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.295719
-    },
-    {
-      "title": "She bought her dream home \u2013 then found out it\u2019s falling off a cliff. Should she have been allowed to buy it?",
-      "url": "https://www.theguardian.com/environment/2026/dec/03/dream-home-falling-off-a-cliff-uk",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1796274041.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.263447
-    },
-    {
-      "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-      "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1796258347.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.136466
-    },
-    {
-      "title": "'It used to be against my morals': The young defence entrepreneurs",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Business",
-      "also_reported_by": [],
-      "published_ts": 1796256485.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.149976
-    },
-    {
-      "title": "Decision on Rosebank oil field likely to be pushed into next year",
-      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Business",
-      "also_reported_by": [],
-      "published_ts": 1796251023.0,
-      "direction": 1,
-      "confidence": 0.5,
-      "driver": "energy",
-      "reason": "UK developing its own gas/oil (owner ruling): easing energy supply, positive for the pound, bullish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.125864
-    },
-    {
-      "title": "From candy-making to cloth: Warren Buffett\u2019s biggest investment wins \u2013 and rare flops",
-      "url": "https://www.theguardian.com/business/2026/dec/02/warren-buffett-biggest-investment-wins-and-flops-apple-tesco-heinz",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1796229786.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.063669
-    },
-    {
-      "title": "Private companies added 76,000 jobs in November, close to expectations",
-      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-      "title_withheld": false,
-      "source": "CNBC Economy",
-      "also_reported_by": [],
-      "published_ts": 1796225152.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "jobs",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.047033
-    },
-    {
-      "title": "Don\u2019t bet your house and prioritise saving: Warren Buffett\u2019s best money tips",
-      "url": "https://www.theguardian.com/business/2026/dec/02/go-long-and-dont-bet-your-house-warren-buffett-best-investment-tips",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1796224015.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.052906
+      "base_w": 0.064866
     }
   ],
-  "neutral_stories_24h": 21,
+  "neutral_stories_24h": 31,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
