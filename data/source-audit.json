@@ -1,5 +1,5 @@
 {
-  "generated_ts": 1796444608,
+  "generated_ts": 1796480632,
   "window_hours": 72,
   "note": "Report only. Nothing is removed or re-weighted by this file; the owner decides which sites to drop.",
   "thresholds": {
@@ -10,11 +10,11 @@
   },
   "sources": {
     "Guardian Business": {
-      "stories": 30,
-      "directional": 3,
-      "kept": 30,
+      "stories": 32,
+      "directional": 4,
+      "kept": 32,
       "absorbed": 0,
-      "weight_share_24h": 0.0,
+      "weight_share_24h": 0.805,
       "self_conflicts": 0,
       "cross_conflicts": 0,
       "cross_checked": 0,
@@ -27,7 +27,7 @@
       "directional": 3,
       "kept": 20,
       "absorbed": 1,
-      "weight_share_24h": 0.08,
+      "weight_share_24h": 0.0,
       "self_conflicts": 2,
       "cross_conflicts": 0,
       "cross_checked": 0,
@@ -37,10 +37,10 @@
     },
     "CNBC World Markets": {
       "stories": 17,
-      "directional": 2,
+      "directional": 1,
       "kept": 17,
       "absorbed": 0,
-      "weight_share_24h": 0.586,
+      "weight_share_24h": 0.124,
       "self_conflicts": 0,
       "cross_conflicts": 0,
       "cross_checked": 1,
@@ -49,9 +49,9 @@
       "cross_conflict_rate": null
     },
     "BBC Top Stories": {
-      "stories": 14,
+      "stories": 17,
       "directional": 0,
-      "kept": 12,
+      "kept": 15,
       "absorbed": 2,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
@@ -66,7 +66,7 @@
       "directional": 2,
       "kept": 8,
       "absorbed": 2,
-      "weight_share_24h": 0.334,
+      "weight_share_24h": 0.071,
       "self_conflicts": 0,
       "cross_conflicts": 0,
       "cross_checked": 1,
@@ -75,10 +75,10 @@
       "cross_conflict_rate": null
     },
     "CNBC Economy": {
-      "stories": 7,
+      "stories": 6,
       "directional": 0,
       "kept": 2,
-      "absorbed": 5,
+      "absorbed": 4,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
@@ -157,8 +157,8 @@
     "Al Jazeera": [
       "contradicts itself in 2 of 3 directional stories"
     ],
-    "CNBC World Markets": [
-      "supplies 59% of the 24h directional signal"
+    "Guardian Business": [
+      "supplies 80% of the 24h directional signal"
     ]
   }
 }
