@@ -1,6 +1,6 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1796512533,
+  "generated_ts": 1796529604,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
@@ -20,9 +20,65 @@
     }
   },
   "scorers_24h": {
-    "rules": 22
+    "rules": 20
   },
   "headlines": [
+    {
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1796519076.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.356651
+    },
+    {
+      "title": "People going without heating due to 'diabolical' price of oil",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Business",
+      "also_reported_by": [],
+      "published_ts": 1796515441.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "energy",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.444336
+    },
+    {
+      "title": "Trump to face world champion Wu in UK final",
+      "url": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1796514217.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.305158
+    },
+    {
+      "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796513658.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "energy",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.239786
+    },
     {
       "title": "Who is Mike Waltz, Donald Trump\u2019s new White House press secretary?",
       "url": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss",
@@ -35,7 +91,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.337019
+      "base_w": 0.194873
     },
     {
       "title": "Is Iran\u2019s influence weakening in Iraq?",
@@ -49,7 +105,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.278047
+      "base_w": 0.160774
     },
     {
       "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
@@ -63,7 +119,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.340004
+      "base_w": 0.1966
     },
     {
       "title": "Trump renames California forest after film star John Wayne",
@@ -77,7 +133,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.242448
+      "base_w": 0.14019
     },
     {
       "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
@@ -91,7 +147,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.290331
+      "base_w": 0.167877
     },
     {
       "title": "Trump names Michael Waltz as White House press secretary",
@@ -105,7 +161,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.208074
+      "base_w": 0.120314
     },
     {
       "title": "After the Burnham bounce, is this week the government's first wobble?",
@@ -119,7 +175,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.161991
+      "base_w": 0.093668
     },
     {
       "title": "Why has Trump granted a posthumous pardon to Billie Holiday?",
@@ -133,7 +189,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.128121
+      "base_w": 0.074083
     },
     {
       "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
@@ -147,7 +203,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.152165
+      "base_w": 0.087986
     },
     {
       "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
@@ -161,7 +217,7 @@
       "driver": "energy",
       "reason": "Energy prices rising or supply tightening: negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.211037
+      "base_w": 0.122028
     },
     {
       "title": "\u2018It\u2019s just an empty tax\u2019: small retailers reel from Trump tariffs as holiday season heats up",
@@ -175,7 +231,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.19079
+      "base_w": 0.11032
     },
     {
       "title": "China\u2019s electric vehicle price war is coming to Britain, Geely boss says",
@@ -189,7 +245,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.169964
+      "base_w": 0.098278
     },
     {
       "title": "Stopping war in Trump\u2019s age of hard power | Episode 3",
@@ -203,7 +259,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.093259
+      "base_w": 0.053925
     },
     {
       "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
@@ -217,7 +273,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.108938
+      "base_w": 0.062991
     },
     {
       "title": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now\u2019s the time to decide | Gaby Hinsliff",
@@ -231,7 +287,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.107053
+      "base_w": 0.061901
     },
     {
       "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
@@ -245,94 +301,10 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.044622
-    },
-    {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1796443062.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.053798
-    },
-    {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Business",
-      "also_reported_by": [],
-      "published_ts": 1796438055.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.064138
-    },
-    {
-      "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz \u2018in good shape\u2019",
-      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1796436888.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.035303
-    },
-    {
-      "title": "Trump signs order to rename national forest for John Wayne after airport dispute",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1796434671.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.057538
-    },
-    {
-      "title": "Trump champions tech CEOs a day after Jensen Huang\u2019s crushing Senate grilling",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1796428288.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.046881
-    },
-    {
-      "title": "Chancellor unlocks \u00a31.2bn miners\u2019 pension pot after decades of campaigning",
-      "url": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1796427524.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "politics",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.045746
+      "base_w": 0.025802
     }
   ],
-  "neutral_stories_24h": 21,
+  "neutral_stories_24h": 19,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
