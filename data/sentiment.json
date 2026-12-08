@@ -1,28 +1,168 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1796662917,
+  "generated_ts": 1796708490,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
-      "score": -1.0,
-      "label": "strongly bearish",
-      "articles": 1
+      "score": 0.0,
+      "label": "neutral",
+      "articles": 0
     },
     "6h": {
-      "score": -1.0,
-      "label": "strongly bearish",
-      "articles": 2
+      "score": 0.0,
+      "label": "neutral",
+      "articles": 1
     },
     "24h": {
-      "score": -0.193,
-      "label": "mildly bearish",
-      "articles": 5
+      "score": 0.181,
+      "label": "mildly bullish",
+      "articles": 7
     }
   },
   "scorers_24h": {
-    "rules": 24
+    "rules": 32
   },
   "headlines": [
+    {
+      "title": "The Papers: 'Severe social media clampdown' and 'Fresh support for Ukraine'",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3e50e252o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1796705302.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.451372
+    },
+    {
+      "title": "Australia\u2019s business conditions plummet amid recession fears, survey finds",
+      "url": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796704357.0,
+      "direction": 0,
+      "confidence": 0.1,
+      "driver": "growth",
+      "reason": "Could not tell whether this is UK or US news.",
+      "in_24h": true,
+      "base_w": 0.350312
+    },
+    {
+      "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
+      "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1796702915.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "rates",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.501706
+    },
+    {
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1796700214.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "politics",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.383376
+    },
+    {
+      "title": "Iran war live: Trump says US \u2018doesn\u2019t need to deal with\u2019 Tehran anymore",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796688000.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.20725
+    },
+    {
+      "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+      "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796684390.0,
+      "direction": 1,
+      "confidence": 0.55,
+      "driver": "politics",
+      "reason": "US political uncertainty: negative for that currency, bullish for GBP/USD. US-Ukraine relationship worsening (owner ruling): US setback, negative for the dollar, bullish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.184579
+    },
+    {
+      "title": "Lebanese army fires tear gas at Hezbollah supporters",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796681172.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "energy",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.16647
+    },
+    {
+      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1796676139.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "rates",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.212463
+    },
+    {
+      "title": "Trump administration diverts $300m TikTok settlement to DC projects",
+      "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796675848.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.140326
+    },
+    {
+      "title": "Will Andy Burnham hand Thames Water over to customers? \u2013 podcast",
+      "url": "https://www.theguardian.com/politics/audio/2026/dec/07/will-andy-burnham-hand-thames-water-over-to-customers-podcast",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796670038.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.2038
+    },
     {
       "title": "New IRA suspected to have sent letter bomb to army barracks in England",
       "url": "https://www.bbc.co.uk/news/articles/c65y1xjnz9xyo?at_medium=RSS&at_campaign=rss",
@@ -35,7 +175,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.469682
+      "base_w": 0.10881
     },
     {
       "title": "The Fed is likely to raise interest rates on Dec. 9 \u2014 here's what that means for borrowers",
@@ -49,7 +189,7 @@
       "driver": "rates",
       "reason": "US news reads strong, which is bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.556644
+      "base_w": 0.128957
     },
     {
       "title": "Ukraine\u2019s Zelenskyy warns of Russian attacks on European financial systems",
@@ -63,7 +203,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.319911
+      "base_w": 0.074113
     },
     {
       "title": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
@@ -77,7 +217,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.38843
+      "base_w": 0.089987
     },
     {
       "title": "Zelensky comes to UK with 'stark warning' on Russia",
@@ -91,7 +231,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.385327
+      "base_w": 0.089268
     },
     {
       "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
@@ -105,7 +245,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.430666
+      "base_w": 0.099772
     },
     {
       "title": "World facing \u2018full-scale assault\u2019 on humanitarian law warns UN chief",
@@ -119,7 +259,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.287092
+      "base_w": 0.06651
     },
     {
       "title": "What does Bezos investment mean for Liverpool?",
@@ -133,7 +273,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.499085
+      "base_w": 0.115622
     },
     {
       "title": "UK Treasury to scrap paper shares held by 1m investors",
@@ -147,7 +287,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.471558
+      "base_w": 0.109245
     },
     {
       "title": "Students\u2019 Day reminds Iranians of the cost of US sanctions on education",
@@ -161,7 +301,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.26559
+      "base_w": 0.061529
     },
     {
       "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
@@ -175,7 +315,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.391779
+      "base_w": 0.090763
     },
     {
       "title": "What this remote location reveals about your energy bills",
@@ -189,7 +329,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.448777
+      "base_w": 0.103967
     },
     {
       "title": "Gloom deepens in German car industry as orders slump",
@@ -203,7 +343,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.42412
+      "base_w": 0.098255
     },
     {
       "title": "The Fed is expected to raise interest rates. Here's what it could mean for your credit card debt",
@@ -217,7 +357,7 @@
       "driver": "rates",
       "reason": "US news reads strong, which is bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.335484
+      "base_w": 0.077721
     },
     {
       "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
@@ -231,7 +371,7 @@
       "driver": "jobs",
       "reason": "US news reads weak, which is bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.299449
+      "base_w": 0.069373
     },
     {
       "title": "Crisis-hit grid operator Neso issues new power supply alert across Great Britain",
@@ -245,7 +385,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.331308
+      "base_w": 0.076754
     },
     {
       "title": "Policy paper: Update on post-issuance plans for the Digital Gilt Instrument (DIGIT) pilot",
@@ -259,7 +399,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.443776
+      "base_w": 0.102809
     },
     {
       "title": "Distilleries say tax rises forcing them to change how they work",
@@ -273,7 +413,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.293604
+      "base_w": 0.068019
     },
     {
       "title": "Are you already spending too much? Here's how to stop",
@@ -289,7 +429,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.202164
+      "base_w": 0.046835
     },
     {
       "title": "Warning ticket prices will rise if more budget airlines collapse",
@@ -303,7 +443,7 @@
       "driver": "inflation",
       "reason": "UK news reads strong, which is bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.28177
+      "base_w": 0.065277
     },
     {
       "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
@@ -317,7 +457,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.37317
+      "base_w": 0.086452
     },
     {
       "title": "UK house prices rise but market remains subdued, says Lloyds",
@@ -331,38 +471,10 @@
       "driver": "housing",
       "reason": "House prices (owner ruling): not a currency driver, neutral for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.251577
-    },
-    {
-      "title": "Qatar\u2019s PM praises Trump\u2019s willingness to engage with adversaries",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1796591656.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.040637
-    },
-    {
-      "title": "The Guardian view on England\u2019s housebuilding crisis: an opportunity to rethink how homes are provided | Editorial",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-englands-housebuilding-crisis-an-opportunity-to-rethink-how-homes-are-provided",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1796577900.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.045735
+      "base_w": 0.058282
     }
   ],
-  "neutral_stories_24h": 20,
+  "neutral_stories_24h": 27,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
