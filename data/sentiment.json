@@ -1,6 +1,6 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1796768698,
+  "generated_ts": 1796802106,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
@@ -9,20 +9,302 @@
       "articles": 0
     },
     "6h": {
-      "score": -1.0,
-      "label": "strongly bearish",
-      "articles": 1
+      "score": -0.138,
+      "label": "neutral",
+      "articles": 4
     },
     "24h": {
-      "score": -0.919,
-      "label": "strongly bearish",
-      "articles": 5
+      "score": -0.219,
+      "label": "mildly bearish",
+      "articles": 6
     }
   },
   "scorers_24h": {
-    "rules": 34
+    "rules": 47
   },
   "headlines": [
+    {
+      "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [
+        "BBC Business"
+      ],
+      "published_ts": 1796801678.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.493167
+    },
+    {
+      "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
+      "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1796800308.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "rates",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.566347
+    },
+    {
+      "title": "'Oil costs are so high I boil a kettle to wash up'",
+      "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Business",
+      "also_reported_by": [],
+      "published_ts": 1796798284.0,
+      "direction": -1,
+      "confidence": 0.5,
+      "driver": "energy",
+      "reason": "Energy prices rising or supply tightening: negative for the pound, bearish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.619187
+    },
+    {
+      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+      "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1796797455.0,
+      "direction": -1,
+      "confidence": 0.7,
+      "driver": "energy",
+      "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.516799
+    },
+    {
+      "title": "One job for every \u00a313m: analysis raises questions over local benefits of datacentre investment",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796796005.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.57552
+    },
+    {
+      "title": "Britain can\u2019t have a healthy debate about Europe in a miasma of Brexit lies | Rafael Behr",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/09/britain-debate-europe-miasma-brexit-lies",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796796004.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.575501
+    },
+    {
+      "title": "Reform UK plans to scrap renewable energy subsidies \u2018could cause bills to rise by up to \u00a3400 a year\u2019",
+      "url": "https://www.theguardian.com/environment/2026/dec/09/reform-uk-plans-to-scrap-renewable-energy-subsidies-could-cause-bills-to-rise-by-up-to-400-a-year",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796796003.0,
+      "direction": 1,
+      "confidence": 0.55,
+      "driver": "energy",
+      "reason": "UK news reads strong, which is bullish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.575483
+    },
+    {
+      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1796795698.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.407055
+    },
+    {
+      "title": "Iran declares public shutdown over flu outbreak and gas shortages",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1796793692.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "politics",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.381678
+    },
+    {
+      "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+      "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1796792378.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "inflation",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.439102
+    },
+    {
+      "title": "Protests hit Canada over bill to speed major projects",
+      "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796790318.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.274009
+    },
+    {
+      "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1796788715.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.390405
+    },
+    {
+      "title": "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
+      "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+      "title_withheld": false,
+      "source": "CNBC Economy",
+      "also_reported_by": [],
+      "published_ts": 1796786159.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "rates",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.359661
+    },
+    {
+      "title": "Donald Trump's net worth falls to its lowest level this year",
+      "url": "https://news.sky.com/story/trumps-net-worth-falls-to-lowest-level-this-year-after-dropping-more-than-100m-in-a-single-day-13621761",
+      "title_withheld": false,
+      "source": "Sky News Business",
+      "also_reported_by": [],
+      "published_ts": 1796785380.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.409246
+    },
+    {
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1796785268.0,
+      "direction": 1,
+      "confidence": 0.55,
+      "driver": "rates",
+      "reason": "US news reads weak, which is bullish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.349524
+    },
+    {
+      "title": "China secretly tries seismologist ahead of Trump, Xi meeting: Reuters",
+      "url": "https://www.cnbc.com/2026/12/09/china-us-seismologist-trump-xi-meeting-.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1796783149.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.326546
+    },
+    {
+      "title": "An economic \u2018reckoning\u2019? US Treasury\u2019s Bessent announces new Iran sanctions",
+      "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796781772.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.208287
+    },
+    {
+      "title": "US says Iran\u2019s economic collapse in \u2018acceleration phase\u2019",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796781260.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.204893
+    },
+    {
+      "title": "Iran war live: US tightens sanctions; 13 wounded in attack on Riyadh tower",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796774400.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.164408
+    },
+    {
+      "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+      "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1796767795.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.166258
+    },
     {
       "title": "French government faces no-confidence vote over budget provision",
       "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
@@ -35,7 +317,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.341987
+      "base_w": 0.117062
     },
     {
       "title": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
@@ -49,7 +331,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.504491
+      "base_w": 0.172688
     },
     {
       "title": "Can Qatar still mediate after Iran\u2019s attack on its LNG carrier?",
@@ -63,7 +345,7 @@
       "driver": "energy",
       "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.32183
+      "base_w": 0.110163
     },
     {
       "title": "John Healey on mission to resolve scotch whisky tariff row on visit to India",
@@ -77,7 +359,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.523753
+      "base_w": 0.179281
     },
     {
       "title": "White House communications director Steven Cheung to step down",
@@ -91,7 +373,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.447177
+      "base_w": 0.153069
     },
     {
       "title": "NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes",
@@ -105,7 +387,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.297468
+      "base_w": 0.101824
     },
     {
       "title": "What are Trump\u2019s third-country deportations, and are they legal?",
@@ -119,7 +401,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.290749
+      "base_w": 0.099524
     },
     {
       "title": "Syrians celebrate two years since ouster of Assad dynasty",
@@ -133,7 +415,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.274166
+      "base_w": 0.093847
     },
     {
       "title": "School trust fined \u00a3140k for Russia sanction breach",
@@ -147,7 +429,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.319871
+      "base_w": 0.109492
     },
     {
       "title": "Labour should be bolder than the Tories with stamp duty on shares \u2013 just abolish it | Nils Pratley",
@@ -161,7 +443,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.437282
+      "base_w": 0.149682
     },
     {
       "title": "London private school fined \u00a3140,000 for taking fees for children of jailed Putin ally",
@@ -175,7 +457,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.37897
+      "base_w": 0.129722
     },
     {
       "title": "China and Russia pledge closer security ties at Beijing talks",
@@ -189,7 +471,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.216505
+      "base_w": 0.07411
     },
     {
       "title": "Peterson: Why this could be the last boring Fed meeting",
@@ -205,7 +487,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.288724
+      "base_w": 0.098831
     },
     {
       "title": "Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals",
@@ -219,7 +501,21 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.31338
+      "base_w": 0.107271
+    },
+    {
+      "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+      "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1796742972.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.089953
     },
     {
       "title": "Statutory guidance: Reference Document for The Customs Tariff (Establishment) (EU Exit) Regulations 2020",
@@ -233,7 +529,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.420112
+      "base_w": 0.143805
     },
     {
       "title": "Statutory guidance: Reference Documents for The Customs Tariff (Suspension of Import Duty Rates) (EU Exit) Regulations 2020",
@@ -247,7 +543,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.420018
+      "base_w": 0.143773
     },
     {
       "title": "Statutory guidance: Reference documents for The Customs (Reliefs from a Liability to Import Duty and Miscellaneous Amendments) (EU Exit) Regulations 2020",
@@ -261,7 +557,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.419829
+      "base_w": 0.143708
     },
     {
       "title": "Statutory guidance: Reference Documents for The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020",
@@ -275,7 +571,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.419668
+      "base_w": 0.143653
     },
     {
       "title": "UK canned cocktail sales leap as Christmas dinner cost up over 3%",
@@ -289,7 +585,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.291542
+      "base_w": 0.099795
     },
     {
       "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
@@ -305,7 +601,7 @@
       "driver": "inflation",
       "reason": "US news reads strong, which is bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.241791
+      "base_w": 0.082766
     },
     {
       "title": "UK receives first gas shipment loaded since Iran war",
@@ -319,7 +615,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.254748
+      "base_w": 0.087201
     },
     {
       "title": "Trump called TikTok a national security threat. He sure seems less worried about Nvidia | Arwa Mahdawi",
@@ -333,7 +629,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.23616
+      "base_w": 0.080838
     },
     {
       "title": "Trump given NBA championship ring",
@@ -347,7 +643,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.235767
+      "base_w": 0.080703
     },
     {
       "title": "KitKat owner Nestl\u00e9 investigates cyber-attack as hackers \u2018demand $80m\u2019",
@@ -361,7 +657,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.210341
+      "base_w": 0.072
     },
     {
       "title": "India to release bulk whisky held in trade tariff row",
@@ -375,7 +671,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.192087
+      "base_w": 0.065752
     },
     {
       "title": "RBA interest rates: Reserve Bank governor says \u2018difficult year\u2019 ahead despite board decision to keep cash rate on hold",
@@ -389,122 +685,10 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.156454
-    },
-    {
-      "title": "RBA interest rates: Michele Bullock warns 2027 will be 'difficult year' as cash rate holds \u2013 video",
-      "url": "https://www.theguardian.com/business/video/2026/dec/08/rba-interest-rates-michele-bullock-warns-2027-will-be-difficult-year-as-cash-rate-holds-video",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1796715049.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "rates",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.125142
-    },
-    {
-      "title": "Labour\u2019s Rosebank rebels should obsess about EVs instead | Nils Pratley",
-      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-rosebank-zev-mandate-carbon-emissions",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1796709652.0,
-      "direction": -1,
-      "confidence": 0.45,
-      "driver": "politics",
-      "reason": "UK political uncertainty: negative for that currency, bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.105241
-    },
-    {
-      "title": "The Papers: 'Severe social media clampdown' and 'Fresh support for Ukraine'",
-      "url": "https://www.bbc.co.uk/news/articles/cv0l3e50e252o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1796705302.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.065378
-    },
-    {
-      "title": "Australia\u2019s business conditions plummet amid recession fears, survey finds",
-      "url": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1796704357.0,
-      "direction": 0,
-      "confidence": 0.1,
-      "driver": "growth",
-      "reason": "Could not tell whether this is UK or US news.",
-      "in_24h": true,
-      "base_w": 0.05074
-    },
-    {
-      "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
-      "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1796702915.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "rates",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.072669
-    },
-    {
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1796700214.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "politics",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.05553
-    },
-    {
-      "title": "Iran war live: Trump says US \u2018doesn\u2019t need to deal with\u2019 Tehran anymore",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1796688000.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.030019
-    },
-    {
-      "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-      "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1796684390.0,
-      "direction": 1,
-      "confidence": 0.55,
-      "driver": "politics",
-      "reason": "US political uncertainty: negative for that currency, bullish for GBP/USD. US-Ukraine relationship worsening (owner ruling): US setback, negative for the dollar, bullish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.026735
+      "base_w": 0.053554
     }
   ],
-  "neutral_stories_24h": 30,
+  "neutral_stories_24h": 41,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
