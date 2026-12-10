@@ -1,5 +1,5 @@
 {
-  "generated_ts": 1796802106,
+  "generated_ts": 1796866278,
   "window_hours": 72,
   "note": "Report only. Nothing is removed or re-weighted by this file; the owner decides which sites to drop.",
   "thresholds": {
@@ -9,38 +9,38 @@
     "min_stories_for_a_rate": 3
   },
   "sources": {
-    "Al Jazeera": {
-      "stories": 24,
-      "directional": 2,
-      "kept": 24,
-      "absorbed": 0,
-      "weight_share_24h": 0.059,
-      "self_conflicts": 0,
-      "cross_conflicts": 0,
-      "cross_checked": 1,
+    "CNBC World Markets": {
+      "stories": 33,
+      "directional": 13,
+      "kept": 31,
+      "absorbed": 2,
+      "weight_share_24h": 0.546,
+      "self_conflicts": 8,
+      "cross_conflicts": 1,
+      "cross_checked": 7,
       "kinds": {},
-      "self_conflict_rate": null,
-      "cross_conflict_rate": null
+      "self_conflict_rate": 0.615,
+      "cross_conflict_rate": 0.143
     },
     "Guardian Business": {
-      "stories": 21,
-      "directional": 3,
-      "kept": 21,
+      "stories": 31,
+      "directional": 4,
+      "kept": 31,
       "absorbed": 0,
-      "weight_share_24h": 0.243,
+      "weight_share_24h": 0.162,
       "self_conflicts": 0,
-      "cross_conflicts": 1,
-      "cross_checked": 1,
+      "cross_conflicts": 2,
+      "cross_checked": 2,
       "kinds": {},
       "self_conflict_rate": 0.0,
       "cross_conflict_rate": null
     },
-    "CNBC World Markets": {
-      "stories": 18,
-      "directional": 6,
-      "kept": 18,
+    "Al Jazeera": {
+      "stories": 22,
+      "directional": 3,
+      "kept": 22,
       "absorbed": 0,
-      "weight_share_24h": 0.46,
+      "weight_share_24h": 0.043,
       "self_conflicts": 0,
       "cross_conflicts": 0,
       "cross_checked": 1,
@@ -49,10 +49,10 @@
       "cross_conflict_rate": null
     },
     "BBC Top Stories": {
-      "stories": 12,
-      "directional": 0,
-      "kept": 12,
-      "absorbed": 0,
+      "stories": 14,
+      "directional": 1,
+      "kept": 13,
+      "absorbed": 1,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
@@ -62,22 +62,35 @@
       "cross_conflict_rate": null
     },
     "BBC Business": {
-      "stories": 9,
-      "directional": 2,
-      "kept": 7,
+      "stories": 14,
+      "directional": 4,
+      "kept": 12,
       "absorbed": 2,
-      "weight_share_24h": 0.238,
+      "weight_share_24h": 0.205,
       "self_conflicts": 0,
       "cross_conflicts": 0,
-      "cross_checked": 1,
+      "cross_checked": 3,
+      "kinds": {},
+      "self_conflict_rate": 0.0,
+      "cross_conflict_rate": 0.0
+    },
+    "CNBC Economy": {
+      "stories": 7,
+      "directional": 1,
+      "kept": 3,
+      "absorbed": 4,
+      "weight_share_24h": 0.0,
+      "self_conflicts": 0,
+      "cross_conflicts": 0,
+      "cross_checked": 0,
       "kinds": {},
       "self_conflict_rate": null,
       "cross_conflict_rate": null
     },
     "HM Treasury": {
-      "stories": 5,
+      "stories": 6,
       "directional": 0,
-      "kept": 5,
+      "kept": 6,
       "absorbed": 0,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
@@ -87,20 +100,20 @@
       "self_conflict_rate": null,
       "cross_conflict_rate": null
     },
-    "CNBC Economy": {
-      "stories": 3,
+    "Sky News Business": {
+      "stories": 4,
       "directional": 1,
-      "kept": 1,
-      "absorbed": 2,
-      "weight_share_24h": 0.0,
+      "kept": 4,
+      "absorbed": 0,
+      "weight_share_24h": 0.044,
       "self_conflicts": 0,
       "cross_conflicts": 0,
-      "cross_checked": 0,
+      "cross_checked": 1,
       "kinds": {},
       "self_conflict_rate": null,
       "cross_conflict_rate": null
     },
-    "Sky News Business": {
+    "Federal Reserve": {
       "stories": 2,
       "directional": 0,
       "kept": 2,
@@ -129,7 +142,8 @@
   },
   "flags": {
     "CNBC World Markets": [
-      "supplies 46% of the 24h directional signal"
+      "contradicts itself in 8 of 13 directional stories",
+      "supplies 55% of the 24h directional signal"
     ]
   }
 }
