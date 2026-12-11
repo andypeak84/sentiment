@@ -1,6 +1,6 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1796936101,
+  "generated_ts": 1796990545,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
@@ -9,20 +9,274 @@
       "articles": 0
     },
     "6h": {
-      "score": -1.0,
-      "label": "strongly bearish",
-      "articles": 1
+      "score": 0.965,
+      "label": "strongly bullish",
+      "articles": 4
     },
     "24h": {
-      "score": -1.0,
-      "label": "strongly bearish",
-      "articles": 8
+      "score": 0.777,
+      "label": "strongly bullish",
+      "articles": 5
     }
   },
   "scorers_24h": {
-    "rules": 40
+    "rules": 42
   },
   "headlines": [
+    {
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1796989239.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.479476
+    },
+    {
+      "title": "UK economy stagnated in October despite AI growth boost; oil price hits lowest since August \u2013 business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796989147.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "growth",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.669287
+    },
+    {
+      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1796985839.0,
+      "direction": 1,
+      "confidence": 0.5,
+      "driver": "energy",
+      "reason": "Energy prices falling or supply easing: positive for the pound, bullish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.515898
+    },
+    {
+      "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+      "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1796985148.0,
+      "direction": 1,
+      "confidence": 0.5,
+      "driver": "energy",
+      "reason": "Oil supply recovering as the conflict eases (owner ruling): positive for the pound, bullish for GBP/USD. Overrides the Iran-disruption reading.",
+      "in_24h": true,
+      "base_w": 0.504584
+    },
+    {
+      "title": "Russian strikes kill at least 16, target key infrastructure across Ukraine",
+      "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796984784.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.332483
+    },
+    {
+      "title": "Heat pump grant scheme in England and Wales may run out of money, industry warns",
+      "url": "https://www.theguardian.com/environment/2026/dec/11/heat-pump-grant-scheme-england-wales-may-run-out-money-industry-warns",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796984589.0,
+      "direction": 1,
+      "confidence": 0.3,
+      "driver": "energy",
+      "reason": "UK energy-saving scheme (owner ruling): eases energy costs and inflation, slightly positive for the pound, bullish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.578215
+    },
+    {
+      "title": "UK economy stalls in October but overall growth robust",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [
+        "BBC Business"
+      ],
+      "published_ts": 1796983671.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "growth",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.401022
+    },
+    {
+      "title": "BAE Systems wins \u00a33.9bn deal with RAF weeks after revealing job cut plans",
+      "url": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796979186.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "rates",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.486173
+    },
+    {
+      "title": "Asia\u2019s stock markets plunge as AI, interest rate fears rattle investors",
+      "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796975996.0,
+      "direction": 0,
+      "confidence": 0.1,
+      "driver": "rates",
+      "reason": "Could not tell whether this is UK or US news.",
+      "in_24h": true,
+      "base_w": 0.250781
+    },
+    {
+      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+      "url": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1796972521.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.336478
+    },
+    {
+      "title": "Ireland has the most expensive household electricity in Europe. Experts blame datacentres",
+      "url": "https://www.theguardian.com/world/2026/dec/11/ireland-expensive-household-electricity-europe-datacentres",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796972450.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.391664
+    },
+    {
+      "title": "UK economy unexpectedly flatlines with no growth recorded in October",
+      "url": "https://news.sky.com/story/uk-economy-flatlines-with-no-growth-recorded-in-october-13622592",
+      "title_withheld": false,
+      "source": "Sky News Business",
+      "also_reported_by": [],
+      "published_ts": 1796970000.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "growth",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.36205
+    },
+    {
+      "title": "Fossil fuel industry banned from recruitment fairs at one in eight UK universities",
+      "url": "https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796965250.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.310864
+    },
+    {
+      "title": "Can Eisenkot match Netanyahu\u2019s closeness to Trump?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1796965198.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.17734
+    },
+    {
+      "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
+      "url": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796964846.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "inflation",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.30686
+    },
+    {
+      "title": "Cost of Palantir\u2019s NHS data contract triples to \u00a3570m",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1796947301.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.174752
+    },
+    {
+      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+      "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1796944199.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.135595
+    },
+    {
+      "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+      "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1796938673.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.094635
+    },
     {
       "title": "Dow tumbles 1,500 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
       "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
@@ -35,7 +289,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.599196
+      "base_w": 0.104428
     },
     {
       "title": "Trump speaks to Xi about murder of Chinese immigrant on NYC subway",
@@ -49,7 +303,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.36114
+      "base_w": 0.062939
     },
     {
       "title": "Putin\u2019s year-end news conference: What are the key takeaways?",
@@ -63,7 +317,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.360191
+      "base_w": 0.062774
     },
     {
       "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
@@ -79,7 +333,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.531277
+      "base_w": 0.092591
     },
     {
       "title": "Here's the inflation breakdown for November 2026 \u2014 in one chart",
@@ -93,7 +347,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.485576
+      "base_w": 0.084626
     },
     {
       "title": "President Trump is now an FBI Special Agent - but what does that mean?",
@@ -107,7 +361,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.400397
+      "base_w": 0.069781
     },
     {
       "title": "Trump signs new US crime orders after fatal beating of Chinese immigrant",
@@ -121,7 +375,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.291994
+      "base_w": 0.050888
     },
     {
       "title": "Wall Street banks secure contentious capital win as Fed finalizes overhaul",
@@ -135,7 +389,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.434351
+      "base_w": 0.075698
     },
     {
       "title": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
@@ -149,7 +403,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.41499
+      "base_w": 0.072324
     },
     {
       "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
@@ -163,7 +417,7 @@
       "driver": "inflation",
       "reason": "UK inflation rising (owner ruling: very bad for the UK, weighted most): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.476999
+      "base_w": 0.083131
     },
     {
       "title": "AfD leader joins talks with state premiers for first time",
@@ -177,7 +431,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.258829
+      "base_w": 0.045109
     },
     {
       "title": "Trump says Fed Chairman Warsh \u2018doesn\u2019t want to take on the board\u2019",
@@ -191,7 +445,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.386628
+      "base_w": 0.067381
     },
     {
       "title": "Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani\u2019s plan",
@@ -205,7 +459,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.381391
+      "base_w": 0.066468
     },
     {
       "title": "Trump says Eisenkot will \u2018be excellent\u2019 shortly before Israeli govt vote",
@@ -219,7 +473,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.25068
+      "base_w": 0.043688
     },
     {
       "title": "Trump says US will extend trade truce with China",
@@ -233,7 +487,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.244491
+      "base_w": 0.04261
     },
     {
       "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
@@ -249,7 +503,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.363549
+      "base_w": 0.063359
     },
     {
       "title": "New UK-India mayoral partnership for West Midlands to bring investment and growth",
@@ -263,7 +517,7 @@
       "driver": "growth",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.583194
+      "base_w": 0.101639
     },
     {
       "title": "Trump wants the world\u2019s lowest interest rates. Here\u2019s how Switzerland is staying at zero",
@@ -277,7 +531,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.347388
+      "base_w": 0.060543
     },
     {
       "title": "Deadly Russian air strike hits northern Ukraine shopping centre",
@@ -291,7 +545,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.218608
+      "base_w": 0.038099
     },
     {
       "title": "Gatwick Airport announces \u00a37bn investment",
@@ -305,7 +559,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.349464
+      "base_w": 0.060904
     },
     {
       "title": "US inflation steady at 3.7% - here's what is happening with prices",
@@ -319,7 +573,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.338601
+      "base_w": 0.059011
     },
     {
       "title": "Politicians approve budget 'to steady ship'",
@@ -333,7 +587,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.286728
+      "base_w": 0.049971
     },
     {
       "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
@@ -349,254 +603,24 @@
       "driver": "growth",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.237106
+      "base_w": 0.041323
     },
     {
-      "title": "Corporate report: The Bank of England\u2019s wholesale cash distribution oversight regime - Annual Report 2026",
-      "url": "https://www.gov.uk/government/publications/the-bank-of-englands-wholesale-cash-distribution-oversight-regime-annual-report-2026",
-      "title_withheld": false,
-      "source": "HM Treasury",
-      "also_reported_by": [],
-      "published_ts": 1796903964.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "rates",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.356541
-    },
-    {
-      "title": "Business Secretary appoints Lord Stockwood as new UK Investment Adviser",
-      "url": "https://www.gov.uk/government/news/business-secretary-appoints-lord-stockwood-as-new-uk-investment-adviser",
-      "title_withheld": false,
-      "source": "HM Treasury",
-      "also_reported_by": [],
-      "published_ts": 1796903754.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.354147
-    },
-    {
-      "title": "Chancellor India deal to bring UK thousands of jobs and millions in investment",
-      "url": "https://www.gov.uk/government/news/chancellor-india-deal-to-bring-uk-thousands-of-jobs-and-millions-in-investment--2",
-      "title_withheld": false,
-      "source": "HM Treasury",
-      "also_reported_by": [],
-      "published_ts": 1796895420.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "jobs",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.271041
-    },
-    {
-      "title": "Inside India newsletter: Modi is turning Trump\u2019s trade war into trade deals for India",
-      "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1796862335.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.056246
-    },
-    {
-      "title": "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
-      "url": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1796858242.0,
-      "direction": -1,
-      "confidence": 0.55,
-      "driver": "rates",
-      "reason": "US news reads strong, which is bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.049323
-    },
-    {
-      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
-      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [
-        "CNBC Economy"
-      ],
-      "published_ts": 1796857152.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.047628
-    },
-    {
-      "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump\u2019s protests",
-      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1796856802.0,
-      "direction": -1,
-      "confidence": 0.55,
-      "driver": "rates",
-      "reason": "US news reads strong, which is bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.047096
-    },
-    {
-      "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-      "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+      "title": "Hargreaves Lansdown hack: are customers\u2019 money and data safe?",
+      "url": "https://www.theguardian.com/business/2026/dec/10/hargreaves-lansdown-hack-are-customers-money-and-data-safe",
       "title_withheld": false,
       "source": "Guardian Business",
       "also_reported_by": [],
-      "published_ts": 1796856558.0,
-      "direction": -1,
-      "confidence": 0.55,
-      "driver": "inflation",
-      "reason": "US news reads strong, which is bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.054517
-    },
-    {
-      "title": "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
-      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1796855466.0,
-      "direction": -1,
-      "confidence": 0.55,
-      "driver": "rates",
-      "reason": "US news reads strong, which is bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.04512
-    },
-    {
-      "title": "Named midwife for every woman in England maternity overhaul",
-      "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1796855433.0,
+      "published_ts": 1796906420.0,
       "direction": 0,
       "confidence": 0.0,
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.03756
-    },
-    {
-      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1796854257.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "rates",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.043403
-    },
-    {
-      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [
-        "CNBC Economy"
-      ],
-      "published_ts": 1796852325.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "inflation",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.040793
-    },
-    {
-      "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
-      "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1796851991.0,
-      "direction": -1,
-      "confidence": 0.55,
-      "driver": "rates",
-      "reason": "US news reads strong, which is bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.040359
-    },
-    {
-      "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
-      "url": "https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1796851067.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.039179
-    },
-    {
-      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
-      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Business",
-      "also_reported_by": [],
-      "published_ts": 1796850359.0,
-      "direction": -1,
-      "confidence": 0.55,
-      "driver": "rates",
-      "reason": "US news reads strong, which is bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.044683
-    },
-    {
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Business",
-      "also_reported_by": [
-        "BBC Top Stories"
-      ],
-      "published_ts": 1796850157.0,
-      "direction": -1,
-      "confidence": 0.55,
-      "driver": "rates",
-      "reason": "US news reads strong, which is bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.044394
-    },
-    {
-      "title": "Trump\u2019s cyber chief pick bought Oracle shares before announcing $7bn deal",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1796850051.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.025282
+      "base_w": 0.047063
     }
   ],
-  "neutral_stories_24h": 32,
+  "neutral_stories_24h": 38,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
