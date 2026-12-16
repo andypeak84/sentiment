@@ -1,6 +1,6 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1797397373,
+  "generated_ts": 1797436747,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
@@ -14,15 +14,537 @@
       "articles": 0
     },
     "24h": {
-      "score": 0.131,
-      "label": "neutral",
-      "articles": 7
+      "score": -0.28,
+      "label": "mildly bearish",
+      "articles": 6
     }
   },
   "scorers_24h": {
-    "rules": 43
+    "rules": 65
   },
   "headlines": [
+    {
+      "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+      "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1797436629.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.597731
+    },
+    {
+      "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+      "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1797434883.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.565161
+    },
+    {
+      "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1797434684.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.46797
+    },
+    {
+      "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+      "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1797432346.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.520973
+    },
+    {
+      "title": "Millions urged to take steps to receive \u00a3100 Household Energy Payment from government they are entitled to this winter",
+      "url": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter",
+      "title_withheld": false,
+      "source": "HM Treasury",
+      "also_reported_by": [],
+      "published_ts": 1797432189.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "politics",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.863925
+    },
+    {
+      "title": "Some G20 leaders chose not to stay at Trump\u2019s resort: Why that matters",
+      "url": "https://www.aljazeera.com/news/2026/12/16/some-g20-leaders-chose-not-to-stay-at-trumps-resort-why-that-matters?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797431656.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.339709
+    },
+    {
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1797430978.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.415498
+    },
+    {
+      "title": "Travelodge criticised for ending bookings for rough sleepers",
+      "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [
+        "BBC Business"
+      ],
+      "published_ts": 1797430321.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.406829
+    },
+    {
+      "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+      "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797429847.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.32055
+    },
+    {
+      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+      "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1797425073.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.412529
+    },
+    {
+      "title": "What is happening to UK prices?",
+      "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Business",
+      "also_reported_by": [],
+      "published_ts": 1797424105.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "inflation",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.466563
+    },
+    {
+      "title": "Kourtney Kardashian Barker\u2019s gummy supplements brand sold for reported $1bn",
+      "url": "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1797423949.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.464234
+    },
+    {
+      "title": "Is Christmas more expensive this year?",
+      "url": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Business",
+      "also_reported_by": [],
+      "published_ts": 1797421847.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.433952
+    },
+    {
+      "title": "BT takeover of TalkTalk cleared by Lisa Nandy despite competition watchdog concerns",
+      "url": "https://www.theguardian.com/business/2026/dec/16/bt-takeover-talktalk-cleared-lisa-nandy",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1797420208.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.411718
+    },
+    {
+      "title": "New gas-powered US datacenters could add equivalent emissions to Germany\u2019s annual amount, study finds",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1797418896.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "energy",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.394743
+    },
+    {
+      "title": "How EU-India trade deal will make chocolate and diamonds cheaper",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797418522.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.222877
+    },
+    {
+      "title": "Trump\u2019s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1797416471.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.31302
+    },
+    {
+      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+      "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1797415923.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.307563
+    },
+    {
+      "title": "Official Statistics: Forecasts for the UK economy: December 2026",
+      "url": "https://www.gov.uk/government/statistics/forecasts-for-the-uk-economy-december-2026",
+      "title_withheld": false,
+      "source": "HM Treasury",
+      "also_reported_by": [],
+      "published_ts": 1797415206.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "growth",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.500946
+    },
+    {
+      "title": "Official Statistics: Database of forecasts for the UK economy",
+      "url": "https://www.gov.uk/government/statistics/database-of-forecasts-for-the-uk-economy",
+      "title_withheld": false,
+      "source": "HM Treasury",
+      "also_reported_by": [],
+      "published_ts": 1797415206.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "growth",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.500946
+    },
+    {
+      "title": "Announcement of the publication of the Governor's interview transcript",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+      "title_withheld": false,
+      "source": "Bank of England",
+      "also_reported_by": [],
+      "published_ts": 1797415200.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.50085
+    },
+    {
+      "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+      "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797414524.0,
+      "direction": 1,
+      "confidence": 0.55,
+      "driver": "energy",
+      "reason": "UK news reads strong, which is bullish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.196041
+    },
+    {
+      "title": "Japan\u2019s yen continues slide, nearing low that triggered intervention",
+      "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797414249.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.194318
+    },
+    {
+      "title": "Why have sanctions failed to make Iran and Russia back down?",
+      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797414207.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.194057
+    },
+    {
+      "title": "Private rent and house prices, UK: December 2026",
+      "url": "https://www.ons.gov.uk/releases/privaterentandhousepricesukdecember2026",
+      "title_withheld": false,
+      "source": "ONS",
+      "also_reported_by": [],
+      "published_ts": 1797413400.0,
+      "direction": 0,
+      "confidence": 0.3,
+      "driver": "housing",
+      "reason": "House prices (owner ruling): not a currency driver, neutral for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.472739
+    },
+    {
+      "title": "Contributions to the 12-month rate of CPI(H) by import intensity: November 2026",
+      "url": "https://www.ons.gov.uk/releases/contributionstothe12monthrateofcpihbyimportintensitynovember2026",
+      "title_withheld": false,
+      "source": "ONS",
+      "also_reported_by": [],
+      "published_ts": 1797413400.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "inflation",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.472739
+    },
+    {
+      "title": "Consumer finance platform Zilch picks banks to lead \u00a32bn London float",
+      "url": "https://news.sky.com/story/consumer-finance-platform-zilch-picks-banks-to-lead-2bn-london-float-13624372",
+      "title_withheld": false,
+      "source": "Sky News Business",
+      "also_reported_by": [],
+      "published_ts": 1797413040.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.327116
+    },
+    {
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Business",
+      "also_reported_by": [
+        "BBC Top Stories"
+      ],
+      "published_ts": 1797412290.0,
+      "direction": -1,
+      "confidence": 0.9,
+      "driver": "inflation",
+      "reason": "UK inflation rising (owner ruling: very bad for the UK, weighted most): negative for the pound, bearish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.319338
+    },
+    {
+      "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
+      "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1797409668.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "inflation",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.293568
+    },
+    {
+      "title": "Have you protected your passwords? What to do if you\u2019re caught in a data hack",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1797408033.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.278562
+    },
+    {
+      "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+      "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1797407886.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.237644
+    },
+    {
+      "title": "\u2018Putin wants to make a deal,\u2019 Trump says, but Zelenskyy likely does not",
+      "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1797406007.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.223738
+    },
+    {
+      "title": "Travelodge branded \u2018uncharitable\u2019 after axing bookings for rough sleepers in UK",
+      "url": "https://www.theguardian.com/society/2026/dec/16/travelodge-axes-bookings-rough-sleepers-uk",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1797404432.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.248163
+    },
+    {
+      "title": "If Andy Burnham is so smart, why is he parroting talking points from the fossil fuel lobby?  | George Monbiot",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/16/andy-burnham-net-zero-fossil-fuel-lobby",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1797404431.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.248155
+    },
+    {
+      "title": "Producer price inflation, UK: November 2026 time series",
+      "url": "https://www.ons.gov.uk/releases/producerpriceinflationuknovember2026timeseries",
+      "title_withheld": false,
+      "source": "ONS",
+      "also_reported_by": [],
+      "published_ts": 1797404400.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "inflation",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.354154
+    },
+    {
+      "title": "Producer price inflation, UK: November 2026",
+      "url": "https://www.ons.gov.uk/releases/producerpriceinflationuknovember2026",
+      "title_withheld": false,
+      "source": "ONS",
+      "also_reported_by": [],
+      "published_ts": 1797404400.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "inflation",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.354154
+    },
+    {
+      "title": "Consumer price inflation, UK: November 2026",
+      "url": "https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026",
+      "title_withheld": false,
+      "source": "ONS",
+      "also_reported_by": [],
+      "published_ts": 1797404400.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "inflation",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.354154
+    },
     {
       "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
       "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
@@ -35,7 +557,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.597099
+      "base_w": 0.168775
     },
     {
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
@@ -49,7 +571,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.486811
+      "base_w": 0.137601
     },
     {
       "title": "Tech firms say they busted recruitment campaign for Russia\u2019s war in Ukraine",
@@ -63,7 +585,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.369447
+      "base_w": 0.104427
     },
     {
       "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
@@ -77,7 +599,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.46858
+      "base_w": 0.132448
     },
     {
       "title": "Divisions over Ukraine overshadow Trump's G20 summit",
@@ -91,7 +613,21 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.353099
+      "base_w": 0.099806
+    },
+    {
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1797385467.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.09645
     },
     {
       "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
@@ -105,7 +641,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.268402
+      "base_w": 0.075866
     },
     {
       "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
@@ -119,7 +655,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.388241
+      "base_w": 0.109739
     },
     {
       "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
@@ -133,7 +669,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.248483
+      "base_w": 0.070236
     },
     {
       "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
@@ -147,7 +683,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.208426
+      "base_w": 0.058913
     },
     {
       "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
@@ -161,7 +697,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.191668
+      "base_w": 0.054176
     },
     {
       "title": "Trump says Erdogan\u2019s Turkiye to finally get F-35s. What changed at G20?",
@@ -175,7 +711,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.18546
+      "base_w": 0.052422
     },
     {
       "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
@@ -189,7 +725,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.22928
+      "base_w": 0.064808
     },
     {
       "title": "Investors can pick up extra yield in a 'quintessential' tax-free bond",
@@ -203,7 +739,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.243511
+      "base_w": 0.06883
     },
     {
       "title": "Doubts around Oracle reflect uncertainty across the entire AI trade",
@@ -217,7 +753,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.239374
+      "base_w": 0.067661
     },
     {
       "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
@@ -231,7 +767,7 @@
       "driver": "rates",
       "reason": "US news reads strong, which is bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.225417
+      "base_w": 0.063716
     },
     {
       "title": "How falling oil prices can take pressure off the Fed and help stocks",
@@ -245,7 +781,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.209325
+      "base_w": 0.059167
     },
     {
       "title": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
@@ -259,7 +795,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.220231
+      "base_w": 0.06225
     },
     {
       "title": "The Guardian view on Andy Burnham\u2019s 10-year plan: taking back control of the cost of living | Editorial",
@@ -273,7 +809,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.207019
+      "base_w": 0.058515
     },
     {
       "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -287,7 +823,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.177041
+      "base_w": 0.050042
     },
     {
       "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
@@ -301,7 +837,7 @@
       "driver": "politics",
       "reason": "US political uncertainty: negative for that currency, bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.145839
+      "base_w": 0.041223
     },
     {
       "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
@@ -315,7 +851,7 @@
       "driver": "energy",
       "reason": "Energy prices falling or supply easing: positive for the pound, bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.168959
+      "base_w": 0.047758
     },
     {
       "title": "South East Water\u2019s funding flop makes it clear: Burnham must define \u2018public control\u2019 | Nils Pratley",
@@ -329,7 +865,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.192475
+      "base_w": 0.054404
     },
     {
       "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
@@ -343,7 +879,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.134791
+      "base_w": 0.0381
     },
     {
       "title": "Trump\u2019s side hustles turn G20 into deal-making bazaar focused on US interests",
@@ -357,7 +893,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.175303
+      "base_w": 0.049551
     },
     {
       "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
@@ -371,7 +907,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.124519
+      "base_w": 0.035196
     },
     {
       "title": "Policy paper: Further information on Budget 2026 policy costings",
@@ -385,7 +921,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.221577
+      "base_w": 0.06263
     },
     {
       "title": "Policy paper: Government Response to the 2026 Fiscal Risks and Sustainability Report",
@@ -399,234 +935,10 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.221577
-    },
-    {
-      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-      "title_withheld": false,
-      "source": "CNBC Economy",
-      "also_reported_by": [],
-      "published_ts": 1797349512.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "inflation",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.129161
-    },
-    {
-      "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
-      "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797338708.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.091319
-    },
-    {
-      "title": "Solar forecasting start-up SKAIY lights up with multimillion pound funding deal",
-      "url": "https://news.sky.com/story/solar-forecasting-start-up-skaiy-lights-up-with-multimillion-pound-funding-deal-13624028",
-      "title_withheld": false,
-      "source": "Sky News Business",
-      "also_reported_by": [],
-      "published_ts": 1797329700.0,
-      "direction": 1,
-      "confidence": 0.3,
-      "driver": "energy",
-      "reason": "UK energy-saving scheme (owner ruling): eases energy costs and inflation, slightly positive for the pound, bullish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.079794
-    },
-    {
-      "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-      "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797323628.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.056286
-    },
-    {
-      "title": "Stock futures are higher as investors await wholesale inflation report: Live updates",
-      "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797323262.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "inflation",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.055628
-    },
-    {
-      "title": "UK wage growth grinds to halt and unemployment rises",
-      "url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1797323066.0,
-      "direction": -1,
-      "confidence": 0.55,
-      "driver": "jobs",
-      "reason": "UK news reads weak, which is bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.064493
-    },
-    {
-      "title": "Pay growth fails to outstrip price rises for first time in more than three years",
-      "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1797321831.0,
-      "direction": 0,
-      "confidence": 0.1,
-      "driver": "growth",
-      "reason": "Could not tell whether this is UK or US news.",
-      "in_24h": true,
-      "base_w": 0.044276
-    },
-    {
-      "title": "Pay growth fails to outstrip price rises for first time in more than three years",
-      "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Business",
-      "also_reported_by": [],
-      "published_ts": 1797321831.0,
-      "direction": 1,
-      "confidence": 0.55,
-      "driver": "growth",
-      "reason": "UK news reads strong, which is bullish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.061987
-    },
-    {
-      "title": "'Some of them I do not like', Trump on G20 leaders",
-      "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1797320548.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.042491
-    },
-    {
-      "title": "Treasury yields steady as traders brace for wholesale inflation data",
-      "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797319564.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "inflation",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.049404
-    },
-    {
-      "title": "Full speech: Putin tells G20 Ukraine war was not an \u2018invasion\u2019",
-      "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1797318182.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.031507
-    },
-    {
-      "title": "Short-dated gilts: why savvy UK savers are flocking to government bonds",
-      "url": "https://www.theguardian.com/money/2026/dec/15/short-dated-gilts-uk-savers-government-bonds-pay-less-tax-interest",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1797318014.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "rates",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.054841
-    },
-    {
-      "title": "Earnings and employment from Pay As You Earn Real Time Information, UK: December 2026",
-      "url": "https://www.ons.gov.uk/releases/earningsandemploymentfrompayasyouearnrealtimeinformationukdecember2026",
-      "title_withheld": false,
-      "source": "ONS",
-      "also_reported_by": [],
-      "published_ts": 1797318000.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "jobs",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.078309
-    },
-    {
-      "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
-      "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1797314264.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.027785
-    },
-    {
-      "title": "Chris Mason: Burnham and Johnson in row over UK's position on Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1797313823.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.034243
-    },
-    {
-      "title": "Household spending power eroded ahead of Christmas",
-      "url": "https://news.sky.com/story/wage-growth-slowdown-gathers-steam-ahead-of-christmas-13623963",
-      "title_withheld": false,
-      "source": "Sky News Business",
-      "also_reported_by": [],
-      "published_ts": 1797313320.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.047172
+      "base_w": 0.06263
     }
   ],
-  "neutral_stories_24h": 37,
+  "neutral_stories_24h": 60,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
