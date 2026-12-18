@@ -1,5 +1,5 @@
 {
-  "generated_ts": 1797560441,
+  "generated_ts": 1797592858,
   "window_hours": 72,
   "note": "Report only. Nothing is removed or re-weighted by this file; the owner decides which sites to drop.",
   "thresholds": {
@@ -10,11 +10,11 @@
   },
   "sources": {
     "CNBC World Markets": {
-      "stories": 44,
-      "directional": 5,
-      "kept": 44,
+      "stories": 42,
+      "directional": 6,
+      "kept": 42,
       "absorbed": 0,
-      "weight_share_24h": 0.282,
+      "weight_share_24h": 0.411,
       "self_conflicts": 0,
       "cross_conflicts": 0,
       "cross_checked": 2,
@@ -23,37 +23,37 @@
       "cross_conflict_rate": null
     },
     "Al Jazeera": {
-      "stories": 30,
-      "directional": 3,
-      "kept": 30,
-      "absorbed": 0,
-      "weight_share_24h": 0.307,
+      "stories": 31,
+      "directional": 4,
+      "kept": 29,
+      "absorbed": 2,
+      "weight_share_24h": 0.037,
       "self_conflicts": 0,
       "cross_conflicts": 0,
-      "cross_checked": 2,
+      "cross_checked": 1,
       "kinds": {},
       "self_conflict_rate": 0.0,
       "cross_conflict_rate": null
     },
     "Guardian Business": {
-      "stories": 25,
-      "directional": 3,
-      "kept": 25,
+      "stories": 26,
+      "directional": 2,
+      "kept": 26,
       "absorbed": 0,
-      "weight_share_24h": 0.163,
+      "weight_share_24h": 0.052,
       "self_conflicts": 0,
       "cross_conflicts": 2,
       "cross_checked": 2,
       "kinds": {},
-      "self_conflict_rate": 0.0,
+      "self_conflict_rate": null,
       "cross_conflict_rate": null
     },
     "BBC Top Stories": {
-      "stories": 21,
-      "directional": 3,
-      "kept": 20,
+      "stories": 22,
+      "directional": 4,
+      "kept": 21,
       "absorbed": 1,
-      "weight_share_24h": 0.125,
+      "weight_share_24h": 0.268,
       "self_conflicts": 0,
       "cross_conflicts": 1,
       "cross_checked": 1,
@@ -66,18 +66,18 @@
       "directional": 3,
       "kept": 13,
       "absorbed": 1,
-      "weight_share_24h": 0.057,
+      "weight_share_24h": 0.232,
       "self_conflicts": 0,
-      "cross_conflicts": 0,
-      "cross_checked": 1,
+      "cross_conflicts": 1,
+      "cross_checked": 2,
       "kinds": {},
       "self_conflict_rate": 0.0,
       "cross_conflict_rate": null
     },
     "ONS": {
-      "stories": 9,
+      "stories": 10,
       "directional": 0,
-      "kept": 9,
+      "kept": 10,
       "absorbed": 0,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
@@ -92,7 +92,7 @@
       "directional": 2,
       "kept": 3,
       "absorbed": 3,
-      "weight_share_24h": 0.02,
+      "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
       "cross_checked": 0,
@@ -115,13 +115,13 @@
     },
     "Sky News Business": {
       "stories": 5,
-      "directional": 2,
+      "directional": 1,
       "kept": 5,
       "absorbed": 0,
-      "weight_share_24h": 0.046,
+      "weight_share_24h": 0.0,
       "self_conflicts": 0,
-      "cross_conflicts": 1,
-      "cross_checked": 1,
+      "cross_conflicts": 0,
+      "cross_checked": 0,
       "kinds": {},
       "self_conflict_rate": null,
       "cross_conflict_rate": null
@@ -153,5 +153,9 @@
       "cross_conflict_rate": null
     }
   },
-  "flags": {}
+  "flags": {
+    "CNBC World Markets": [
+      "supplies 41% of the 24h directional signal"
+    ]
+  }
 }

@@ -1,28 +1,258 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1797560441,
+  "generated_ts": 1797592858,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
-      "score": 0.0,
-      "label": "neutral",
-      "articles": 0
+      "score": -0.169,
+      "label": "mildly bearish",
+      "articles": 2
     },
     "6h": {
-      "score": -0.885,
-      "label": "strongly bearish",
+      "score": 0.159,
+      "label": "mildly bullish",
       "articles": 3
     },
     "24h": {
-      "score": -0.241,
-      "label": "mildly bearish",
-      "articles": 12
+      "score": 0.09,
+      "label": "neutral",
+      "articles": 13
     }
   },
   "scorers_24h": {
-    "rules": 62
+    "rules": 58
   },
   "headlines": [
+    {
+      "title": "Illegal construction cartel rigged bids for repairs on schools, hospitals and charities, CMA says \u2013 business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1797592479.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.691519
+    },
+    {
+      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [
+        "Al Jazeera"
+      ],
+      "published_ts": 1797591432.0,
+      "direction": -1,
+      "confidence": 0.7,
+      "driver": "energy",
+      "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.573146
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [
+        "Al Jazeera"
+      ],
+      "published_ts": 1797591310.0,
+      "direction": 1,
+      "confidence": 0.6,
+      "driver": "war",
+      "reason": "Ukrainian assault on Russia: positive for the pound, bullish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.475756
+    },
+    {
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1797590665.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.46601
+    },
+    {
+      "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
+      "url": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1797586881.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "growth",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.577813
+    },
+    {
+      "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1797582131.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.496122
+    },
+    {
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Business",
+      "also_reported_by": [],
+      "published_ts": 1797581532.0,
+      "direction": 1,
+      "confidence": 0.55,
+      "driver": "rates",
+      "reason": "UK news reads strong, which is bullish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.486676
+    },
+    {
+      "title": "Expert picks apart Trump\u2019s defence of Epstein files veto",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797580489.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.268947
+    },
+    {
+      "title": "US\u2019s Bessent says the dollar\u2019s reign will endure. Why he\u2019s probably right",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797579700.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.262223
+    },
+    {
+      "title": "US military strike on boat in the Caribbean kills three people",
+      "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797578633.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.253396
+    },
+    {
+      "title": "Retail sales, Great Britain: November 2026 time series",
+      "url": "https://www.ons.gov.uk/releases/retailsalesgreatbritainnovember2026timeseries",
+      "title_withheld": false,
+      "source": "ONS",
+      "also_reported_by": [],
+      "published_ts": 1797577200.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "growth",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.605019
+    },
+    {
+      "title": "Retail sales, Great Britain: November 2026",
+      "url": "https://www.ons.gov.uk/releases/retailsalesgreatbritainnovember2026",
+      "title_withheld": false,
+      "source": "ONS",
+      "also_reported_by": [],
+      "published_ts": 1797577200.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "growth",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.605019
+    },
+    {
+      "title": "'Judge me on the cost of living' says PM",
+      "url": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Business",
+      "also_reported_by": [],
+      "published_ts": 1797573623.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.377586
+    },
+    {
+      "title": "Strongest Black Friday effect for three years fails to ignite retail sales",
+      "url": "https://news.sky.com/story/strongest-black-friday-effect-for-three-years-fails-to-ignite-retail-sales-13625177",
+      "title_withheld": false,
+      "source": "Sky News Business",
+      "also_reported_by": [],
+      "published_ts": 1797572640.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "growth",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.365861
+    },
+    {
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [
+        "CNBC Economy"
+      ],
+      "published_ts": 1797566283.0,
+      "direction": 0,
+      "confidence": 0.1,
+      "driver": "inflation",
+      "reason": "Could not tell whether this is UK or US news.",
+      "in_24h": true,
+      "base_w": 0.255726
+    },
+    {
+      "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1797561537.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.183
+    },
     {
       "title": "Republicans defy Trump and override veto to release Epstein files",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
@@ -35,7 +265,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.343537
+      "base_w": 0.121393
     },
     {
       "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
@@ -49,7 +279,21 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.414101
+      "base_w": 0.146328
+    },
+    {
+      "title": "As films like Avengers supercharge the UK economy, the industry's jobs market still needs a hero",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1797554567.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "jobs",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.146323
     },
     {
       "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
@@ -65,21 +309,7 @@
       "driver": "inflation",
       "reason": "Could not tell whether this is UK or US news.",
       "in_24h": true,
-      "base_w": 0.45776
-    },
-    {
-      "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1797552000.0,
-      "direction": -1,
-      "confidence": 0.7,
-      "driver": "energy",
-      "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.305076
+      "base_w": 0.161755
     },
     {
       "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
@@ -93,7 +323,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.379379
+      "base_w": 0.134058
     },
     {
       "title": "Trump blasts Congress for overriding his Epstein files bill",
@@ -107,7 +337,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.249947
+      "base_w": 0.088322
     },
     {
       "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
@@ -121,7 +351,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.349835
+      "base_w": 0.123618
     },
     {
       "title": "Cramer's Kimberly-Clark buy level \u2014 plus, Amazon's trillion-dollar ambitions",
@@ -135,7 +365,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.309604
+      "base_w": 0.109402
     },
     {
       "title": "US population grows at lowest rate since records began, as more people leave than enter",
@@ -149,7 +379,7 @@
       "driver": "rates",
       "reason": "US news reads strong, which is bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.254893
+      "base_w": 0.090069
     },
     {
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
@@ -163,7 +393,7 @@
       "driver": "growth",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.509034
+      "base_w": 0.179873
     },
     {
       "title": "Congress overrides Trump\u2019s Epstein files veto: What happens next?",
@@ -177,7 +407,21 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.202382
+      "base_w": 0.071514
+    },
+    {
+      "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1797537498.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.101534
     },
     {
       "title": "Citi upgrades this dollar store on low-income spending improvement as wealthy take hit from stagnant market",
@@ -191,7 +435,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.282899
+      "base_w": 0.099966
     },
     {
       "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
@@ -205,7 +449,7 @@
       "driver": "energy",
       "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.281188
+      "base_w": 0.099361
     },
     {
       "title": "Iran attacks most tankers in single day since start of war",
@@ -219,7 +463,7 @@
       "driver": "energy",
       "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.186409
+      "base_w": 0.06587
     },
     {
       "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
@@ -233,7 +477,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.277914
+      "base_w": 0.098204
     },
     {
       "title": "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
@@ -247,7 +491,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.270922
+      "base_w": 0.095734
     },
     {
       "title": "US House votes to approve Chinese car ban, sends to Trump",
@@ -261,7 +505,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.17662
+      "base_w": 0.062411
     },
     {
       "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
@@ -275,7 +519,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.308907
+      "base_w": 0.109156
     },
     {
       "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
@@ -289,7 +533,7 @@
       "driver": "politics",
       "reason": "US political uncertainty: negative for that currency, bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.264386
+      "base_w": 0.093424
     },
     {
       "title": "Labour is finally getting serious about cutting energy costs. About time too | Nils Pratley",
@@ -303,7 +547,7 @@
       "driver": "energy",
       "reason": "UK help with energy bills (owner ruling): eases inflation pressure, positive for the pound, bullish for GBP/USD. Overrides the energy rule.",
       "in_24h": true,
-      "base_w": 0.282606
+      "base_w": 0.099862
     },
     {
       "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
@@ -317,7 +561,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.200518
+      "base_w": 0.070856
     },
     {
       "title": "Why did Donald Trump veto the Epstein files transparency bill?",
@@ -331,7 +575,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.155423
+      "base_w": 0.054921
     },
     {
       "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
@@ -345,7 +589,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.209178
+      "base_w": 0.073916
     },
     {
       "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
@@ -359,7 +603,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.13345
+      "base_w": 0.047156
     },
     {
       "title": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil",
@@ -373,7 +617,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.200155
+      "base_w": 0.070727
     },
     {
       "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
@@ -387,7 +631,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.224657
+      "base_w": 0.079385
     },
     {
       "title": "Democrats vow to override Trump\u2019s veto of Epstein files bill",
@@ -401,7 +645,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.127661
+      "base_w": 0.04511
     },
     {
       "title": "Bank of England leaves interest rates on hold at 4%",
@@ -415,7 +659,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.220076
+      "base_w": 0.077767
     },
     {
       "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
@@ -429,7 +673,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.302673
+      "base_w": 0.106953
     },
     {
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
@@ -443,7 +687,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.302673
+      "base_w": 0.106953
     },
     {
       "title": "What could Iran\u2019s \u2018new phase\u2019 for the Strait of Hormuz look like?",
@@ -457,7 +701,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.117306
+      "base_w": 0.041452
     },
     {
       "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
@@ -471,7 +715,21 @@
       "driver": "rates",
       "reason": "Could not tell whether this is UK or US news.",
       "in_24h": true,
-      "base_w": 0.164889
+      "base_w": 0.058265
+    },
+    {
+      "title": "Alleged China spy Alice Huang 'to be charged soon'",
+      "url": "https://news.sky.com/story/alice-huang-to-be-indicted-in-us-soon-says-trump-official-13624933",
+      "title_withheld": false,
+      "source": "Sky News Business",
+      "also_reported_by": [],
+      "published_ts": 1797518040.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.063442
     },
     {
       "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
@@ -485,7 +743,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.151461
+      "base_w": 0.05352
     },
     {
       "title": "What's happening to UK interest rates and what does it mean for mortgages?",
@@ -499,7 +757,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.162789
+      "base_w": 0.057523
     },
     {
       "title": "Staff and customers relieved budget retailer Poundland saved",
@@ -513,7 +771,7 @@
       "driver": "politics",
       "reason": "UK Budget well received / borrowing costs easing (owner ruling): positive for the pound, bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.160476
+      "base_w": 0.056706
     },
     {
       "title": "Correspondence: Open letters between HM Treasury and Bank of England, December 2026",
@@ -527,7 +785,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.19575
+      "base_w": 0.069171
     },
     {
       "title": "Monetary Policy Committee dates for 2028",
@@ -541,7 +799,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.190672
+      "base_w": 0.067376
     },
     {
       "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
@@ -555,7 +813,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.190672
+      "base_w": 0.067376
     },
     {
       "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
@@ -569,7 +827,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.190672
+      "base_w": 0.067376
     },
     {
       "title": "UK interest rates could rise today; EU fines TikTok \u00a31.6bn for harmful \u2018addictive design\u2019 \u2013 business live",
@@ -583,318 +841,10 @@
       "driver": "rates",
       "reason": "UK news reads strong, which is bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.126978
-    },
-    {
-      "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1797505240.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.119062
-    },
-    {
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1797505094.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.084646
-    },
-    {
-      "title": "Poundland sold to little-known Blackburn property investor, saving 10,000 jobs",
-      "url": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1797504709.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "jobs",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.11705
-    },
-    {
-      "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
-      "url": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797503401.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "politics",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.096204
-    },
-    {
-      "title": "Poundland saviour pledges \u00a350m investment to rebuild discounter",
-      "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798",
-      "title_withheld": false,
-      "source": "Sky News Business",
-      "also_reported_by": [],
-      "published_ts": 1797502080.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.10758
-    },
-    {
-      "title": "Veto over FCA boss could protect against \u2018dangerous\u2019 Trump-style appointments, MP argues",
-      "url": "https://www.theguardian.com/business/2026/dec/17/treasury-committee-demands-powers-to-veto-appointment-of-fca-chair",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1797499925.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.100392
-    },
-    {
-      "title": "Trump vetoes Epstein files bill minutes before deadline",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1797499868.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.071577
-    },
-    {
-      "title": "Foreign direct investment involving UK companies: 2025",
-      "url": "https://www.ons.gov.uk/releases/foreigndirectinvestmentinvolvingukcompanies2025",
-      "title_withheld": false,
-      "source": "ONS",
-      "also_reported_by": [],
-      "published_ts": 1797499800.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.142843
-    },
-    {
-      "title": "Preliminary current price estimates of UK own-account data assets: 2011 to 2024",
-      "url": "https://www.ons.gov.uk/releases/preliminarycurrentpriceestimatesofukownaccountdataassets2011to2024",
-      "title_withheld": false,
-      "source": "ONS",
-      "also_reported_by": [],
-      "published_ts": 1797499800.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.142843
-    },
-    {
-      "title": "Business insights and impact on the UK economy: 17 December 2026",
-      "url": "https://www.ons.gov.uk/releases/businessinsightsandimpactontheukeconomy17december2026",
-      "title_withheld": false,
-      "source": "ONS",
-      "also_reported_by": [],
-      "published_ts": 1797499800.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "growth",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.142843
-    },
-    {
-      "title": "Trump vetoes Epstein files bill: What happens next?",
-      "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1797499375.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.056363
-    },
-    {
-      "title": "Tobacco group Imperial Brands rejects \u00a328.8bn offer from US and Japanese rivals",
-      "url": "https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1797499273.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.098313
-    },
-    {
-      "title": "Bank of England's pre-Christmas cheer could yet be a rate hike postponed",
-      "url": "https://news.sky.com/story/bank-of-englands-pre-christmas-cheer-could-yet-be-a-rate-hike-postponed-13624727",
-      "title_withheld": false,
-      "source": "Sky News Business",
-      "also_reported_by": [],
-      "published_ts": 1797498060.0,
-      "direction": 1,
-      "confidence": 0.55,
-      "driver": "rates",
-      "reason": "UK news reads strong, which is bullish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.09456
-    },
-    {
-      "title": "Trump defends decision to veto Epstein bill",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1797496630.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.051611
-    },
-    {
-      "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
-      "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797494466.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "energy",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.072222
-    },
-    {
-      "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
-      "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797492563.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.067944
-    },
-    {
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Business",
-      "also_reported_by": [],
-      "published_ts": 1797488525.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.069634
-    },
-    {
-      "title": "Rising food prices deepen pressure on families",
-      "url": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Business",
-      "also_reported_by": [],
-      "published_ts": 1797488152.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "inflation",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.068806
-    },
-    {
-      "title": "\u2018Mini-fracked\u2019 gas could power Yorkshire datacentre despite fracking ban",
-      "url": "https://www.theguardian.com/environment/2026/dec/17/west-newton-yorkshire-datacentre-bitcoin-fracking-ban",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1797487206.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "energy",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.066748
-    },
-    {
-      "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1797487205.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.066746
-    },
-    {
-      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-      "title_withheld": false,
-      "source": "CNBC Economy",
-      "also_reported_by": [],
-      "published_ts": 1797479532.0,
-      "direction": -1,
-      "confidence": 0.5,
-      "driver": "energy",
-      "reason": "Energy prices rising or supply tightening: negative for the pound, bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.044724
-    },
-    {
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Business",
-      "also_reported_by": [],
-      "published_ts": 1797478081.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.049804
+      "base_w": 0.044869
     }
   ],
-  "neutral_stories_24h": 52,
+  "neutral_stories_24h": 48,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
