@@ -1,28 +1,128 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1797542081,
+  "generated_ts": 1797560441,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
-      "score": -1.0,
-      "label": "strongly bearish",
-      "articles": 1
+      "score": 0.0,
+      "label": "neutral",
+      "articles": 0
     },
     "6h": {
-      "score": -0.337,
-      "label": "mildly bearish",
-      "articles": 5
+      "score": -0.885,
+      "label": "strongly bearish",
+      "articles": 3
     },
     "24h": {
-      "score": -0.093,
-      "label": "neutral",
-      "articles": 11
+      "score": -0.241,
+      "label": "mildly bearish",
+      "articles": 12
     }
   },
   "scorers_24h": {
-    "rules": 64
+    "rules": 62
   },
   "headlines": [
+    {
+      "title": "Republicans defy Trump and override veto to release Epstein files",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797555700.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.343537
+    },
+    {
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1797554568.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.414101
+    },
+    {
+      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [
+        "CNBC Economy"
+      ],
+      "published_ts": 1797552010.0,
+      "direction": 0,
+      "confidence": 0.1,
+      "driver": "inflation",
+      "reason": "Could not tell whether this is UK or US news.",
+      "in_24h": true,
+      "base_w": 0.45776
+    },
+    {
+      "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797552000.0,
+      "direction": -1,
+      "confidence": 0.7,
+      "driver": "energy",
+      "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.305076
+    },
+    {
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1797551839.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.379379
+    },
+    {
+      "title": "Trump blasts Congress for overriding his Epstein files bill",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797545789.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.249947
+    },
+    {
+      "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+      "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1797543631.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.349835
+    },
     {
       "title": "Cramer's Kimberly-Clark buy level \u2014 plus, Amazon's trillion-dollar ambitions",
       "url": "https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html",
@@ -35,7 +135,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.558064
+      "base_w": 0.309604
     },
     {
       "title": "US population grows at lowest rate since records began, as more people leave than enter",
@@ -49,7 +149,7 @@
       "driver": "rates",
       "reason": "US news reads strong, which is bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.459446
+      "base_w": 0.254893
     },
     {
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
@@ -63,7 +163,7 @@
       "driver": "growth",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.917537
+      "base_w": 0.509034
     },
     {
       "title": "Congress overrides Trump\u2019s Epstein files veto: What happens next?",
@@ -77,7 +177,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.364795
+      "base_w": 0.202382
     },
     {
       "title": "Citi upgrades this dollar store on low-income spending improvement as wealthy take hit from stagnant market",
@@ -91,7 +191,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.509927
+      "base_w": 0.282899
     },
     {
       "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
@@ -105,7 +205,7 @@
       "driver": "energy",
       "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.506844
+      "base_w": 0.281188
     },
     {
       "title": "Iran attacks most tankers in single day since start of war",
@@ -119,7 +219,7 @@
       "driver": "energy",
       "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.336004
+      "base_w": 0.186409
     },
     {
       "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
@@ -133,7 +233,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.500942
+      "base_w": 0.277914
     },
     {
       "title": "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
@@ -147,7 +247,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.488339
+      "base_w": 0.270922
     },
     {
       "title": "US House votes to approve Chinese car ban, sends to Trump",
@@ -161,7 +261,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.318359
+      "base_w": 0.17662
     },
     {
       "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
@@ -175,7 +275,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.556806
+      "base_w": 0.308907
     },
     {
       "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
@@ -189,7 +289,7 @@
       "driver": "politics",
       "reason": "US political uncertainty: negative for that currency, bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.476558
+      "base_w": 0.264386
     },
     {
       "title": "Labour is finally getting serious about cutting energy costs. About time too | Nils Pratley",
@@ -203,7 +303,7 @@
       "driver": "energy",
       "reason": "UK help with energy bills (owner ruling): eases inflation pressure, positive for the pound, bullish for GBP/USD. Overrides the energy rule.",
       "in_24h": true,
-      "base_w": 0.509398
+      "base_w": 0.282606
     },
     {
       "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
@@ -217,7 +317,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.361435
+      "base_w": 0.200518
     },
     {
       "title": "Why did Donald Trump veto the Epstein files transparency bill?",
@@ -231,7 +331,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.280152
+      "base_w": 0.155423
     },
     {
       "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
@@ -245,7 +345,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.377045
+      "base_w": 0.209178
     },
     {
       "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
@@ -259,7 +359,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.240544
+      "base_w": 0.13345
     },
     {
       "title": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil",
@@ -273,7 +373,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.360781
+      "base_w": 0.200155
     },
     {
       "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
@@ -287,7 +387,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.404946
+      "base_w": 0.224657
     },
     {
       "title": "Democrats vow to override Trump\u2019s veto of Epstein files bill",
@@ -301,7 +401,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.230109
+      "base_w": 0.127661
     },
     {
       "title": "Bank of England leaves interest rates on hold at 4%",
@@ -315,7 +415,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.396689
+      "base_w": 0.220076
     },
     {
       "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
@@ -329,7 +429,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.545571
+      "base_w": 0.302673
     },
     {
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
@@ -343,7 +443,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.545571
+      "base_w": 0.302673
     },
     {
       "title": "What could Iran\u2019s \u2018new phase\u2019 for the Strait of Hormuz look like?",
@@ -357,7 +457,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.211445
+      "base_w": 0.117306
     },
     {
       "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
@@ -371,7 +471,7 @@
       "driver": "rates",
       "reason": "Could not tell whether this is UK or US news.",
       "in_24h": true,
-      "base_w": 0.297212
+      "base_w": 0.164889
     },
     {
       "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
@@ -385,7 +485,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.273009
+      "base_w": 0.151461
     },
     {
       "title": "What's happening to UK interest rates and what does it mean for mortgages?",
@@ -399,7 +499,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.293428
+      "base_w": 0.162789
     },
     {
       "title": "Staff and customers relieved budget retailer Poundland saved",
@@ -413,7 +513,7 @@
       "driver": "politics",
       "reason": "UK Budget well received / borrowing costs easing (owner ruling): positive for the pound, bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.289258
+      "base_w": 0.160476
     },
     {
       "title": "Correspondence: Open letters between HM Treasury and Bank of England, December 2026",
@@ -427,7 +527,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.35284
+      "base_w": 0.19575
     },
     {
       "title": "Monetary Policy Committee dates for 2028",
@@ -441,7 +541,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.343688
+      "base_w": 0.190672
     },
     {
       "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
@@ -455,7 +555,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.343688
+      "base_w": 0.190672
     },
     {
       "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
@@ -469,7 +569,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.343688
+      "base_w": 0.190672
     },
     {
       "title": "UK interest rates could rise today; EU fines TikTok \u00a31.6bn for harmful \u2018addictive design\u2019 \u2013 business live",
@@ -483,7 +583,7 @@
       "driver": "rates",
       "reason": "UK news reads strong, which is bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.228878
+      "base_w": 0.126978
     },
     {
       "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
@@ -497,7 +597,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.214609
+      "base_w": 0.119062
     },
     {
       "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
@@ -511,7 +611,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.152576
+      "base_w": 0.084646
     },
     {
       "title": "Poundland sold to little-known Blackburn property investor, saving 10,000 jobs",
@@ -525,7 +625,7 @@
       "driver": "jobs",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.210983
+      "base_w": 0.11705
     },
     {
       "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
@@ -539,7 +639,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.173409
+      "base_w": 0.096204
     },
     {
       "title": "Poundland saviour pledges \u00a350m investment to rebuild discounter",
@@ -553,7 +653,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.193914
+      "base_w": 0.10758
     },
     {
       "title": "Veto over FCA boss could protect against \u2018dangerous\u2019 Trump-style appointments, MP argues",
@@ -567,7 +667,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.180957
+      "base_w": 0.100392
     },
     {
       "title": "Trump vetoes Epstein files bill minutes before deadline",
@@ -581,7 +681,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.129019
+      "base_w": 0.071577
     },
     {
       "title": "Foreign direct investment involving UK companies: 2025",
@@ -595,7 +695,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.257475
+      "base_w": 0.142843
     },
     {
       "title": "Preliminary current price estimates of UK own-account data assets: 2011 to 2024",
@@ -609,7 +709,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.257475
+      "base_w": 0.142843
     },
     {
       "title": "Business insights and impact on the UK economy: 17 December 2026",
@@ -623,7 +723,7 @@
       "driver": "growth",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.257475
+      "base_w": 0.142843
     },
     {
       "title": "Trump vetoes Epstein files bill: What happens next?",
@@ -637,7 +737,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.101595
+      "base_w": 0.056363
     },
     {
       "title": "Tobacco group Imperial Brands rejects \u00a328.8bn offer from US and Japanese rivals",
@@ -651,7 +751,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.17721
+      "base_w": 0.098313
     },
     {
       "title": "Bank of England's pre-Christmas cheer could yet be a rate hike postponed",
@@ -665,7 +765,7 @@
       "driver": "rates",
       "reason": "UK news reads strong, which is bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.170445
+      "base_w": 0.09456
     },
     {
       "title": "Trump defends decision to veto Epstein bill",
@@ -679,7 +779,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.093029
+      "base_w": 0.051611
     },
     {
       "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
@@ -693,7 +793,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.130181
+      "base_w": 0.072222
     },
     {
       "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
@@ -707,7 +807,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.122469
+      "base_w": 0.067944
     },
     {
       "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
@@ -721,7 +821,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.125516
+      "base_w": 0.069634
     },
     {
       "title": "Rising food prices deepen pressure on families",
@@ -735,7 +835,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.124022
+      "base_w": 0.068806
     },
     {
       "title": "\u2018Mini-fracked\u2019 gas could power Yorkshire datacentre despite fracking ban",
@@ -749,7 +849,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.120314
+      "base_w": 0.066748
     },
     {
       "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
@@ -763,7 +863,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.12031
+      "base_w": 0.066746
     },
     {
       "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
@@ -777,7 +877,7 @@
       "driver": "energy",
       "reason": "Energy prices rising or supply tightening: negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.080616
+      "base_w": 0.044724
     },
     {
       "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
@@ -791,138 +891,10 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.089773
-    },
-    {
-      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797470577.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.060481
-    },
-    {
-      "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
-      "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797470058.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.059482
-    },
-    {
-      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1797467457.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.045599
-    },
-    {
-      "title": "Interest rate vote on knife-edge ahead of decision",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Business",
-      "also_reported_by": [],
-      "published_ts": 1797466049.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "rates",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.061018
-    },
-    {
-      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Business",
-      "also_reported_by": [],
-      "published_ts": 1797465662.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "politics",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.060265
-    },
-    {
-      "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
-      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [
-        "CNBC Economy"
-      ],
-      "published_ts": 1797465661.0,
-      "direction": -1,
-      "confidence": 0.55,
-      "driver": "rates",
-      "reason": "US news reads strong, which is bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.051654
-    },
-    {
-      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-      "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797462729.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.047016
-    },
-    {
-      "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-      "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797462602.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.046825
-    },
-    {
-      "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
-      "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797461042.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.044538
+      "base_w": 0.049804
     }
   ],
-  "neutral_stories_24h": 54,
+  "neutral_stories_24h": 52,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
