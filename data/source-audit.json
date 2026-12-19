@@ -1,5 +1,5 @@
 {
-  "generated_ts": 1797695701,
+  "generated_ts": 1797711383,
   "window_hours": 72,
   "note": "Report only. Nothing is removed or re-weighted by this file; the owner decides which sites to drop.",
   "thresholds": {
@@ -10,11 +10,11 @@
   },
   "sources": {
     "CNBC World Markets": {
-      "stories": 36,
+      "stories": 34,
       "directional": 5,
-      "kept": 36,
+      "kept": 34,
       "absorbed": 0,
-      "weight_share_24h": 0.255,
+      "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
       "cross_checked": 0,
@@ -24,9 +24,22 @@
     },
     "Al Jazeera": {
       "stories": 30,
-      "directional": 3,
+      "directional": 4,
       "kept": 28,
       "absorbed": 2,
+      "weight_share_24h": 0.839,
+      "self_conflicts": 0,
+      "cross_conflicts": 0,
+      "cross_checked": 0,
+      "kinds": {},
+      "self_conflict_rate": 0.0,
+      "cross_conflict_rate": null
+    },
+    "BBC Top Stories": {
+      "stories": 17,
+      "directional": 3,
+      "kept": 16,
+      "absorbed": 1,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
@@ -36,9 +49,9 @@
       "cross_conflict_rate": null
     },
     "Guardian Business": {
-      "stories": 18,
+      "stories": 16,
       "directional": 2,
-      "kept": 18,
+      "kept": 16,
       "absorbed": 0,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
@@ -48,25 +61,12 @@
       "self_conflict_rate": null,
       "cross_conflict_rate": null
     },
-    "BBC Top Stories": {
-      "stories": 16,
-      "directional": 3,
-      "kept": 15,
-      "absorbed": 1,
-      "weight_share_24h": 0.263,
-      "self_conflicts": 0,
-      "cross_conflicts": 0,
-      "cross_checked": 0,
-      "kinds": {},
-      "self_conflict_rate": 0.0,
-      "cross_conflict_rate": null
-    },
     "BBC Business": {
       "stories": 11,
       "directional": 3,
       "kept": 11,
       "absorbed": 0,
-      "weight_share_24h": 0.481,
+      "weight_share_24h": 0.161,
       "self_conflicts": 0,
       "cross_conflicts": 0,
       "cross_checked": 0,
@@ -154,8 +154,8 @@
     }
   },
   "flags": {
-    "BBC Business": [
-      "supplies 48% of the 24h directional signal"
+    "Al Jazeera": [
+      "supplies 84% of the 24h directional signal"
     ]
   }
 }

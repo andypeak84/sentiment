@@ -1,6 +1,6 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1797695701,
+  "generated_ts": 1797711383,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
@@ -9,20 +9,62 @@
       "articles": 0
     },
     "6h": {
-      "score": 0.0,
-      "label": "neutral",
-      "articles": 0
+      "score": -1.0,
+      "label": "strongly bearish",
+      "articles": 1
     },
     "24h": {
-      "score": 0.036,
-      "label": "neutral",
-      "articles": 4
+      "score": -1.0,
+      "label": "strongly bearish",
+      "articles": 2
     }
   },
   "scorers_24h": {
-    "rules": 29
+    "rules": 21
   },
   "headlines": [
+    {
+      "title": "Gas station explosion injures several and destroys cars in Nigeria",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797700944.0,
+      "direction": -1,
+      "confidence": 0.5,
+      "driver": "energy",
+      "reason": "Energy prices rising or supply tightening: negative for the pound, bearish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.286135
+    },
+    {
+      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797700775.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.284588
+    },
+    {
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1797695999.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.305186
+    },
     {
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
@@ -35,7 +77,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.454155
+      "base_w": 0.274573
     },
     {
       "title": "Russian strike kills a child in Ukraine\u2019s Zaporizhzhia",
@@ -49,7 +91,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.325236
+      "base_w": 0.196631
     },
     {
       "title": "Russia kills one, injures three in attacks on Ukraine\u2019s Zaporizhzhia",
@@ -63,7 +105,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.297583
+      "base_w": 0.179913
     },
     {
       "title": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says",
@@ -77,7 +119,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.396859
+      "base_w": 0.239933
     },
     {
       "title": "Proposed $7bn US weapons deal for Israel: What we know",
@@ -91,7 +133,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.228205
+      "base_w": 0.137968
     },
     {
       "title": "Trump presses South Korea on trade gap, troop costs at summit",
@@ -105,7 +147,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.333867
+      "base_w": 0.20185
     },
     {
       "title": "Cambridge chancellor denies misconduct towards students after university investigation",
@@ -119,7 +161,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.26519
+      "base_w": 0.160329
     },
     {
       "title": "Trump threatens to pull US troops from South Korea over trade deficit",
@@ -133,7 +175,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.178181
+      "base_w": 0.107724
     },
     {
       "title": "White House accused of \u2018bypassing Congress\u2019 in $6bn arms sale to Israel",
@@ -147,7 +189,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.157195
+      "base_w": 0.095037
     },
     {
       "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
@@ -161,7 +203,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.119901
+      "base_w": 0.07249
     },
     {
       "title": "Bolivian teachers clash with police at rally against education reforms",
@@ -175,7 +217,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.092772
+      "base_w": 0.056088
     },
     {
       "title": "Trump threatens to pull US troops in meeting with South Korean leader",
@@ -189,7 +231,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.070392
+      "base_w": 0.042557
     },
     {
       "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
@@ -203,7 +245,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.097313
+      "base_w": 0.058834
     },
     {
       "title": "Cuba\u2019s GDP collapses, US imposes new sanctions: What we know",
@@ -217,7 +259,7 @@
       "driver": "growth",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.054938
+      "base_w": 0.033215
     },
     {
       "title": "US government to extend Trump tariff refunds to small importers",
@@ -231,7 +273,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.051927
+      "base_w": 0.031394
     },
     {
       "title": "And the award for passing the buck goes to \u2026 Howard Lutnick\u2019s Nvidia testimony",
@@ -245,7 +287,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.087447
+      "base_w": 0.052869
     },
     {
       "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
@@ -259,7 +301,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.084263
+      "base_w": 0.050943
     },
     {
       "title": "Gas bills to rise by \u00a3237 a year from January",
@@ -273,164 +315,10 @@
       "driver": "energy",
       "reason": "UK gas or energy prices rising, a rise of unstated size (owner ruling): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.08281
-    },
-    {
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797623660.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "inflation",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.059448
-    },
-    {
-      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-      "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797620505.0,
-      "direction": 1,
-      "confidence": 0.45,
-      "driver": "politics",
-      "reason": "US political uncertainty: negative for that currency, bullish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.053724
-    },
-    {
-      "title": "Five market surprises JPMorgan Asset Management says could happen in 2027",
-      "url": "https://www.cnbc.com/2026/12/18/-jpmorgan-asset-management-2027-market-surprises.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797618354.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.05014
-    },
-    {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1797618179.0,
-      "direction": 1,
-      "confidence": 0.6,
-      "driver": "war",
-      "reason": "Ukrainian assault on Russia: positive for the pound, bullish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.04155
-    },
-    {
-      "title": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-      "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797617723.0,
-      "direction": 0,
-      "confidence": 0.1,
-      "driver": "growth",
-      "reason": "Could not tell whether this is UK or US news.",
-      "in_24h": true,
-      "base_w": 0.049135
-    },
-    {
-      "title": "US farm bill passes Senate, heads to Trump for signature",
-      "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1797616687.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.031686
-    },
-    {
-      "title": "\u2018Get on with\u2019 delivering \u00a35bn Leeds tram, Rachel Reeves tells ministers",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1797614112.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.051052
-    },
-    {
-      "title": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
-      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797613862.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "rates",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.043409
-    },
-    {
-      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797613790.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.043309
-    },
-    {
-      "title": "Russian strike sets wooden Ukrainian church ablaze",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1797610659.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.026113
-    },
-    {
-      "title": "Senate passes farm bill, sending bipartisan legislation to Trump's desk",
-      "url": "https://www.cnbc.com/2026/12/18/senate-passes-farm-bill-sends-to-trumps-desk.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797610274.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.038688
+      "base_w": 0.050065
     }
   ],
-  "neutral_stories_24h": 26,
+  "neutral_stories_24h": 19,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
