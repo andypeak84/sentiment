@@ -1,5 +1,5 @@
 {
-  "generated_ts": 1797677249,
+  "generated_ts": 1797695701,
   "window_hours": 72,
   "note": "Report only. Nothing is removed or re-weighted by this file; the owner decides which sites to drop.",
   "thresholds": {
@@ -14,10 +14,10 @@
       "directional": 5,
       "kept": 36,
       "absorbed": 0,
-      "weight_share_24h": 0.356,
+      "weight_share_24h": 0.255,
       "self_conflicts": 0,
       "cross_conflicts": 0,
-      "cross_checked": 1,
+      "cross_checked": 0,
       "kinds": {},
       "self_conflict_rate": 0.0,
       "cross_conflict_rate": null
@@ -36,9 +36,9 @@
       "cross_conflict_rate": null
     },
     "Guardian Business": {
-      "stories": 21,
+      "stories": 18,
       "directional": 2,
-      "kept": 21,
+      "kept": 18,
       "absorbed": 0,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
@@ -49,11 +49,11 @@
       "cross_conflict_rate": null
     },
     "BBC Top Stories": {
-      "stories": 18,
+      "stories": 16,
       "directional": 3,
-      "kept": 17,
+      "kept": 15,
       "absorbed": 1,
-      "weight_share_24h": 0.228,
+      "weight_share_24h": 0.263,
       "self_conflicts": 0,
       "cross_conflicts": 0,
       "cross_checked": 0,
@@ -62,14 +62,14 @@
       "cross_conflict_rate": null
     },
     "BBC Business": {
-      "stories": 14,
+      "stories": 11,
       "directional": 3,
-      "kept": 13,
-      "absorbed": 1,
-      "weight_share_24h": 0.416,
+      "kept": 11,
+      "absorbed": 0,
+      "weight_share_24h": 0.481,
       "self_conflicts": 0,
       "cross_conflicts": 0,
-      "cross_checked": 1,
+      "cross_checked": 0,
       "kinds": {},
       "self_conflict_rate": 0.0,
       "cross_conflict_rate": null
@@ -140,9 +140,9 @@
       "cross_conflict_rate": null
     },
     "HM Treasury": {
-      "stories": 2,
+      "stories": 1,
       "directional": 0,
-      "kept": 2,
+      "kept": 1,
       "absorbed": 0,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
@@ -155,7 +155,7 @@
   },
   "flags": {
     "BBC Business": [
-      "supplies 42% of the 24h directional signal"
+      "supplies 48% of the 24h directional signal"
     ]
   }
 }
