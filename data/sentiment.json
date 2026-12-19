@@ -1,6 +1,6 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1797628192,
+  "generated_ts": 1797646400,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
@@ -9,20 +9,76 @@
       "articles": 0
     },
     "6h": {
-      "score": 0.909,
-      "label": "strongly bullish",
-      "articles": 3
+      "score": -1.0,
+      "label": "strongly bearish",
+      "articles": 1
     },
     "24h": {
-      "score": 0.551,
-      "label": "strongly bullish",
+      "score": -0.011,
+      "label": "neutral",
       "articles": 7
     }
   },
   "scorers_24h": {
-    "rules": 34
+    "rules": 31
   },
   "headlines": [
+    {
+      "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797641561.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.342461
+    },
+    {
+      "title": "Cuba\u2019s GDP collapses, US imposes new sanctions: What we know",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797633837.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "growth",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.267279
+    },
+    {
+      "title": "US government to extend Trump tariff refunds to small importers",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797632080.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "politics",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.252626
+    },
+    {
+      "title": "Gas bills to rise by \u00a3237 a year from January",
+      "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Business",
+      "also_reported_by": [],
+      "published_ts": 1797629185.0,
+      "direction": -1,
+      "confidence": 0.55,
+      "driver": "energy",
+      "reason": "UK gas or energy prices rising, a rise of unstated size (owner ruling): negative for the pound, bearish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.402874
+    },
     {
       "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
       "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
@@ -35,7 +91,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.518782
+      "base_w": 0.289217
     },
     {
       "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
@@ -49,7 +105,7 @@
       "driver": "politics",
       "reason": "US political uncertainty: negative for that currency, bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.46883
+      "base_w": 0.261369
     },
     {
       "title": "Five market surprises JPMorgan Asset Management says could happen in 2027",
@@ -63,7 +119,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.43756
+      "base_w": 0.243936
     },
     {
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -79,7 +135,7 @@
       "driver": "war",
       "reason": "Ukrainian assault on Russia: positive for the pound, bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.362591
+      "base_w": 0.202142
     },
     {
       "title": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
@@ -93,7 +149,7 @@
       "driver": "growth",
       "reason": "Could not tell whether this is UK or US news.",
       "in_24h": true,
-      "base_w": 0.428789
+      "base_w": 0.239046
     },
     {
       "title": "US farm bill passes Senate, heads to Trump for signature",
@@ -107,7 +163,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.276512
+      "base_w": 0.154153
     },
     {
       "title": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
@@ -121,7 +177,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.378821
+      "base_w": 0.21119
     },
     {
       "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
@@ -135,7 +191,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.377947
+      "base_w": 0.210702
     },
     {
       "title": "Russian strike sets wooden Ukrainian church ablaze",
@@ -149,7 +205,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.227879
+      "base_w": 0.127041
     },
     {
       "title": "Senate passes farm bill, sending bipartisan legislation to Trump's desk",
@@ -163,7 +219,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.337622
+      "base_w": 0.188221
     },
     {
       "title": "Family offices butt heads as they try to boost headcount",
@@ -177,7 +233,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.326896
+      "base_w": 0.182242
     },
     {
       "title": "Illegal construction cartel rigged bids for repairs on schools, hospitals and charities, CMA says \u2013 business live",
@@ -191,23 +247,21 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.222523
+      "base_w": 0.124055
     },
     {
       "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
       "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
       "title_withheld": false,
       "source": "CNBC World Markets",
-      "also_reported_by": [
-        "Al Jazeera"
-      ],
+      "also_reported_by": [],
       "published_ts": 1797591432.0,
       "direction": -1,
       "confidence": 0.7,
       "driver": "energy",
       "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.184432
+      "base_w": 0.102819
     },
     {
       "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
@@ -221,7 +275,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.149957
+      "base_w": 0.0836
     },
     {
       "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
@@ -235,7 +289,7 @@
       "driver": "growth",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.185934
+      "base_w": 0.103657
     },
     {
       "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
@@ -249,7 +303,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.159647
+      "base_w": 0.089002
     },
     {
       "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
@@ -263,7 +317,7 @@
       "driver": "rates",
       "reason": "UK news reads strong, which is bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.156607
+      "base_w": 0.087307
     },
     {
       "title": "Expert picks apart Trump\u2019s defence of Epstein files veto",
@@ -277,7 +331,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.086544
+      "base_w": 0.048248
     },
     {
       "title": "US\u2019s Bessent says the dollar\u2019s reign will endure. Why he\u2019s probably right",
@@ -291,7 +345,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.084381
+      "base_w": 0.047041
     },
     {
       "title": "US military strike on boat in the Caribbean kills three people",
@@ -305,7 +359,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.08154
+      "base_w": 0.045458
     },
     {
       "title": "Retail sales, Great Britain: November 2026 time series",
@@ -319,7 +373,7 @@
       "driver": "growth",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.194689
+      "base_w": 0.108537
     },
     {
       "title": "Retail sales, Great Britain: November 2026",
@@ -333,7 +387,7 @@
       "driver": "growth",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.194689
+      "base_w": 0.108537
     },
     {
       "title": "'Judge me on the cost of living' says PM",
@@ -347,7 +401,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.121503
+      "base_w": 0.067737
     },
     {
       "title": "Strongest Black Friday effect for three years fails to ignite retail sales",
@@ -361,7 +415,7 @@
       "driver": "growth",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.11773
+      "base_w": 0.065634
     },
     {
       "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
@@ -377,7 +431,7 @@
       "driver": "inflation",
       "reason": "Could not tell whether this is UK or US news.",
       "in_24h": true,
-      "base_w": 0.08229
+      "base_w": 0.045876
     },
     {
       "title": "Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto",
@@ -391,7 +445,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.058887
+      "base_w": 0.032829
     },
     {
       "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
@@ -405,113 +459,13 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.058887
-    },
-    {
-      "title": "Republicans defy Trump and override veto to release Epstein files",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1797555700.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.039063
-    },
-    {
-      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1797554568.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.047087
-    },
-    {
-      "title": "As films like Avengers supercharge the UK economy, the industry's jobs market still needs a hero",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1797554567.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "jobs",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.047085
-    },
-    {
-      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [
-        "CNBC Economy"
-      ],
-      "published_ts": 1797552010.0,
-      "direction": 0,
-      "confidence": 0.1,
-      "driver": "inflation",
-      "reason": "Could not tell whether this is UK or US news.",
-      "in_24h": true,
-      "base_w": 0.052051
-    },
-    {
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1797551839.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.043139
-    },
-    {
-      "title": "Trump blasts Congress for overriding his Epstein files bill",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1797545789.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.028421
-    },
-    {
-      "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
-      "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797543631.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.039779
+      "base_w": 0.032829
     }
   ],
-  "neutral_stories_24h": 30,
+  "neutral_stories_24h": 26,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
-    "ok": 11,
+    "ok": 10,
     "total": 11
   },
   "disclaimer": "Informational only. Not financial advice."
