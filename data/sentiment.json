@@ -1,28 +1,98 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1797783000,
+  "generated_ts": 1797798890,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
+      "score": 0.0,
+      "label": "neutral",
+      "articles": 0
+    },
+    "6h": {
       "score": 1.0,
       "label": "strongly bullish",
       "articles": 1
     },
-    "6h": {
+    "24h": {
       "score": 0.044,
       "label": "neutral",
       "articles": 3
-    },
-    "24h": {
-      "score": 0.021,
-      "label": "neutral",
-      "articles": 4
     }
   },
   "scorers_24h": {
-    "rules": 17
+    "rules": 20
   },
   "headlines": [
+    {
+      "title": "Who is Iran\u2019s new oil minister, Hamid Bovard?",
+      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797797948.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "energy",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.388083
+    },
+    {
+      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797796883.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "politics",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.375044
+    },
+    {
+      "title": "3 big things we're watching in the holiday-shortened trading week ahead",
+      "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1797790715.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.461544
+    },
+    {
+      "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump\u2019s desk",
+      "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797789317.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.294197
+    },
+    {
+      "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797785188.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.257688
+    },
     {
       "title": "What\u2019s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
       "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
@@ -35,7 +105,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.389215
+      "base_w": 0.233744
     },
     {
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -49,7 +119,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.481564
+      "base_w": 0.289205
     },
     {
       "title": "US Senate scraps Trump\u2019s Colombia ambassador pick, stalls Saudi nomination",
@@ -63,7 +133,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.378014
+      "base_w": 0.227017
     },
     {
       "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
@@ -77,7 +147,7 @@
       "driver": "politics",
       "reason": "US political uncertainty: negative for that currency, bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.369961
+      "base_w": 0.222181
     },
     {
       "title": "Trump\u2019s Iran dilemma: Is \u2018no war, no peace\u2019 working?",
@@ -91,7 +161,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.360608
+      "base_w": 0.216564
     },
     {
       "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here\u2019s how to get it",
@@ -105,7 +175,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.494921
+      "base_w": 0.297226
     },
     {
       "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
@@ -121,7 +191,7 @@
       "driver": "energy",
       "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.438005
+      "base_w": 0.263045
     },
     {
       "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
@@ -135,7 +205,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.284913
+      "base_w": 0.171105
     },
     {
       "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
@@ -149,7 +219,7 @@
       "driver": "war",
       "reason": "Ukrainian assault on Russia: positive for the pound, bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.280522
+      "base_w": 0.168468
     },
     {
       "title": "Eisenkot\u2019s Gaza strategy mixes Trump diplomacy with renewed war threats",
@@ -163,7 +233,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.270419
+      "base_w": 0.162401
     },
     {
       "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
@@ -177,7 +247,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.395678
+      "base_w": 0.237625
     },
     {
       "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
@@ -191,7 +261,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.349693
+      "base_w": 0.210009
     },
     {
       "title": "Why has Nigeria\u2019s national power grid crashed again?",
@@ -205,7 +275,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.060432
+      "base_w": 0.036293
     },
     {
       "title": "Police fire tear gas as anti-government protests sweep France",
@@ -219,7 +289,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.04846
+      "base_w": 0.029103
     },
     {
       "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
@@ -233,38 +303,10 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.052381
-    },
-    {
-      "title": "Gas station explosion injures several and destroys cars in Nigeria",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1797700944.0,
-      "direction": -1,
-      "confidence": 0.5,
-      "driver": "energy",
-      "reason": "Energy prices rising or supply tightening: negative for the pound, bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.028739
-    },
-    {
-      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1797700775.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.028583
+      "base_w": 0.031458
     }
   ],
-  "neutral_stories_24h": 13,
+  "neutral_stories_24h": 17,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
