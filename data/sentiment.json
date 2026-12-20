@@ -1,6 +1,6 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1797731791,
+  "generated_ts": 1797763875,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
@@ -9,20 +9,34 @@
       "articles": 0
     },
     "6h": {
-      "score": 0.0,
-      "label": "neutral",
-      "articles": 0
+      "score": -1.0,
+      "label": "strongly bearish",
+      "articles": 1
     },
     "24h": {
       "score": -1.0,
       "label": "strongly bearish",
-      "articles": 1
+      "articles": 2
     }
   },
   "scorers_24h": {
-    "rules": 17
+    "rules": 12
   },
   "headlines": [
+    {
+      "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+      "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797758673.0,
+      "direction": -1,
+      "confidence": 0.6,
+      "driver": "energy",
+      "reason": "Middle East oil disruption (owner: generally negative for the pound): negative for the pound, bearish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.338494
+    },
     {
       "title": "Why has Nigeria\u2019s national power grid crashed again?",
       "url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
@@ -35,7 +49,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.312569
+      "base_w": 0.111636
     },
     {
       "title": "Police fire tear gas as anti-government protests sweep France",
@@ -49,7 +63,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.250647
+      "base_w": 0.08952
     },
     {
       "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
@@ -63,7 +77,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.270928
+      "base_w": 0.096764
     },
     {
       "title": "Gas station explosion injures several and destroys cars in Nigeria",
@@ -77,7 +91,7 @@
       "driver": "energy",
       "reason": "Energy prices rising or supply tightening: negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.148644
+      "base_w": 0.053089
     },
     {
       "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
@@ -91,7 +105,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.14784
+      "base_w": 0.052802
     },
     {
       "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
@@ -105,7 +119,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.158541
+      "base_w": 0.056624
     },
     {
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -119,7 +133,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.142637
+      "base_w": 0.050944
     },
     {
       "title": "Russian strike kills a child in Ukraine\u2019s Zaporizhzhia",
@@ -133,7 +147,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.102148
+      "base_w": 0.036483
     },
     {
       "title": "Russia kills one, injures three in attacks on Ukraine\u2019s Zaporizhzhia",
@@ -147,7 +161,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.093463
+      "base_w": 0.033381
     },
     {
       "title": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says",
@@ -161,7 +175,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.124642
+      "base_w": 0.044517
     },
     {
       "title": "Proposed $7bn US weapons deal for Israel: What we know",
@@ -175,94 +189,10 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.071673
-    },
-    {
-      "title": "Trump presses South Korea on trade gap, troop costs at summit",
-      "url": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797677435.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.104858
-    },
-    {
-      "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-      "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1797675940.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "politics",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.083289
-    },
-    {
-      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1797670502.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.055962
-    },
-    {
-      "title": "White House accused of \u2018bypassing Congress\u2019 in $6bn arms sale to Israel",
-      "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1797666597.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.04937
-    },
-    {
-      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1797651204.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.037658
-    },
-    {
-      "title": "Bolivian teachers clash with police at rally against education reforms",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1797650164.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.029137
+      "base_w": 0.025598
     }
   ],
-  "neutral_stories_24h": 16,
+  "neutral_stories_24h": 10,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
