@@ -1,5 +1,5 @@
 {
-  "generated_ts": 1797711383,
+  "generated_ts": 1797731791,
   "window_hours": 72,
   "note": "Report only. Nothing is removed or re-weighted by this file; the owner decides which sites to drop.",
   "thresholds": {
@@ -9,12 +9,12 @@
     "min_stories_for_a_rate": 3
   },
   "sources": {
-    "CNBC World Markets": {
-      "stories": 34,
-      "directional": 5,
-      "kept": 34,
-      "absorbed": 0,
-      "weight_share_24h": 0.0,
+    "Al Jazeera": {
+      "stories": 31,
+      "directional": 4,
+      "kept": 29,
+      "absorbed": 2,
+      "weight_share_24h": 1.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
       "cross_checked": 0,
@@ -22,12 +22,12 @@
       "self_conflict_rate": 0.0,
       "cross_conflict_rate": null
     },
-    "Al Jazeera": {
-      "stories": 30,
+    "CNBC World Markets": {
+      "stories": 28,
       "directional": 4,
       "kept": 28,
-      "absorbed": 2,
-      "weight_share_24h": 0.839,
+      "absorbed": 0,
+      "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
       "cross_checked": 0,
@@ -62,11 +62,11 @@
       "cross_conflict_rate": null
     },
     "BBC Business": {
-      "stories": 11,
+      "stories": 9,
       "directional": 3,
-      "kept": 11,
+      "kept": 9,
       "absorbed": 0,
-      "weight_share_24h": 0.161,
+      "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
       "cross_checked": 0,
@@ -87,11 +87,11 @@
       "self_conflict_rate": null,
       "cross_conflict_rate": null
     },
-    "CNBC Economy": {
-      "stories": 5,
-      "directional": 2,
-      "kept": 2,
-      "absorbed": 3,
+    "Sky News Business": {
+      "stories": 4,
+      "directional": 1,
+      "kept": 4,
+      "absorbed": 0,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
@@ -100,11 +100,11 @@
       "self_conflict_rate": null,
       "cross_conflict_rate": null
     },
-    "Sky News Business": {
+    "CNBC Economy": {
       "stories": 4,
       "directional": 1,
-      "kept": 4,
-      "absorbed": 0,
+      "kept": 2,
+      "absorbed": 2,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
@@ -155,7 +155,7 @@
   },
   "flags": {
     "Al Jazeera": [
-      "supplies 84% of the 24h directional signal"
+      "supplies 100% of the 24h directional signal"
     ]
   }
 }
