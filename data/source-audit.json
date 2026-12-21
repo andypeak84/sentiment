@@ -1,5 +1,5 @@
 {
-  "generated_ts": 1797818857,
+  "generated_ts": 1797857995,
   "window_hours": 72,
   "note": "Report only. Nothing is removed or re-weighted by this file; the owner decides which sites to drop.",
   "thresholds": {
@@ -10,10 +10,10 @@
   },
   "sources": {
     "Al Jazeera": {
-      "stories": 34,
-      "directional": 5,
-      "kept": 31,
-      "absorbed": 3,
+      "stories": 31,
+      "directional": 4,
+      "kept": 29,
+      "absorbed": 2,
       "weight_share_24h": 0.352,
       "self_conflicts": 0,
       "cross_conflicts": 0,
@@ -24,7 +24,7 @@
     },
     "CNBC World Markets": {
       "stories": 18,
-      "directional": 3,
+      "directional": 2,
       "kept": 18,
       "absorbed": 0,
       "weight_share_24h": 0.648,
@@ -32,14 +32,14 @@
       "cross_conflicts": 0,
       "cross_checked": 0,
       "kinds": {},
-      "self_conflict_rate": 0.0,
+      "self_conflict_rate": null,
       "cross_conflict_rate": null
     },
     "BBC Top Stories": {
-      "stories": 11,
-      "directional": 2,
-      "kept": 10,
-      "absorbed": 1,
+      "stories": 8,
+      "directional": 1,
+      "kept": 8,
+      "absorbed": 0,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
@@ -61,33 +61,7 @@
       "self_conflict_rate": null,
       "cross_conflict_rate": null
     },
-    "BBC Business": {
-      "stories": 3,
-      "directional": 2,
-      "kept": 3,
-      "absorbed": 0,
-      "weight_share_24h": 0.0,
-      "self_conflicts": 0,
-      "cross_conflicts": 0,
-      "cross_checked": 0,
-      "kinds": {},
-      "self_conflict_rate": null,
-      "cross_conflict_rate": null
-    },
-    "ONS": {
-      "stories": 2,
-      "directional": 0,
-      "kept": 2,
-      "absorbed": 0,
-      "weight_share_24h": 0.0,
-      "self_conflicts": 0,
-      "cross_conflicts": 0,
-      "cross_checked": 0,
-      "kinds": {},
-      "self_conflict_rate": null,
-      "cross_conflict_rate": null
-    },
-    "Sky News Business": {
+    "HM Treasury": {
       "stories": 1,
       "directional": 0,
       "kept": 1,
@@ -100,11 +74,11 @@
       "self_conflict_rate": null,
       "cross_conflict_rate": null
     },
-    "CNBC Economy": {
+    "BBC Business": {
       "stories": 1,
-      "directional": 0,
-      "kept": 0,
-      "absorbed": 1,
+      "directional": 1,
+      "kept": 1,
+      "absorbed": 0,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,

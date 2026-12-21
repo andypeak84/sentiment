@@ -1,6 +1,6 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1797818857,
+  "generated_ts": 1797857995,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
@@ -20,9 +20,121 @@
     }
   },
   "scorers_24h": {
-    "rules": 20
+    "rules": 25
   },
   "headlines": [
+    {
+      "title": "Markets shrug off US export control legislation on chip sales to China \u2013 business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1797856671.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.670881
+    },
+    {
+      "title": "Russia\u2019s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+      "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1797849785.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.307355
+    },
+    {
+      "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+      "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1797848981.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "rates",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.44929
+    },
+    {
+      "title": "Correspondence: Recommendations for the Prudential Regulation Committee: 2026 response",
+      "url": "https://www.gov.uk/government/publications/recommendations-for-the-prudential-regulation-committee-2026-response",
+      "title_withheld": false,
+      "source": "HM Treasury",
+      "also_reported_by": [],
+      "published_ts": 1797847200.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.707219
+    },
+    {
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1797846089.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.341225
+    },
+    {
+      "title": "Tobacco firm Imperial Brands receives fresh \u00a329bn bid from US and Japanese rivals",
+      "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1797844573.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.455031
+    },
+    {
+      "title": "Plans for overhaul of UK corporate reporting put savers at risk, campaigners warn",
+      "url": "https://www.theguardian.com/business/2026/dec/21/uk-corporate-reporting-rules-changes-letter-campaign-groups-experts",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1797843630.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "rates",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.441467
+    },
+    {
+      "title": "Treasury yields hold steady as holiday-shortened week begins",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1797842475.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "rates",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.364632
+    },
     {
       "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
       "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
@@ -35,7 +147,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.364912
+      "base_w": 0.103932
     },
     {
       "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
@@ -49,7 +161,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.312849
+      "base_w": 0.089104
     },
     {
       "title": "Local New York governments sue Trump over Lake Ontario name change",
@@ -63,7 +175,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.212874
+      "base_w": 0.06063
     },
     {
       "title": "Who is Iran\u2019s new oil minister, Hamid Bovard?",
@@ -77,7 +189,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.204478
+      "base_w": 0.058238
     },
     {
       "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
@@ -91,7 +203,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.197608
+      "base_w": 0.056282
     },
     {
       "title": "3 big things we're watching in the holiday-shortened trading week ahead",
@@ -105,7 +217,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.243184
+      "base_w": 0.069262
     },
     {
       "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump\u2019s desk",
@@ -119,7 +231,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.15501
+      "base_w": 0.044149
     },
     {
       "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
@@ -133,7 +245,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.135774
+      "base_w": 0.03867
     },
     {
       "title": "What\u2019s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
@@ -147,7 +259,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.123158
+      "base_w": 0.035077
     },
     {
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -161,7 +273,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.15238
+      "base_w": 0.0434
     },
     {
       "title": "US Senate scraps Trump\u2019s Colombia ambassador pick, stalls Saudi nomination",
@@ -175,7 +287,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.119614
+      "base_w": 0.034068
     },
     {
       "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
@@ -189,7 +301,7 @@
       "driver": "politics",
       "reason": "US political uncertainty: negative for that currency, bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.117066
+      "base_w": 0.033342
     },
     {
       "title": "Trump\u2019s Iran dilemma: Is \u2018no war, no peace\u2019 working?",
@@ -203,7 +315,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.114106
+      "base_w": 0.032499
     },
     {
       "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here\u2019s how to get it",
@@ -217,23 +329,21 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.156606
+      "base_w": 0.044604
     },
     {
       "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
       "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
       "title_withheld": false,
       "source": "CNBC World Markets",
-      "also_reported_by": [
-        "Al Jazeera"
-      ],
+      "also_reported_by": [],
       "published_ts": 1797773194.0,
       "direction": -1,
       "confidence": 0.7,
       "driver": "energy",
       "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.138596
+      "base_w": 0.039474
     },
     {
       "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
@@ -247,7 +357,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.090154
+      "base_w": 0.025677
     },
     {
       "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
@@ -261,52 +371,10 @@
       "driver": "war",
       "reason": "Ukrainian assault on Russia: positive for the pound, bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.088765
-    },
-    {
-      "title": "Eisenkot\u2019s Gaza strategy mixes Trump diplomacy with renewed war threats",
-      "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1797770801.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "rates",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.085568
-    },
-    {
-      "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
-      "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797770027.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "energy",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.125203
-    },
-    {
-      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-      "url": "https://www.cnbc.com/2026/12/20/congress-approves-sweeping-overhaul-of-college-sports.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797766177.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.110652
+      "base_w": 0.025282
     }
   ],
-  "neutral_stories_24h": 17,
+  "neutral_stories_24h": 22,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
