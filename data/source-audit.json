@@ -1,5 +1,5 @@
 {
-  "generated_ts": 1797798890,
+  "generated_ts": 1797818857,
   "window_hours": 72,
   "note": "Report only. Nothing is removed or re-weighted by this file; the owner decides which sites to drop.",
   "thresholds": {
@@ -11,9 +11,9 @@
   "sources": {
     "Al Jazeera": {
       "stories": 34,
-      "directional": 6,
-      "kept": 30,
-      "absorbed": 4,
+      "directional": 5,
+      "kept": 31,
+      "absorbed": 3,
       "weight_share_24h": 0.352,
       "self_conflicts": 0,
       "cross_conflicts": 0,
@@ -23,9 +23,9 @@
       "cross_conflict_rate": null
     },
     "CNBC World Markets": {
-      "stories": 21,
+      "stories": 18,
       "directional": 3,
-      "kept": 21,
+      "kept": 18,
       "absorbed": 0,
       "weight_share_24h": 0.648,
       "self_conflicts": 0,
@@ -36,9 +36,9 @@
       "cross_conflict_rate": null
     },
     "BBC Top Stories": {
-      "stories": 14,
+      "stories": 11,
       "directional": 2,
-      "kept": 13,
+      "kept": 10,
       "absorbed": 1,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
@@ -87,11 +87,11 @@
       "self_conflict_rate": null,
       "cross_conflict_rate": null
     },
-    "CNBC Economy": {
-      "stories": 2,
+    "Sky News Business": {
+      "stories": 1,
       "directional": 0,
-      "kept": 0,
-      "absorbed": 2,
+      "kept": 1,
+      "absorbed": 0,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
@@ -100,11 +100,11 @@
       "self_conflict_rate": null,
       "cross_conflict_rate": null
     },
-    "Sky News Business": {
+    "CNBC Economy": {
       "stories": 1,
       "directional": 0,
-      "kept": 1,
-      "absorbed": 0,
+      "kept": 0,
+      "absorbed": 1,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
