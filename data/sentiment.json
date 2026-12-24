@@ -1,6 +1,6 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1798062979,
+  "generated_ts": 1798082184,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
@@ -14,15 +14,129 @@
       "articles": 1
     },
     "24h": {
-      "score": -0.676,
+      "score": -0.742,
       "label": "strongly bearish",
       "articles": 4
     }
   },
   "scorers_24h": {
-    "rules": 57
+    "rules": 54
   },
   "headlines": [
+    {
+      "title": "SpaceX says it slowed Starlink in Ukraine over \u2018unauthorized drone use\u2019",
+      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798078217.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.352179
+    },
+    {
+      "title": "US judge halts Trump administration\u2019s bid to expel Somali refugees",
+      "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798074761.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.315209
+    },
+    {
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [
+        "BBC Business"
+      ],
+      "published_ts": 1798072769.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.369613
+    },
+    {
+      "title": "US and China extend trade truce by 6 months, Trump administration says",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798072220.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.290527
+    },
+    {
+      "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1798071833.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.430412
+    },
+    {
+      "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798070400.0,
+      "direction": -1,
+      "confidence": 0.7,
+      "driver": "energy",
+      "reason": "Attack on Middle East oil supply (owner ruling: outweighs a falling price): negative for the pound, bearish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.274045
+    },
+    {
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1798070042.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.338643
+    },
+    {
+      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+      "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1798064393.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "rates",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.338997
+    },
     {
       "title": "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
       "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
@@ -35,7 +149,21 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.598487
+      "base_w": 0.323149
+    },
+    {
+      "title": "Why are Democrats calling out Trump\u2019s $25m Red Cross building deal?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798062864.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.215177
     },
     {
       "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
@@ -49,7 +177,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.495326
+      "base_w": 0.267448
     },
     {
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -63,7 +191,21 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.590266
+      "base_w": 0.31871
+    },
+    {
+      "title": "Is Trump planning to invade Cuba? What we know",
+      "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798061607.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.20667
     },
     {
       "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
@@ -77,7 +219,21 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.348749
+      "base_w": 0.188305
+    },
+    {
+      "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+      "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798058569.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.187473
     },
     {
       "title": "\u2018Toyflation\u2019 hits Christmas gift prices in US",
@@ -91,21 +247,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.320421
-    },
-    {
-      "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798055440.0,
-      "direction": -1,
-      "confidence": 0.6,
-      "driver": "energy",
-      "reason": "Middle East oil disruption (owner: generally negative for the pound): negative for the pound, bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.314038
+      "base_w": 0.173009
     },
     {
       "title": "U.S. new home sales drop to more than four-year low in November",
@@ -119,7 +261,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.412905
+      "base_w": 0.222945
     },
     {
       "title": "IBU ban on Russian athletes remains in place after CAS ruling",
@@ -133,21 +275,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.273834
-    },
-    {
-      "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-      "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1798048477.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "rates",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.376733
+      "base_w": 0.147855
     },
     {
       "title": "Argentina approves tax breaks to attract AI data centre investment",
@@ -161,7 +289,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.24274
+      "base_w": 0.131066
     },
     {
       "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
@@ -175,7 +303,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.279683
+      "base_w": 0.151013
     },
     {
       "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
@@ -189,7 +317,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.326662
+      "base_w": 0.176379
     },
     {
       "title": "Iran\u2019s strategy for a wider war and building economic resilience",
@@ -203,7 +331,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.194964
+      "base_w": 0.10527
     },
     {
       "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
@@ -217,7 +345,7 @@
       "driver": "inflation",
       "reason": "US news reads strong, which is bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.27764
+      "base_w": 0.14991
     },
     {
       "title": "Republicans are losing faith in the economy under Trump, surveys show",
@@ -231,7 +359,7 @@
       "driver": "growth",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.270881
+      "base_w": 0.146261
     },
     {
       "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
@@ -245,7 +373,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.301196
+      "base_w": 0.162629
     },
     {
       "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
@@ -259,7 +387,7 @@
       "driver": "energy",
       "reason": "Attack on Middle East oil supply (owner ruling: outweighs a falling price): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.29203
+      "base_w": 0.15768
     },
     {
       "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
@@ -273,7 +401,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.399666
+      "base_w": 0.215797
     },
     {
       "title": "Home Bargains pays out near \u00a360m dividend to one of Britain\u2019s richest families",
@@ -287,7 +415,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.263218
+      "base_w": 0.142123
     },
     {
       "title": "Statutory guidance: Reference Documents for The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020",
@@ -301,7 +429,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.370992
+      "base_w": 0.200314
     },
     {
       "title": "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
@@ -315,7 +443,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.219911
+      "base_w": 0.11874
     },
     {
       "title": "Family values: Trump sons\u2019 business dealings in Democrats\u2019 sights in 2027",
@@ -329,7 +457,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.249499
+      "base_w": 0.134715
     },
     {
       "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
@@ -343,7 +471,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.243793
+      "base_w": 0.131634
     },
     {
       "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
@@ -357,7 +485,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.162695
+      "base_w": 0.087846
     },
     {
       "title": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
@@ -371,7 +499,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.123317
+      "base_w": 0.066584
     },
     {
       "title": "What we know about the planned sale of Red Cross HQ to Trump foundation",
@@ -385,7 +513,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.151664
+      "base_w": 0.08189
     },
     {
       "title": "Santa rally lifts shares at London stock market as oil falls; China \u2018considering rare earth export curbs\u2019 \u2013 business live",
@@ -399,7 +527,7 @@
       "driver": "energy",
       "reason": "Energy prices falling or supply easing: positive for the pound, bullish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.210754
+      "base_w": 0.113795
     },
     {
       "title": "Trump says a shrinking US population is a \u2018major win\u2019 \u2013 but it\u2019s bad news for jobs",
@@ -413,7 +541,7 @@
       "driver": "jobs",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.198021
+      "base_w": 0.10692
     },
     {
       "title": "Are the US and Israel shifting strategy in the war on Iran?",
@@ -427,7 +555,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.102168
+      "base_w": 0.055165
     },
     {
       "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
@@ -441,7 +569,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.102056
+      "base_w": 0.055105
     },
     {
       "title": "Treasury yields are little changed ahead of PCE inflation data",
@@ -455,7 +583,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.152839
+      "base_w": 0.082524
     },
     {
       "title": "The impact of Elon Musk\u2019s aid cuts is beginning to emerge. And the bodycount is rising | Justice Malala",
@@ -469,7 +597,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.176411
+      "base_w": 0.095252
     },
     {
       "title": "Ukrainian debt \u2018unsustainable,\u2019 IMF warns, ahead of holiday ceasefire with Russia",
@@ -483,7 +611,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.146575
+      "base_w": 0.079142
     },
     {
       "title": "Foreign direct investment, contributions to UK trade: 2023",
@@ -497,7 +625,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.237643
+      "base_w": 0.128314
     },
     {
       "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
@@ -511,7 +639,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.093673
+      "base_w": 0.050578
     },
     {
       "title": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
@@ -525,7 +653,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.131067
+      "base_w": 0.070769
     },
     {
       "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
@@ -539,7 +667,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.079231
+      "base_w": 0.04278
     },
     {
       "title": "Qatar\u2019s hedge against Hormuz, and the opportunity beyond it",
@@ -553,7 +681,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.074482
+      "base_w": 0.040216
     },
     {
       "title": "America's relationships and global order will be tested in 2027's electoral supercycle",
@@ -567,7 +695,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.110479
+      "base_w": 0.059652
     },
     {
       "title": "What happened when one of Scotland\u2019s most deprived towns built a community-owned wind turbine?",
@@ -581,7 +709,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.124734
+      "base_w": 0.067349
     },
     {
       "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
@@ -595,7 +723,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.065699
+      "base_w": 0.035474
     },
     {
       "title": "Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting",
@@ -609,7 +737,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.080579
+      "base_w": 0.043508
     },
     {
       "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
@@ -623,7 +751,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.073602
+      "base_w": 0.039741
     },
     {
       "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
@@ -637,7 +765,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.058174
+      "base_w": 0.031411
     },
     {
       "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
@@ -653,178 +781,10 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.08604
-    },
-    {
-      "title": "Trump says 'no immediate plan' for new military action against Iran",
-      "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797995467.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.068747
-    },
-    {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1797992162.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.051525
-    },
-    {
-      "title": "Trump meets Israel\u2019s Eisenkot, says he has \u2018no immediate plan\u2019 on Iran",
-      "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1797990585.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.039186
-    },
-    {
-      "title": "Eisenkot thanks \u2018best friend of Israel\u2019 Trump",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1797988845.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.037058
-    },
-    {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1797988115.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.045249
-    },
-    {
-      "title": "Stock futures tick higher as release of Fed\u2019s preferred inflation gauge looms: Live updates",
-      "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797986690.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "inflation",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.051872
-    },
-    {
-      "title": "Russia pounds Ukraine\u2019s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1797985105.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.032867
-    },
-    {
-      "title": "Why TV prices are beating inflation",
-      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Business",
-      "also_reported_by": [],
-      "published_ts": 1797984097.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "inflation",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.055686
-    },
-    {
-      "title": "Inside Trump's $25m deal to buy American Red Cross building",
-      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1797981430.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.036513
-    },
-    {
-      "title": "Jim Cramer identifies 5 stock market \u2018no-fly zones\u2019 for investors to avoid",
-      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797981164.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.043443
-    },
-    {
-      "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1797980117.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.028005
-    },
-    {
-      "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
-      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1797979083.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.040637
+      "base_w": 0.046457
     }
   ],
-  "neutral_stories_24h": 53,
+  "neutral_stories_24h": 50,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
