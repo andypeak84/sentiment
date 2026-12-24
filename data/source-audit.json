@@ -1,5 +1,5 @@
 {
-  "generated_ts": 1798115366,
+  "generated_ts": 1798149561,
   "window_hours": 72,
   "note": "Report only. Nothing is removed or re-weighted by this file; the owner decides which sites to drop.",
   "thresholds": {
@@ -10,10 +10,36 @@
   },
   "sources": {
     "Al Jazeera": {
-      "stories": 40,
+      "stories": 42,
       "directional": 2,
-      "kept": 37,
-      "absorbed": 3,
+      "kept": 40,
+      "absorbed": 2,
+      "weight_share_24h": 0.203,
+      "self_conflicts": 0,
+      "cross_conflicts": 0,
+      "cross_checked": 1,
+      "kinds": {},
+      "self_conflict_rate": null,
+      "cross_conflict_rate": null
+    },
+    "Guardian Business": {
+      "stories": 31,
+      "directional": 6,
+      "kept": 29,
+      "absorbed": 2,
+      "weight_share_24h": 0.797,
+      "self_conflicts": 3,
+      "cross_conflicts": 0,
+      "cross_checked": 1,
+      "kinds": {},
+      "self_conflict_rate": 0.5,
+      "cross_conflict_rate": null
+    },
+    "CNBC World Markets": {
+      "stories": 30,
+      "directional": 1,
+      "kept": 29,
+      "absorbed": 1,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
@@ -22,36 +48,10 @@
       "self_conflict_rate": null,
       "cross_conflict_rate": null
     },
-    "Guardian Business": {
-      "stories": 32,
-      "directional": 6,
-      "kept": 32,
-      "absorbed": 0,
-      "weight_share_24h": 0.913,
-      "self_conflicts": 3,
-      "cross_conflicts": 0,
-      "cross_checked": 0,
-      "kinds": {},
-      "self_conflict_rate": 0.5,
-      "cross_conflict_rate": null
-    },
-    "CNBC World Markets": {
-      "stories": 32,
-      "directional": 1,
-      "kept": 31,
-      "absorbed": 1,
-      "weight_share_24h": 0.087,
-      "self_conflicts": 0,
-      "cross_conflicts": 0,
-      "cross_checked": 0,
-      "kinds": {},
-      "self_conflict_rate": null,
-      "cross_conflict_rate": null
-    },
     "BBC Top Stories": {
-      "stories": 21,
-      "directional": 1,
-      "kept": 20,
+      "stories": 22,
+      "directional": 0,
+      "kept": 21,
       "absorbed": 1,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
@@ -62,10 +62,10 @@
       "cross_conflict_rate": null
     },
     "BBC Business": {
-      "stories": 4,
+      "stories": 5,
       "directional": 0,
       "kept": 2,
-      "absorbed": 2,
+      "absorbed": 3,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
@@ -138,25 +138,12 @@
       "kinds": {},
       "self_conflict_rate": null,
       "cross_conflict_rate": null
-    },
-    "Federal Reserve": {
-      "stories": 1,
-      "directional": 0,
-      "kept": 1,
-      "absorbed": 0,
-      "weight_share_24h": 0.0,
-      "self_conflicts": 0,
-      "cross_conflicts": 0,
-      "cross_checked": 0,
-      "kinds": {},
-      "self_conflict_rate": null,
-      "cross_conflict_rate": null
     }
   },
   "flags": {
     "Guardian Business": [
       "contradicts itself in 3 of 6 directional stories",
-      "supplies 91% of the 24h directional signal"
+      "supplies 80% of the 24h directional signal"
     ]
   }
 }
