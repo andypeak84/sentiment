@@ -1,5 +1,5 @@
 {
-  "generated_ts": 1798149561,
+  "generated_ts": 1798168168,
   "window_hours": 72,
   "note": "Report only. Nothing is removed or re-weighted by this file; the owner decides which sites to drop.",
   "thresholds": {
@@ -10,14 +10,14 @@
   },
   "sources": {
     "Al Jazeera": {
-      "stories": 42,
+      "stories": 44,
       "directional": 2,
-      "kept": 40,
+      "kept": 42,
       "absorbed": 2,
-      "weight_share_24h": 0.203,
+      "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
-      "cross_checked": 1,
+      "cross_checked": 0,
       "kinds": {},
       "self_conflict_rate": null,
       "cross_conflict_rate": null
@@ -27,10 +27,10 @@
       "directional": 6,
       "kept": 29,
       "absorbed": 2,
-      "weight_share_24h": 0.797,
+      "weight_share_24h": 1.0,
       "self_conflicts": 3,
       "cross_conflicts": 0,
-      "cross_checked": 1,
+      "cross_checked": 0,
       "kinds": {},
       "self_conflict_rate": 0.5,
       "cross_conflict_rate": null
@@ -49,9 +49,9 @@
       "cross_conflict_rate": null
     },
     "BBC Top Stories": {
-      "stories": 22,
+      "stories": 23,
       "directional": 0,
-      "kept": 21,
+      "kept": 22,
       "absorbed": 1,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
@@ -143,7 +143,7 @@
   "flags": {
     "Guardian Business": [
       "contradicts itself in 3 of 6 directional stories",
-      "supplies 80% of the 24h directional signal"
+      "supplies 100% of the 24h directional signal"
     ]
   }
 }
