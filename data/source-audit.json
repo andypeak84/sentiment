@@ -1,5 +1,5 @@
 {
-  "generated_ts": 1798285311,
+  "generated_ts": 1798318516,
   "window_hours": 72,
   "note": "Report only. Nothing is removed or re-weighted by this file; the owner decides which sites to drop.",
   "thresholds": {
@@ -10,23 +10,10 @@
   },
   "sources": {
     "Al Jazeera": {
-      "stories": 37,
-      "directional": 3,
-      "kept": 36,
-      "absorbed": 1,
-      "weight_share_24h": 1.0,
-      "self_conflicts": 0,
-      "cross_conflicts": 0,
-      "cross_checked": 0,
-      "kinds": {},
-      "self_conflict_rate": 0.0,
-      "cross_conflict_rate": null
-    },
-    "Guardian Business": {
-      "stories": 21,
+      "stories": 33,
       "directional": 2,
-      "kept": 19,
-      "absorbed": 2,
+      "kept": 33,
+      "absorbed": 0,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
@@ -48,11 +35,24 @@
       "self_conflict_rate": null,
       "cross_conflict_rate": null
     },
-    "CNBC World Markets": {
-      "stories": 15,
+    "Guardian Business": {
+      "stories": 17,
       "directional": 1,
-      "kept": 14,
-      "absorbed": 1,
+      "kept": 15,
+      "absorbed": 2,
+      "weight_share_24h": 0.0,
+      "self_conflicts": 0,
+      "cross_conflicts": 0,
+      "cross_checked": 0,
+      "kinds": {},
+      "self_conflict_rate": null,
+      "cross_conflict_rate": null
+    },
+    "CNBC World Markets": {
+      "stories": 10,
+      "directional": 0,
+      "kept": 10,
+      "absorbed": 0,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
@@ -86,50 +86,7 @@
       "kinds": {},
       "self_conflict_rate": null,
       "cross_conflict_rate": null
-    },
-    "CNBC Economy": {
-      "stories": 1,
-      "directional": 1,
-      "kept": 0,
-      "absorbed": 1,
-      "weight_share_24h": 0.0,
-      "self_conflicts": 0,
-      "cross_conflicts": 0,
-      "cross_checked": 0,
-      "kinds": {},
-      "self_conflict_rate": null,
-      "cross_conflict_rate": null
-    },
-    "Bank of England": {
-      "stories": 1,
-      "directional": 0,
-      "kept": 1,
-      "absorbed": 0,
-      "weight_share_24h": 0.0,
-      "self_conflicts": 0,
-      "cross_conflicts": 0,
-      "cross_checked": 0,
-      "kinds": {},
-      "self_conflict_rate": null,
-      "cross_conflict_rate": null
-    },
-    "HM Treasury": {
-      "stories": 1,
-      "directional": 0,
-      "kept": 1,
-      "absorbed": 0,
-      "weight_share_24h": 0.0,
-      "self_conflicts": 0,
-      "cross_conflicts": 0,
-      "cross_checked": 0,
-      "kinds": {},
-      "self_conflict_rate": null,
-      "cross_conflict_rate": null
     }
   },
-  "flags": {
-    "Al Jazeera": [
-      "supplies 100% of the 24h directional signal"
-    ]
-  }
+  "flags": {}
 }
