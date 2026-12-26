@@ -1,6 +1,6 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1798235856,
+  "generated_ts": 1798254173,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
@@ -9,9 +9,9 @@
       "articles": 0
     },
     "6h": {
-      "score": -1.0,
-      "label": "strongly bearish",
-      "articles": 1
+      "score": 0.0,
+      "label": "neutral",
+      "articles": 0
     },
     "24h": {
       "score": -1.0,
@@ -20,9 +20,23 @@
     }
   },
   "scorers_24h": {
-    "rules": 20
+    "rules": 16
   },
   "headlines": [
+    {
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1798250626.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.446207
+    },
     {
       "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
@@ -35,7 +49,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.46023
+      "base_w": 0.255687
     },
     {
       "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
@@ -49,7 +63,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.330593
+      "base_w": 0.183665
     },
     {
       "title": "As Trump again threatens Iran, what are the war\u2019s prospects in 2027?",
@@ -63,7 +77,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.326943
+      "base_w": 0.181637
     },
     {
       "title": "Trump says \u2018MERRY CHRISTMAS\u2019 while railing against criminals, immigration",
@@ -77,7 +91,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.291189
+      "base_w": 0.161774
     },
     {
       "title": "How is Iran exporting oil despite the US naval blockade?",
@@ -91,7 +105,7 @@
       "driver": "energy",
       "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.26224
+      "base_w": 0.145691
     },
     {
       "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
@@ -105,7 +119,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.255542
+      "base_w": 0.14197
     },
     {
       "title": "Finland says it likely shot down an armed Russian cruise missile",
@@ -119,7 +133,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.18248
+      "base_w": 0.101379
     },
     {
       "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
@@ -133,7 +147,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.168802
+      "base_w": 0.09378
     },
     {
       "title": "China warns of global economic chaos over US chip law",
@@ -149,7 +163,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.199851
+      "base_w": 0.11103
     },
     {
       "title": "Russia says ceasefire holding as both sides report thousands of violations",
@@ -163,7 +177,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.148634
+      "base_w": 0.082576
     },
     {
       "title": "Why the UK property market\u2019s \u2018tale of two halves\u2019 is expected to continue in 2027",
@@ -177,7 +191,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.249051
+      "base_w": 0.138363
     },
     {
       "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
@@ -191,7 +205,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.16125
+      "base_w": 0.089585
     },
     {
       "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
@@ -205,7 +219,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.088617
+      "base_w": 0.049232
     },
     {
       "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
@@ -219,7 +233,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.074757
+      "base_w": 0.041532
     },
     {
       "title": "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins",
@@ -233,80 +247,10 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.079717
-    },
-    {
-      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1798165565.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "inflation",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.062882
-    },
-    {
-      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1798158804.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.059054
-    },
-    {
-      "title": "Trump says Rubio talks to Cuba \u2018a lot\u2019, calls island a \u2018failed nation\u2019",
-      "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798158085.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.032975
-    },
-    {
-      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1798152949.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.034956
-    },
-    {
-      "title": "What\u2019s behind the $1 trillion US holiday shopping spree?",
-      "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798150101.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "inflation",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.025522
+      "base_w": 0.044288
     }
   ],
-  "neutral_stories_24h": 19,
+  "neutral_stories_24h": 15,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
