@@ -1,6 +1,6 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1798254173,
+  "generated_ts": 1798285311,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
@@ -20,9 +20,79 @@
     }
   },
   "scorers_24h": {
-    "rules": 16
+    "rules": 19
   },
   "headlines": [
+    {
+      "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+      "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1798283609.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.568096
+    },
+    {
+      "title": "US warship seen near Cuba after Trump\u2019s latest threat: What we know so far",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798277741.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.313726
+    },
+    {
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1798277719.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.391881
+    },
+    {
+      "title": "From AI crash to El Ni\u00f1o: five threats to the global economy in 2027",
+      "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1798272016.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "growth",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.45688
+    },
+    {
+      "title": "War and inflation define uncertain future prospects for Iranians",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798266405.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "inflation",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.218055
+    },
     {
       "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
@@ -35,7 +105,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.446207
+      "base_w": 0.164275
     },
     {
       "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
@@ -49,7 +119,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.255687
+      "base_w": 0.094133
     },
     {
       "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
@@ -63,7 +133,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.183665
+      "base_w": 0.067618
     },
     {
       "title": "As Trump again threatens Iran, what are the war\u2019s prospects in 2027?",
@@ -77,7 +147,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.181637
+      "base_w": 0.066871
     },
     {
       "title": "Trump says \u2018MERRY CHRISTMAS\u2019 while railing against criminals, immigration",
@@ -91,7 +161,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.161774
+      "base_w": 0.059558
     },
     {
       "title": "How is Iran exporting oil despite the US naval blockade?",
@@ -105,7 +175,21 @@
       "driver": "energy",
       "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.145691
+      "base_w": 0.053637
+    },
+    {
+      "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1798219801.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.085527
     },
     {
       "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
@@ -119,7 +203,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.14197
+      "base_w": 0.052267
     },
     {
       "title": "Finland says it likely shot down an armed Russian cruise missile",
@@ -133,7 +217,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.101379
+      "base_w": 0.037324
     },
     {
       "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
@@ -147,7 +231,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.09378
+      "base_w": 0.034526
     },
     {
       "title": "China warns of global economic chaos over US chip law",
@@ -163,7 +247,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.11103
+      "base_w": 0.040877
     },
     {
       "title": "Russia says ceasefire holding as both sides report thousands of violations",
@@ -177,7 +261,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.082576
+      "base_w": 0.030401
     },
     {
       "title": "Why the UK property market\u2019s \u2018tale of two halves\u2019 is expected to continue in 2027",
@@ -191,7 +275,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.138363
+      "base_w": 0.05094
     },
     {
       "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
@@ -205,52 +289,10 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.089585
-    },
-    {
-      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798188891.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.049232
-    },
-    {
-      "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-      "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798183591.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.041532
-    },
-    {
-      "title": "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins",
-      "url": "https://www.bbc.co.uk/news/videos/cq077n740p29o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1798178639.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.044288
+      "base_w": 0.032981
     }
   ],
-  "neutral_stories_24h": 15,
+  "neutral_stories_24h": 18,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
