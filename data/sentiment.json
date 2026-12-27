@@ -1,6 +1,6 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1798318516,
+  "generated_ts": 1798338942,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
@@ -20,9 +20,51 @@
     }
   },
   "scorers_24h": {
-    "rules": 15
+    "rules": 16
   },
   "headlines": [
+    {
+      "title": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
+      "url": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1798331437.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.392983
+    },
+    {
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798320348.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.220252
+    },
+    {
+      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+      "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798318048.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.204582
+    },
     {
       "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
       "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
@@ -35,7 +77,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.545001
+      "base_w": 0.282961
     },
     {
       "title": "Can the US block China\u2019s access to AI chips?",
@@ -49,7 +91,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.322864
+      "base_w": 0.167629
     },
     {
       "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
@@ -63,7 +105,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.310787
+      "base_w": 0.161358
     },
     {
       "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
@@ -77,7 +119,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.252089
+      "base_w": 0.130883
     },
     {
       "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
@@ -91,7 +133,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.310684
+      "base_w": 0.161305
     },
     {
       "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
@@ -105,7 +147,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.244418
+      "base_w": 0.1269
     },
     {
       "title": "The silver dollar: why 50-plus influencers are fashion and beauty\u2019s hottest ticket",
@@ -119,7 +161,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.353476
+      "base_w": 0.183523
     },
     {
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -133,7 +175,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.20227
+      "base_w": 0.105017
     },
     {
       "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
@@ -147,7 +189,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.195734
+      "base_w": 0.101624
     },
     {
       "title": "US warship seen near Cuba after Trump\u2019s latest threat: What we know so far",
@@ -161,7 +203,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.108093
+      "base_w": 0.056121
     },
     {
       "title": "Russia resumes strikes across Ukraine after ceasefire ends",
@@ -175,7 +217,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.13502
+      "base_w": 0.070102
     },
     {
       "title": "From AI crash to El Ni\u00f1o: five threats to the global economy in 2027",
@@ -189,7 +231,7 @@
       "driver": "growth",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.157415
+      "base_w": 0.081729
     },
     {
       "title": "War and inflation define uncertain future prospects for Iranians",
@@ -203,38 +245,10 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.07513
-    },
-    {
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1798250626.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.0566
-    },
-    {
-      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1798233274.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.032433
+      "base_w": 0.039007
     }
   ],
-  "neutral_stories_24h": 15,
+  "neutral_stories_24h": 16,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
