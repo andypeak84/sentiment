@@ -1,6 +1,6 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1798426319,
+  "generated_ts": 1798467614,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
@@ -9,20 +9,146 @@
       "articles": 0
     },
     "6h": {
-      "score": 0.0,
-      "label": "neutral",
-      "articles": 0
+      "score": -1.0,
+      "label": "strongly bearish",
+      "articles": 1
     },
     "24h": {
       "score": -1.0,
       "label": "strongly bearish",
-      "articles": 1
+      "articles": 2
     }
   },
   "scorers_24h": {
-    "rules": 22
+    "rules": 27
   },
   "headlines": [
+    {
+      "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1798467327.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.594481
+    },
+    {
+      "title": "What we know so far about US attack on Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1798466417.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.481143
+    },
+    {
+      "title": "UK 'concerned' after US military strike on Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1798465874.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.472832
+    },
+    {
+      "title": "From AI bets to oil shocks: turbulent 2026 in six charts",
+      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1798464598.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "energy",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.544634
+    },
+    {
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1798462841.0,
+      "direction": -1,
+      "confidence": 0.55,
+      "driver": "rates",
+      "reason": "US news reads strong, which is bearish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.514776
+    },
+    {
+      "title": "Steel industry calls on UK government for \u00a32.5bn promised investment",
+      "url": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1798462668.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "politics",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.597247
+    },
+    {
+      "title": "Taiwan rejects \u2018erroneous remarks\u2019 after Trump calls it part of China",
+      "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798448786.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.218599
+    },
+    {
+      "title": "US strikes Cuba live: Trump hails Havana port attack as criticism rolls in",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798442158.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.176716
+    },
+    {
+      "title": "Draught plan: why Scotland\u2019s \u2018guest beer\u2019 rule could export cheer to pubs in England and Wales",
+      "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1798437614.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.267293
+    },
     {
       "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
       "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
@@ -35,7 +161,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.574059
+      "base_w": 0.152558
     },
     {
       "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
@@ -51,7 +177,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.544839
+      "base_w": 0.144793
     },
     {
       "title": "Stock futures are slightly lower ahead of final trading week of 2026: Live updates",
@@ -65,7 +191,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.533061
+      "base_w": 0.141663
     },
     {
       "title": "How Trump\u2019s fuel embargo is devastating healthcare in Cuba",
@@ -79,7 +205,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.296931
+      "base_w": 0.07891
     },
     {
       "title": "Trump refuses to sign US Congress\u2019s effort to restrict chip sales to China",
@@ -93,7 +219,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.292523
+      "base_w": 0.077739
     },
     {
       "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
@@ -107,7 +233,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.323511
+      "base_w": 0.085974
     },
     {
       "title": "Trump says he will let export-control bill become law without his signature",
@@ -121,7 +247,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.382758
+      "base_w": 0.101719
     },
     {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -137,7 +263,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.318504
+      "base_w": 0.084644
     },
     {
       "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
@@ -151,7 +277,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.373356
+      "base_w": 0.099221
     },
     {
       "title": "2 big things we're watching in the stock market in the week ahead",
@@ -165,7 +291,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.362425
+      "base_w": 0.096316
     },
     {
       "title": "Trump says he plans to ban US cash transfers to Somalia",
@@ -179,7 +305,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.276466
+      "base_w": 0.073472
     },
     {
       "title": "Trump threatens US remittance ban to stop alleged Somali \u2018scammers\u2019",
@@ -193,7 +319,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.197447
+      "base_w": 0.052472
     },
     {
       "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
@@ -207,7 +333,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.167747
+      "base_w": 0.044579
     },
     {
       "title": "Wartime budget leaves Iranian workers facing runaway inflation",
@@ -221,7 +347,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.142189
+      "base_w": 0.037787
     },
     {
       "title": "Estonian FM Tsahkna: \u2018Putin is boiling Europe like a frog\u2019",
@@ -235,7 +361,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.127951
+      "base_w": 0.034003
     },
     {
       "title": "Russian attacks kill at least 13 across Ukraine",
@@ -249,7 +375,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.120905
+      "base_w": 0.032131
     },
     {
       "title": "Vodafone says \u2018limited information about some customers\u2019 accessed in cyber-attack",
@@ -263,7 +389,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.18413
+      "base_w": 0.048933
     },
     {
       "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
@@ -277,66 +403,10 @@
       "driver": "energy",
       "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.102741
-    },
-    {
-      "title": "There were dark clouds over Australia\u2019s economy this year. Will the sun finally break through in 2027?",
-      "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1798380056.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "growth",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.158616
-    },
-    {
-      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1798375441.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.136782
-    },
-    {
-      "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
-      "url": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1798372852.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "growth",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.125877
-    },
-    {
-      "title": "Trump has not lost his power to shape US politics",
-      "url": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798355084.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.040671
+      "base_w": 0.027304
     }
   ],
-  "neutral_stories_24h": 21,
+  "neutral_stories_24h": 25,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
