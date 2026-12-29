@@ -1,17 +1,17 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1798551187,
+  "generated_ts": 1798584166,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
-      "score": -1.0,
-      "label": "strongly bearish",
-      "articles": 1
+      "score": 0.0,
+      "label": "neutral",
+      "articles": 0
     },
     "6h": {
-      "score": -1.0,
-      "label": "strongly bearish",
-      "articles": 2
+      "score": 0.0,
+      "label": "neutral",
+      "articles": 0
     },
     "24h": {
       "score": -1.0,
@@ -20,9 +20,149 @@
     }
   },
   "scorers_24h": {
-    "rules": 38
+    "rules": 30
   },
   "headlines": [
+    {
+      "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
+      "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1798579907.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.523343
+    },
+    {
+      "title": "Why has Trump attacked Cuba now?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798576966.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.317474
+    },
+    {
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1798576858.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.395469
+    },
+    {
+      "title": "UN Security Council members spar over US strike on Cuba, international law",
+      "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798571705.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.268156
+    },
+    {
+      "title": "Where can you borrow up to $500 fast?",
+      "url": "https://www.cnbc.com/select/how-to-borrow-500-dollars/",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1798570659.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.388956
+    },
+    {
+      "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798570372.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.256927
+    },
+    {
+      "title": "UK PM \u2018can\u2019t support\u2019 but avoids condemning US attack on Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798566182.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.224603
+    },
+    {
+      "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798563891.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.208683
+    },
+    {
+      "title": "Why is Trump doubling down on the Monroe Doctrine now?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798562837.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.201743
+    },
+    {
+      "title": "Russian attack on Ukraine kills three people",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798562699.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.200851
+    },
     {
       "title": "Cuba posed \u2018direct threat to our homeland\u2019, says Trump after U.S. attacks island",
       "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
@@ -35,7 +175,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.575902
+      "base_w": 0.199862
     },
     {
       "title": "Russian attacks kill three in Ukraine\u2019s Zaporizhzhia before prisoner swap",
@@ -49,7 +189,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.383516
+      "base_w": 0.133096
     },
     {
       "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
@@ -63,7 +203,7 @@
       "driver": "rates",
       "reason": "US news reads strong, which is bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.573578
+      "base_w": 0.199056
     },
     {
       "title": "Sanjeev Gupta was once seen as steel\u2019s saviour. Now his empire is collapsing",
@@ -77,7 +217,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.657889
+      "base_w": 0.228315
     },
     {
       "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
@@ -91,7 +231,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.563127
+      "base_w": 0.195429
     },
     {
       "title": "What ties does Cuba have to Russia and China, and could they act?",
@@ -105,7 +245,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.365833
+      "base_w": 0.126959
     },
     {
       "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
@@ -119,7 +259,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.504952
+      "base_w": 0.17524
     },
     {
       "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
@@ -133,7 +273,7 @@
       "driver": "jobs",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.54929
+      "base_w": 0.190627
     },
     {
       "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
@@ -147,7 +287,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.522117
+      "base_w": 0.181197
     },
     {
       "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
@@ -161,7 +301,7 @@
       "driver": "energy",
       "reason": "Energy prices rising or supply tightening: negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.5221
+      "base_w": 0.181191
     },
     {
       "title": "Guidance: Maritime Services Ban and Oil Price Cap: licences and reporting forms",
@@ -175,7 +315,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.735518
+      "base_w": 0.255256
     },
     {
       "title": "Guidance: OFSI General licence INT/2025/5635700",
@@ -189,7 +329,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.735188
+      "base_w": 0.255141
     },
     {
       "title": "Great Britain\u2019s grid operator to spend almost \u00a35bn to keep lights on in 2026",
@@ -203,7 +343,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.498475
+      "base_w": 0.172992
     },
     {
       "title": "CCTV captures moment of US strikes on Cuban shipyard \u2013\u00a0video",
@@ -217,7 +357,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.438286
+      "base_w": 0.152104
     },
     {
       "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
@@ -231,7 +371,7 @@
       "driver": "energy",
       "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.179849
+      "base_w": 0.062415
     },
     {
       "title": "Ukraine on track to connect most renewable energy in almost five years",
@@ -245,7 +385,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.292944
+      "base_w": 0.101664
     },
     {
       "title": "Why has the US struck Cuba and what do we know so far?",
@@ -259,7 +399,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.193059
+      "base_w": 0.066999
     },
     {
       "title": "Democrats push war powers measure after Trump's strikes on Cuba",
@@ -273,7 +413,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.126951
+      "base_w": 0.044057
     },
     {
       "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
@@ -287,7 +427,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.13061
+      "base_w": 0.045327
     },
     {
       "title": "Trump blames Cuba for funding Black Lives Matter protests",
@@ -301,262 +441,10 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.08655
-    },
-    {
-      "title": "Why did Trump strike Cuba now?",
-      "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798497265.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.070887
-    },
-    {
-      "title": "Five key takeaways from Donald Trump\u2019s speech about the US strikes in Cuba",
-      "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798495024.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.065968
-    },
-    {
-      "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
-      "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1798492973.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "inflation",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.092649
-    },
-    {
-      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1798492546.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.076157
-    },
-    {
-      "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-      "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1798488768.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.067462
-    },
-    {
-      "title": "Stocks are hit with a double-whammy \u2014 plus, our Anthropic investment case",
-      "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1798488139.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.079336
-    },
-    {
-      "title": "The housing market is still struggling, but prices keep rising. Here's why",
-      "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1798487815.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "inflation",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.078516
-    },
-    {
-      "title": "The biggest winners of the data center backlash are hyperscalers. Here's why",
-      "url": "https://www.cnbc.com/2026/12/28/the-biggest-winner-of-data-center-backlash-is-big-tech.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1798486415.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.075066
-    },
-    {
-      "title": "Stocks making the biggest moves Monday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more",
-      "url": "https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1798482119.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.065399
-    },
-    {
-      "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
-      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798481748.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.043084
-    },
-    {
-      "title": "Trump: Cuba was \u2018a direct threat to our homeland\u2019",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798480375.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.041227
-    },
-    {
-      "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-      "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1798480011.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "jobs",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.071309
-    },
-    {
-      "title": "Bayer to resume scheme giving UK patients early access to cancer drugs",
-      "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1798467776.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.048154
-    },
-    {
-      "title": "Trump says he will let export control bill become law without his signature",
-      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1798467673.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.041138
-    },
-    {
-      "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1798467327.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.040684
-    },
-    {
-      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1798467321.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.047456
-    },
-    {
-      "title": "What we know so far about US attack on Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1798466417.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.032928
-    },
-    {
-      "title": "UK 'concerned' after US military strike on Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1798465874.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.032359
+      "base_w": 0.030036
     }
   ],
-  "neutral_stories_24h": 35,
+  "neutral_stories_24h": 27,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
