@@ -1,5 +1,5 @@
 {
-  "generated_ts": 1798601534,
+  "generated_ts": 1798635115,
   "window_hours": 72,
   "note": "Report only. Nothing is removed or re-weighted by this file; the owner decides which sites to drop.",
   "thresholds": {
@@ -14,20 +14,7 @@
       "directional": 2,
       "kept": 28,
       "absorbed": 1,
-      "weight_share_24h": 0.179,
-      "self_conflicts": 0,
-      "cross_conflicts": 0,
-      "cross_checked": 1,
-      "kinds": {},
-      "self_conflict_rate": null,
-      "cross_conflict_rate": null
-    },
-    "CNBC World Markets": {
-      "stories": 25,
-      "directional": 2,
-      "kept": 23,
-      "absorbed": 2,
-      "weight_share_24h": 0.449,
+      "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
       "cross_checked": 0,
@@ -35,23 +22,36 @@
       "self_conflict_rate": null,
       "cross_conflict_rate": null
     },
-    "Guardian Business": {
-      "stories": 16,
-      "directional": 1,
-      "kept": 16,
-      "absorbed": 0,
-      "weight_share_24h": 0.372,
+    "CNBC World Markets": {
+      "stories": 27,
+      "directional": 3,
+      "kept": 25,
+      "absorbed": 2,
+      "weight_share_24h": 1.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
-      "cross_checked": 1,
+      "cross_checked": 0,
+      "kinds": {},
+      "self_conflict_rate": 0.0,
+      "cross_conflict_rate": null
+    },
+    "Guardian Business": {
+      "stories": 18,
+      "directional": 1,
+      "kept": 18,
+      "absorbed": 0,
+      "weight_share_24h": 0.0,
+      "self_conflicts": 0,
+      "cross_conflicts": 0,
+      "cross_checked": 0,
       "kinds": {},
       "self_conflict_rate": null,
       "cross_conflict_rate": null
     },
     "BBC Top Stories": {
-      "stories": 10,
+      "stories": 14,
       "directional": 0,
-      "kept": 10,
+      "kept": 14,
       "absorbed": 0,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
@@ -103,7 +103,7 @@
   },
   "flags": {
     "CNBC World Markets": [
-      "supplies 45% of the 24h directional signal"
+      "supplies 100% of the 24h directional signal"
     ]
   }
 }
