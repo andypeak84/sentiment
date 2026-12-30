@@ -1,6 +1,6 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1798584166,
+  "generated_ts": 1798601534,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
@@ -20,9 +20,79 @@
     }
   },
   "scorers_24h": {
-    "rules": 30
+    "rules": 32
   },
   "headlines": [
+    {
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1798600070.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.572463
+    },
+    {
+      "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798599573.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.375604
+    },
+    {
+      "title": "Iran war live: Trump says US \u2018not fighting very much, just hanging around\u2019",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798588800.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.265822
+    },
+    {
+      "title": "Zelenskyy warns Russia planning significant New Year\u2019s Eve missile attack",
+      "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798586689.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.248411
+    },
+    {
+      "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Reuters",
+      "url": "https://www.cnbc.com/2026/12/29/trump-briefed-israeli-intelligence-cuba-drone-threat.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1798585096.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.354047
+    },
     {
       "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
       "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
@@ -35,7 +105,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.523343
+      "base_w": 0.29974
     },
     {
       "title": "Why has Trump attacked Cuba now?",
@@ -49,7 +119,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.317474
+      "base_w": 0.18183
     },
     {
       "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
@@ -63,7 +133,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.395469
+      "base_w": 0.226501
     },
     {
       "title": "UN Security Council members spar over US strike on Cuba, international law",
@@ -77,7 +147,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.268156
+      "base_w": 0.153584
     },
     {
       "title": "Where can you borrow up to $500 fast?",
@@ -91,7 +161,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.388956
+      "base_w": 0.222771
     },
     {
       "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
@@ -105,7 +175,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.256927
+      "base_w": 0.147153
     },
     {
       "title": "UK PM \u2018can\u2019t support\u2019 but avoids condemning US attack on Cuba",
@@ -119,7 +189,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.224603
+      "base_w": 0.128639
     },
     {
       "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
@@ -133,7 +203,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.208683
+      "base_w": 0.119521
     },
     {
       "title": "Why is Trump doubling down on the Monroe Doctrine now?",
@@ -147,7 +217,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.201743
+      "base_w": 0.115546
     },
     {
       "title": "Russian attack on Ukraine kills three people",
@@ -161,7 +231,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.200851
+      "base_w": 0.115036
     },
     {
       "title": "Cuba posed \u2018direct threat to our homeland\u2019, says Trump after U.S. attacks island",
@@ -175,7 +245,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.199862
+      "base_w": 0.114469
     },
     {
       "title": "Russian attacks kill three in Ukraine\u2019s Zaporizhzhia before prisoner swap",
@@ -189,7 +259,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.133096
+      "base_w": 0.07623
     },
     {
       "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
@@ -203,7 +273,7 @@
       "driver": "rates",
       "reason": "US news reads strong, which is bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.199056
+      "base_w": 0.114007
     },
     {
       "title": "Sanjeev Gupta was once seen as steel\u2019s saviour. Now his empire is collapsing",
@@ -217,7 +287,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.228315
+      "base_w": 0.130766
     },
     {
       "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
@@ -231,7 +301,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.195429
+      "base_w": 0.11193
     },
     {
       "title": "What ties does Cuba have to Russia and China, and could they act?",
@@ -245,7 +315,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.126959
+      "base_w": 0.072715
     },
     {
       "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
@@ -259,7 +329,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.17524
+      "base_w": 0.100367
     },
     {
       "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
@@ -273,7 +343,7 @@
       "driver": "jobs",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.190627
+      "base_w": 0.10918
     },
     {
       "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
@@ -287,7 +357,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.181197
+      "base_w": 0.103779
     },
     {
       "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
@@ -301,7 +371,7 @@
       "driver": "energy",
       "reason": "Energy prices rising or supply tightening: negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.181191
+      "base_w": 0.103775
     },
     {
       "title": "Guidance: Maritime Services Ban and Oil Price Cap: licences and reporting forms",
@@ -315,7 +385,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.255256
+      "base_w": 0.146195
     },
     {
       "title": "Guidance: OFSI General licence INT/2025/5635700",
@@ -329,7 +399,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.255141
+      "base_w": 0.14613
     },
     {
       "title": "Great Britain\u2019s grid operator to spend almost \u00a35bn to keep lights on in 2026",
@@ -343,7 +413,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.172992
+      "base_w": 0.09908
     },
     {
       "title": "CCTV captures moment of US strikes on Cuban shipyard \u2013\u00a0video",
@@ -357,7 +427,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.152104
+      "base_w": 0.087116
     },
     {
       "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
@@ -371,7 +441,7 @@
       "driver": "energy",
       "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.062415
+      "base_w": 0.035748
     },
     {
       "title": "Ukraine on track to connect most renewable energy in almost five years",
@@ -385,7 +455,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.101664
+      "base_w": 0.058227
     },
     {
       "title": "Why has the US struck Cuba and what do we know so far?",
@@ -399,52 +469,10 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.066999
-    },
-    {
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1798508470.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.044057
-    },
-    {
-      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1798503674.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.045327
-    },
-    {
-      "title": "Trump blames Cuba for funding Black Lives Matter protests",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798503486.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.030036
+      "base_w": 0.038373
     }
   ],
-  "neutral_stories_24h": 27,
+  "neutral_stories_24h": 29,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
