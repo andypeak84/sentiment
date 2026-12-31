@@ -1,5 +1,5 @@
 {
-  "generated_ts": 1798674402,
+  "generated_ts": 1798688560,
   "window_hours": 72,
   "note": "Report only. Nothing is removed or re-weighted by this file; the owner decides which sites to drop.",
   "thresholds": {
@@ -23,9 +23,9 @@
       "cross_conflict_rate": null
     },
     "CNBC World Markets": {
-      "stories": 28,
+      "stories": 25,
       "directional": 4,
-      "kept": 26,
+      "kept": 23,
       "absorbed": 2,
       "weight_share_24h": 0.579,
       "self_conflicts": 0,
@@ -66,19 +66,6 @@
       "directional": 0,
       "kept": 2,
       "absorbed": 0,
-      "weight_share_24h": 0.0,
-      "self_conflicts": 0,
-      "cross_conflicts": 0,
-      "cross_checked": 0,
-      "kinds": {},
-      "self_conflict_rate": null,
-      "cross_conflict_rate": null
-    },
-    "CNBC Economy": {
-      "stories": 1,
-      "directional": 0,
-      "kept": 0,
-      "absorbed": 1,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,

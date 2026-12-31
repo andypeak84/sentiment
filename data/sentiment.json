@@ -1,6 +1,6 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1798674402,
+  "generated_ts": 1798688560,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
@@ -20,9 +20,37 @@
     }
   },
   "scorers_24h": {
-    "rules": 29
+    "rules": 28
   },
   "headlines": [
+    {
+      "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798683941.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.344891
+    },
+    {
+      "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798675200.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.260532
+    },
     {
       "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
@@ -35,7 +63,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.450419
+      "base_w": 0.285962
     },
     {
       "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
@@ -49,7 +77,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.365132
+      "base_w": 0.231815
     },
     {
       "title": "Will the US strike on Cuba bolster China\u2019s claim on Taiwan?",
@@ -63,7 +91,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.290265
+      "base_w": 0.184283
     },
     {
       "title": "New Ukraine peace talks possible in January, Kremlin says",
@@ -77,7 +105,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.271916
+      "base_w": 0.172634
     },
     {
       "title": "Trump\u2019s proposed Somalia remittance ban threatens a vital lifeline",
@@ -91,7 +119,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.240229
+      "base_w": 0.152516
     },
     {
       "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
@@ -105,7 +133,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.240221
+      "base_w": 0.152511
     },
     {
       "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
@@ -119,7 +147,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.233922
+      "base_w": 0.148512
     },
     {
       "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
@@ -133,7 +161,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.22855
+      "base_w": 0.145102
     },
     {
       "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
@@ -147,7 +175,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.282071
+      "base_w": 0.179081
     },
     {
       "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
@@ -161,7 +189,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.273716
+      "base_w": 0.173777
     },
     {
       "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
@@ -175,7 +203,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.26333
+      "base_w": 0.167183
     },
     {
       "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
@@ -189,7 +217,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.261712
+      "base_w": 0.166156
     },
     {
       "title": "Millions of Britons risk too-high energy bills if they fail to read meters this week",
@@ -203,7 +231,7 @@
       "driver": "energy",
       "reason": "Energy prices rising or supply tightening: negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.28658
+      "base_w": 0.181944
     },
     {
       "title": "Fundstrat\u2019s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
@@ -217,7 +245,7 @@
       "driver": "rates",
       "reason": "US news reads strong, which is bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.233144
+      "base_w": 0.148018
     },
     {
       "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
@@ -231,7 +259,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.154183
+      "base_w": 0.097887
     },
     {
       "title": "Aldi\u2019s takings in run-up to Christmas flatline despite record 65m transactions",
@@ -245,7 +273,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.198893
+      "base_w": 0.126273
     },
     {
       "title": "Luxury group Kering\u2019s shares fall after CEO says top customers are milked like cows \u2013 business live",
@@ -259,7 +287,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.189334
+      "base_w": 0.120204
     },
     {
       "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
@@ -273,7 +301,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.153892
+      "base_w": 0.097703
     },
     {
       "title": "What reasons are US leaders giving for Cuba strikes?",
@@ -287,7 +315,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.124285
+      "base_w": 0.078906
     },
     {
       "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
@@ -301,7 +329,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.120851
+      "base_w": 0.076726
     },
     {
       "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
@@ -315,7 +343,7 @@
       "driver": "rates",
       "reason": "US news reads strong, which is bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.125727
+      "base_w": 0.079822
     },
     {
       "title": "Angola has renovated its neglected cinemas. So why isn\u2019t everyone happy?",
@@ -329,7 +357,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.142584
+      "base_w": 0.090523
     },
     {
       "title": "Russian attacks on Ukraine kill at least one person, trap miners underground",
@@ -343,7 +371,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.07396
+      "base_w": 0.046956
     },
     {
       "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
@@ -357,7 +385,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.113154
+      "base_w": 0.071839
     },
     {
       "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
@@ -371,7 +399,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.07691
+      "base_w": 0.048829
     },
     {
       "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
@@ -385,52 +413,10 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.089805
-    },
-    {
-      "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798599573.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.03624
-    },
-    {
-      "title": "Iran war live: Trump says US \u2018not fighting very much, just hanging around\u2019",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798588800.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.025648
-    },
-    {
-      "title": "Watch: How people in Cuba feel after US strikes",
-      "url": "https://www.bbc.co.uk/news/videos/c3qjjd9y514eo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1798588468.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.03172
+      "base_w": 0.057015
     }
   ],
-  "neutral_stories_24h": 26,
+  "neutral_stories_24h": 25,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
