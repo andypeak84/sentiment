@@ -1,6 +1,6 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1798775353,
+  "generated_ts": 1798810845,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
@@ -14,15 +14,244 @@
       "articles": 3
     },
     "24h": {
-      "score": -0.859,
+      "score": -0.986,
       "label": "strongly bearish",
-      "articles": 14
+      "articles": 10
     }
   },
   "scorers_24h": {
-    "rules": 53
+    "rules": 50
   },
   "headlines": [
+    {
+      "title": "Iran to host meeting with five regional countries: Why it matters",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798809602.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.384354
+    },
+    {
+      "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+      "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798807979.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.364848
+    },
+    {
+      "title": "Ukraine reports six civilians killed during new year truce with Russia",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798800239.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.284605
+    },
+    {
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Business",
+      "also_reported_by": [
+        "BBC Top Stories",
+        "Guardian Business"
+      ],
+      "published_ts": 1798800230.0,
+      "direction": -1,
+      "confidence": 0.8,
+      "driver": "energy",
+      "reason": "UK gas or energy prices rising, a 26% rise, more than a few percent (owner ruling): negative for the pound, strongly bearish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.497915
+    },
+    {
+      "title": "Ra\u00fal Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1798800097.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.354139
+    },
+    {
+      "title": "Cuba ready for \u2018serious\u2019 US talks after attack: What do Havana, Trump want?",
+      "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798799821.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.280813
+    },
+    {
+      "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+      "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798799460.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.277579
+    },
+    {
+      "title": "Energy bills shock and savings tax changes: the key dates for British households in early 2027",
+      "url": "https://www.theguardian.com/money/2027/jan/01/energy-bills-shock-savings-tax-changes-uk-households-2027",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1798797617.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "energy",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.457867
+    },
+    {
+      "title": "Energy bills are soaring - here are four things you can do",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Business",
+      "also_reported_by": [
+        "BBC Top Stories"
+      ],
+      "published_ts": 1798794944.0,
+      "direction": -1,
+      "confidence": 0.8,
+      "driver": "energy",
+      "reason": "UK gas or energy prices rising, a big rise (owner ruling): negative for the pound, strongly bearish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.42023
+    },
+    {
+      "title": "Subsidiary of veterinary group \u2018unlawfully\u2019 collected direct debits from pet owners, legal filings set out",
+      "url": "https://www.theguardian.com/business/2027/jan/01/subsidiary-of-veterinary-group-unlawfully-collected-direct-debits-from-pet-owners-legal-filings-set-out",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1798794015.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.407887
+    },
+    {
+      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1798790730.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.314638
+    },
+    {
+      "title": "\u2018I\u2019ve completely stopped using the oven\u2019: how British households cope with ever-higher energy bills",
+      "url": "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1798790414.0,
+      "direction": -1,
+      "confidence": 0.55,
+      "driver": "energy",
+      "reason": "UK gas or energy prices rising, a rise of unstated size (owner ruling): negative for the pound, bearish for GBP/USD.",
+      "in_24h": true,
+      "base_w": 0.363374
+    },
+    {
+      "title": "Latin America\u2019s failure to stand together on Cuba emboldens Trump",
+      "url": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798787198.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.187282
+    },
+    {
+      "title": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
+      "url": "https://www.theguardian.com/money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1798786814.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "energy",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.32373
+    },
+    {
+      "title": "Could you be entitled to a \u00a3100 energy payment?",
+      "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Business",
+      "also_reported_by": [],
+      "published_ts": 1798784288.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "energy",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.298524
+    },
+    {
+      "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+      "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1798779610.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "growth",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.256911
+    },
     {
       "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
       "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
@@ -35,7 +264,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.335837
+      "base_w": 0.10752
     },
     {
       "title": "Trump announces 15 percent tariff on copper imports to US",
@@ -49,7 +278,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.312754
+      "base_w": 0.10013
     },
     {
       "title": "Four things to consider as energy prices soar",
@@ -65,7 +294,7 @@
       "driver": "energy",
       "reason": "UK gas or energy prices rising, a big rise (owner ruling): negative for the pound, strongly bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.540183
+      "base_w": 0.172943
     },
     {
       "title": "European leaders address war, economic challenges in New Year messages",
@@ -79,7 +308,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.291932
+      "base_w": 0.093464
     },
     {
       "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
@@ -93,7 +322,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.265956
+      "base_w": 0.085148
     },
     {
       "title": "Trump says \u2018nothing imminent\u2019 planned on Iran, Tehran warns \u2018ready for war\u2019",
@@ -107,7 +336,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.265461
+      "base_w": 0.084989
     },
     {
       "title": "Danes brave icy North Sea for New Year\u2019s Eve swim",
@@ -121,24 +350,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.260733
-    },
-    {
-      "title": "Energy bills rise for millions as new price cap kicks in",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Business",
-      "also_reported_by": [
-        "BBC Top Stories",
-        "Guardian Business"
-      ],
-      "published_ts": 1798761815.0,
-      "direction": -1,
-      "confidence": 0.55,
-      "driver": "energy",
-      "reason": "UK gas or energy prices rising, a rise of unstated size (owner ruling): negative for the pound, bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.453335
+      "base_w": 0.083476
     },
     {
       "title": "Iran war live: Trump says \u2018nothing imminent\u2019 on Iran as US weighs options",
@@ -152,7 +364,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.257268
+      "base_w": 0.082366
     },
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -168,7 +380,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.314997
+      "base_w": 0.100848
     },
     {
       "title": "Planning\u00a0commission\u00a0approves Trump's DC golf course project despite overwhelming public opposition",
@@ -182,7 +394,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.377015
+      "base_w": 0.120704
     },
     {
       "title": "China\u2019s Xi urges Taiwanese to support \u2018reunification\u2019 in New Year address",
@@ -196,7 +408,21 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.251109
+      "base_w": 0.080394
+    },
+    {
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "title_withheld": false,
+      "source": "Guardian Business",
+      "also_reported_by": [],
+      "published_ts": 1798759227.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "politics",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.133572
     },
     {
       "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
@@ -210,7 +436,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.215421
+      "base_w": 0.068968
     },
     {
       "title": "Trump hikes Canada auto tariffs to 35%",
@@ -224,7 +450,7 @@
       "driver": "rates",
       "reason": "US news reads strong, which is bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.309869
+      "base_w": 0.099207
     },
     {
       "title": "Trump says US working to get stranded Americans out of Cuba",
@@ -238,7 +464,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.248669
+      "base_w": 0.079613
     },
     {
       "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
@@ -252,7 +478,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.208729
+      "base_w": 0.066826
     },
     {
       "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
@@ -266,7 +492,7 @@
       "driver": "energy",
       "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.246844
+      "base_w": 0.079029
     },
     {
       "title": "Copper prices jump the most since July 2025 after Trump\u2019s 15% tariff",
@@ -280,7 +506,7 @@
       "driver": "inflation",
       "reason": "US news reads strong, which is bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.225741
+      "base_w": 0.072272
     },
     {
       "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
@@ -294,7 +520,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.149584
+      "base_w": 0.04789
     },
     {
       "title": "FCC approves second US data centre project in space",
@@ -308,7 +534,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.145877
+      "base_w": 0.046703
     },
     {
       "title": "Investor Dan Niles likes these four stocks in 2027 \u2014 and cash. Here's why",
@@ -322,7 +548,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.21166
+      "base_w": 0.067764
     },
     {
       "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
@@ -336,7 +562,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.133834
+      "base_w": 0.042848
     },
     {
       "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
@@ -350,7 +576,7 @@
       "driver": "housing",
       "reason": "House prices (owner ruling): not a currency driver, neutral for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.195412
+      "base_w": 0.062562
     },
     {
       "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
@@ -364,7 +590,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.187656
+      "base_w": 0.060079
     },
     {
       "title": "Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC",
@@ -378,7 +604,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.21029
+      "base_w": 0.067326
     },
     {
       "title": "2026 in review: Wars, elections and the year\u2019s biggest stories",
@@ -392,7 +618,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.116035
+      "base_w": 0.03715
     },
     {
       "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
@@ -406,7 +632,7 @@
       "driver": "energy",
       "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.202587
+      "base_w": 0.06486
     },
     {
       "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
@@ -420,7 +646,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.103187
+      "base_w": 0.033036
     },
     {
       "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
@@ -434,7 +660,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.102767
+      "base_w": 0.032902
     },
     {
       "title": "Burnham\u2019s \u2018growth in every postcode\u2019 goal will fail unless less is spent in London, says thinktank",
@@ -448,7 +674,7 @@
       "driver": "growth",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.175628
+      "base_w": 0.056228
     },
     {
       "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
@@ -462,7 +688,7 @@
       "driver": "rates",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.1737
+      "base_w": 0.055611
     },
     {
       "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
@@ -476,7 +702,7 @@
       "driver": "inflation",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.171292
+      "base_w": 0.05484
     },
     {
       "title": "Energy bills jump: how to switch providers and is it worth it?",
@@ -490,7 +716,7 @@
       "driver": "energy",
       "reason": "UK gas or energy prices rising, a big rise (owner ruling): negative for the pound, strongly bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.161818
+      "base_w": 0.051807
     },
     {
       "title": "Longest winning streak for FTSE 100 since 1989 - but can it last?",
@@ -504,280 +730,10 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.146528
-    },
-    {
-      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1798722141.0,
-      "direction": -1,
-      "confidence": 0.7,
-      "driver": "energy",
-      "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.108781
-    },
-    {
-      "title": "FTSE 100 equals its best annual streak ever; Oil price jumps 5% as Trump \u2018weighs fresh attacks on Iran\u2019 - business live",
-      "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1798721348.0,
-      "direction": -1,
-      "confidence": 0.7,
-      "driver": "energy",
-      "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.123722
-    },
-    {
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1798720397.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.085717
-    },
-    {
-      "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
-      "url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1798720146.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.102035
-    },
-    {
-      "title": "Energy price cap expected to fall by just 1% in April due to cost of grid upgrades",
-      "url": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1798718977.0,
-      "direction": 1,
-      "confidence": 0.5,
-      "driver": "energy",
-      "reason": "Energy prices falling or supply easing: positive for the pound, bullish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.114658
-    },
-    {
-      "title": "How much worse can it get for Trump in 2027? | Politics Weekly America",
-      "url": "https://www.theguardian.com/politics/video/2026/dec/31/trump-2027-what-to-expect-politics-weekly-america",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1798718450.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.112735
-    },
-    {
-      "title": "U.S. stocks outperformed the rest of the world in 2026. Will they keep dominating in 2027?",
-      "url": "https://www.cnbc.com/2026/12/31/us-stocks-outperformed-in-2026-will-they-dominate-in-2027-.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1798717501.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.093732
-    },
-    {
-      "title": "Turkiye expects return to F-35 programme after removal of S-400s",
-      "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798716544.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.060598
-    },
-    {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [],
-      "published_ts": 1798716336.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.075244
-    },
-    {
-      "title": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
-      "url": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798715901.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.05936
-    },
-    {
-      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-      "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1798712825.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.094117
-    },
-    {
-      "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-      "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1798712247.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.079189
-    },
-    {
-      "title": "What\u2019s next for the global economy in 2027?",
-      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798710971.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "growth",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.050675
-    },
-    {
-      "title": "Household energy bills forecast to fall in spring - but by just 1%",
-      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Business",
-      "also_reported_by": [
-        "BBC Top Stories"
-      ],
-      "published_ts": 1798708919.0,
-      "direction": 1,
-      "confidence": 0.5,
-      "driver": "energy",
-      "reason": "Energy prices falling or supply easing: positive for the pound, bullish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.083029
-    },
-    {
-      "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1798707545.0,
-      "direction": -1,
-      "confidence": 0.7,
-      "driver": "energy",
-      "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.068098
-    },
-    {
-      "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798706361.0,
-      "direction": -1,
-      "confidence": 0.7,
-      "driver": "energy",
-      "reason": "Iran-linked oil disruption (owner: especially negative for the pound): negative for the pound, bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.043706
-    },
-    {
-      "title": "The five-minute task you can do before 2027 to save on energy bills",
-      "url": "https://news.sky.com/story/five-minute-task-to-do-before-2027-to-save-money-on-energy-bills-13628840",
-      "title_withheld": false,
-      "source": "Sky News Business",
-      "also_reported_by": [],
-      "published_ts": 1798704780.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "energy",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.072702
-    },
-    {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [
-        "BBC Business"
-      ],
-      "published_ts": 1798701623.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.046927
-    },
-    {
-      "title": "Chinese engines are powering new wave of Russian drones, experts say",
-      "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1798693243.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.050207
+      "base_w": 0.046912
     }
   ],
-  "neutral_stories_24h": 40,
+  "neutral_stories_24h": 41,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,

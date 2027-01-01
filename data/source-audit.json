@@ -1,5 +1,5 @@
 {
-  "generated_ts": 1798775353,
+  "generated_ts": 1798810845,
   "window_hours": 72,
   "note": "Report only. Nothing is removed or re-weighted by this file; the owner decides which sites to drop.",
   "thresholds": {
@@ -10,84 +10,71 @@
   },
   "sources": {
     "Al Jazeera": {
-      "stories": 42,
-      "directional": 2,
-      "kept": 42,
+      "stories": 45,
+      "directional": 1,
+      "kept": 45,
       "absorbed": 0,
-      "weight_share_24h": 0.019,
+      "weight_share_24h": 0.0,
+      "self_conflicts": 0,
+      "cross_conflicts": 0,
+      "cross_checked": 0,
+      "kinds": {},
+      "self_conflict_rate": null,
+      "cross_conflict_rate": null
+    },
+    "Guardian Business": {
+      "stories": 25,
+      "directional": 8,
+      "kept": 23,
+      "absorbed": 2,
+      "weight_share_24h": 0.226,
+      "self_conflicts": 7,
+      "cross_conflicts": 0,
+      "cross_checked": 3,
+      "kinds": {},
+      "self_conflict_rate": 0.875,
+      "cross_conflict_rate": 0.0
+    },
+    "CNBC World Markets": {
+      "stories": 25,
+      "directional": 9,
+      "kept": 22,
+      "absorbed": 3,
+      "weight_share_24h": 0.087,
       "self_conflicts": 0,
       "cross_conflicts": 0,
       "cross_checked": 1,
       "kinds": {},
-      "self_conflict_rate": null,
+      "self_conflict_rate": 0.0,
       "cross_conflict_rate": null
     },
-    "CNBC World Markets": {
-      "stories": 28,
-      "directional": 10,
-      "kept": 25,
-      "absorbed": 3,
-      "weight_share_24h": 0.286,
-      "self_conflicts": 0,
-      "cross_conflicts": 0,
-      "cross_checked": 3,
-      "kinds": {},
-      "self_conflict_rate": 0.0,
-      "cross_conflict_rate": 0.0
-    },
-    "Guardian Business": {
-      "stories": 26,
-      "directional": 8,
-      "kept": 24,
-      "absorbed": 2,
-      "weight_share_24h": 0.254,
-      "self_conflicts": 6,
-      "cross_conflicts": 1,
-      "cross_checked": 4,
-      "kinds": {},
-      "self_conflict_rate": 0.75,
-      "cross_conflict_rate": 0.25
-    },
     "BBC Top Stories": {
-      "stories": 18,
-      "directional": 3,
+      "stories": 20,
+      "directional": 5,
       "kept": 15,
-      "absorbed": 3,
+      "absorbed": 5,
       "weight_share_24h": 0.0,
-      "self_conflicts": 3,
+      "self_conflicts": 4,
       "cross_conflicts": 0,
       "cross_checked": 0,
       "kinds": {},
-      "self_conflict_rate": 1.0,
+      "self_conflict_rate": 0.8,
       "cross_conflict_rate": null
     },
     "BBC Business": {
-      "stories": 5,
-      "directional": 3,
-      "kept": 3,
-      "absorbed": 2,
-      "weight_share_24h": 0.442,
-      "self_conflicts": 3,
-      "cross_conflicts": 1,
+      "stories": 8,
+      "directional": 5,
+      "kept": 5,
+      "absorbed": 3,
+      "weight_share_24h": 0.688,
+      "self_conflicts": 4,
+      "cross_conflicts": 0,
       "cross_checked": 3,
       "kinds": {},
-      "self_conflict_rate": 1.0,
-      "cross_conflict_rate": 0.333
+      "self_conflict_rate": 0.8,
+      "cross_conflict_rate": 0.0
     },
     "Sky News Business": {
-      "stories": 2,
-      "directional": 0,
-      "kept": 2,
-      "absorbed": 0,
-      "weight_share_24h": 0.0,
-      "self_conflicts": 0,
-      "cross_conflicts": 0,
-      "cross_checked": 0,
-      "kinds": {},
-      "self_conflict_rate": null,
-      "cross_conflict_rate": null
-    },
-    "HM Treasury": {
       "stories": 2,
       "directional": 0,
       "kept": 2,
@@ -103,14 +90,14 @@
   },
   "flags": {
     "BBC Top Stories": [
-      "contradicts itself in 3 of 3 directional stories"
+      "contradicts itself in 4 of 5 directional stories"
     ],
     "BBC Business": [
-      "contradicts itself in 3 of 3 directional stories",
-      "supplies 44% of the 24h directional signal"
+      "contradicts itself in 4 of 5 directional stories",
+      "supplies 69% of the 24h directional signal"
     ],
     "Guardian Business": [
-      "contradicts itself in 6 of 8 directional stories"
+      "contradicts itself in 7 of 8 directional stories"
     ]
   }
 }
