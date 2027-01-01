@@ -1,5 +1,5 @@
 {
-  "generated_ts": 1798810845,
+  "generated_ts": 1798843543,
   "window_hours": 72,
   "note": "Report only. Nothing is removed or re-weighted by this file; the owner decides which sites to drop.",
   "thresholds": {
@@ -10,9 +10,9 @@
   },
   "sources": {
     "Al Jazeera": {
-      "stories": 45,
+      "stories": 40,
       "directional": 1,
-      "kept": 45,
+      "kept": 40,
       "absorbed": 0,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
@@ -22,36 +22,36 @@
       "self_conflict_rate": null,
       "cross_conflict_rate": null
     },
-    "Guardian Business": {
-      "stories": 25,
-      "directional": 8,
-      "kept": 23,
-      "absorbed": 2,
-      "weight_share_24h": 0.226,
-      "self_conflicts": 7,
-      "cross_conflicts": 0,
-      "cross_checked": 3,
-      "kinds": {},
-      "self_conflict_rate": 0.875,
-      "cross_conflict_rate": 0.0
-    },
     "CNBC World Markets": {
       "stories": 25,
       "directional": 9,
       "kept": 22,
       "absorbed": 3,
-      "weight_share_24h": 0.087,
+      "weight_share_24h": 0.0,
       "self_conflicts": 0,
       "cross_conflicts": 0,
-      "cross_checked": 1,
+      "cross_checked": 0,
       "kinds": {},
       "self_conflict_rate": 0.0,
       "cross_conflict_rate": null
     },
+    "Guardian Business": {
+      "stories": 25,
+      "directional": 8,
+      "kept": 23,
+      "absorbed": 2,
+      "weight_share_24h": 0.186,
+      "self_conflicts": 7,
+      "cross_conflicts": 0,
+      "cross_checked": 1,
+      "kinds": {},
+      "self_conflict_rate": 0.875,
+      "cross_conflict_rate": null
+    },
     "BBC Top Stories": {
-      "stories": 20,
+      "stories": 21,
       "directional": 5,
-      "kept": 15,
+      "kept": 16,
       "absorbed": 5,
       "weight_share_24h": 0.0,
       "self_conflicts": 4,
@@ -66,7 +66,7 @@
       "directional": 5,
       "kept": 5,
       "absorbed": 3,
-      "weight_share_24h": 0.688,
+      "weight_share_24h": 0.814,
       "self_conflicts": 4,
       "cross_conflicts": 0,
       "cross_checked": 3,
@@ -75,9 +75,9 @@
       "cross_conflict_rate": 0.0
     },
     "Sky News Business": {
-      "stories": 2,
+      "stories": 3,
       "directional": 0,
-      "kept": 2,
+      "kept": 3,
       "absorbed": 0,
       "weight_share_24h": 0.0,
       "self_conflicts": 0,
@@ -94,7 +94,7 @@
     ],
     "BBC Business": [
       "contradicts itself in 4 of 5 directional stories",
-      "supplies 69% of the 24h directional signal"
+      "supplies 81% of the 24h directional signal"
     ],
     "Guardian Business": [
       "contradicts itself in 7 of 8 directional stories"
