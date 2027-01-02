@@ -1,6 +1,6 @@
 {
   "pair": "GBP/USD",
-  "generated_ts": 1798843543,
+  "generated_ts": 1798860632,
   "scale": "-1 = strongly bearish for GBP/USD, +1 = strongly bullish",
   "windows": {
     "1h": {
@@ -16,13 +16,125 @@
     "24h": {
       "score": -1.0,
       "label": "strongly bearish",
-      "articles": 4
+      "articles": 3
     }
   },
   "scorers_24h": {
-    "rules": 35
+    "rules": 31
   },
   "headlines": [
+    {
+      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "title_withheld": false,
+      "source": "CNBC World Markets",
+      "also_reported_by": [],
+      "published_ts": 1798854464.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.492242
+    },
+    {
+      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+      "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1798854445.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.409951
+    },
+    {
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1798846966.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.322478
+    },
+    {
+      "title": "Trump says US and Israel have resumed strikes on Iran",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798846960.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.257933
+    },
+    {
+      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798846645.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.255339
+    },
+    {
+      "title": "Celebration and fear collide on Cuba\u2019s revolutionary anniversary",
+      "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798846377.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.253152
+    },
+    {
+      "title": "The Papers: 'Nigel weds in secret' and 'Power struggle over oil'",
+      "url": "https://www.bbc.co.uk/news/articles/cw4ggk8534dxo?at_medium=RSS&at_campaign=rss",
+      "title_withheld": false,
+      "source": "BBC Top Stories",
+      "also_reported_by": [],
+      "published_ts": 1798845701.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "energy",
+      "reason": "No clear strong/weak signal in headline.",
+      "in_24h": true,
+      "base_w": 0.30965
+    },
+    {
+      "title": "Iran fires missiles after new joint US-Israeli attack",
+      "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+      "title_withheld": false,
+      "source": "Al Jazeera",
+      "also_reported_by": [],
+      "published_ts": 1798845296.0,
+      "direction": 0,
+      "confidence": 0.0,
+      "driver": "other",
+      "reason": "No economic subject in the headline.",
+      "in_24h": true,
+      "base_w": 0.244521
+    },
     {
       "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
       "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
@@ -35,7 +147,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.447386
+      "base_w": 0.258535
     },
     {
       "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
@@ -49,7 +161,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.491185
+      "base_w": 0.283846
     },
     {
       "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
@@ -63,7 +175,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.401773
+      "base_w": 0.232176
     },
     {
       "title": "Thousands take part in Dutch new year dive into sea",
@@ -77,7 +189,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.291123
+      "base_w": 0.168234
     },
     {
       "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
@@ -91,7 +203,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.326263
+      "base_w": 0.188541
     },
     {
       "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
@@ -105,7 +217,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.179138
+      "base_w": 0.10352
     },
     {
       "title": "Iran to host meeting with five regional countries: Why it matters",
@@ -119,7 +231,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.134594
+      "base_w": 0.077779
     },
     {
       "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
@@ -133,7 +245,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.127764
+      "base_w": 0.073832
     },
     {
       "title": "Ukraine reports six civilians killed during new year truce with Russia",
@@ -147,7 +259,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.099664
+      "base_w": 0.057594
     },
     {
       "title": "Energy bills rise for millions as price cap jumps by 26%",
@@ -163,7 +275,7 @@
       "driver": "energy",
       "reason": "UK gas or energy prices rising, a 26% rise, more than a few percent (owner ruling): negative for the pound, strongly bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.174362
+      "base_w": 0.10076
     },
     {
       "title": "Ra\u00fal Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
@@ -177,7 +289,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.124014
+      "base_w": 0.071665
     },
     {
       "title": "Cuba ready for \u2018serious\u2019 US talks after attack: What do Havana, Trump want?",
@@ -191,7 +303,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.098336
+      "base_w": 0.056826
     },
     {
       "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
@@ -205,7 +317,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.097204
+      "base_w": 0.056172
     },
     {
       "title": "Energy bills shock and savings tax changes: the key dates for British households in early 2027",
@@ -219,7 +331,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.160338
+      "base_w": 0.092656
     },
     {
       "title": "Energy bills are soaring - here are four things you can do",
@@ -235,7 +347,7 @@
       "driver": "energy",
       "reason": "UK gas or energy prices rising, a big rise (owner ruling): negative for the pound, strongly bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.147158
+      "base_w": 0.085039
     },
     {
       "title": "Subsidiary of veterinary group \u2018unlawfully\u2019 collected direct debits from pet owners, legal filings set out",
@@ -249,7 +361,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.142835
+      "base_w": 0.082542
     },
     {
       "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
@@ -263,7 +375,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.110181
+      "base_w": 0.063671
     },
     {
       "title": "\u2018I\u2019ve completely stopped using the oven\u2019: how British households cope with ever-higher energy bills",
@@ -277,7 +389,7 @@
       "driver": "energy",
       "reason": "UK gas or energy prices rising, a rise of unstated size (owner ruling): negative for the pound, bearish for GBP/USD.",
       "in_24h": true,
-      "base_w": 0.127248
+      "base_w": 0.073534
     },
     {
       "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
@@ -291,7 +403,7 @@
       "driver": "politics",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.119591
+      "base_w": 0.069109
     },
     {
       "title": "Latin America\u2019s failure to stand together on Cuba emboldens Trump",
@@ -305,7 +417,7 @@
       "driver": "other",
       "reason": "No economic subject in the headline.",
       "in_24h": true,
-      "base_w": 0.065583
+      "base_w": 0.037899
     },
     {
       "title": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
@@ -319,7 +431,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.113365
+      "base_w": 0.065511
     },
     {
       "title": "Could you be entitled to a \u00a3100 energy payment?",
@@ -333,7 +445,7 @@
       "driver": "energy",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.104538
+      "base_w": 0.06041
     },
     {
       "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
@@ -347,182 +459,10 @@
       "driver": "growth",
       "reason": "No clear strong/weak signal in headline.",
       "in_24h": true,
-      "base_w": 0.089966
-    },
-    {
-      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-      "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798769905.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.037652
-    },
-    {
-      "title": "Trump announces 15 percent tariff on copper imports to US",
-      "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798767686.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "politics",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.035064
-    },
-    {
-      "title": "Four things to consider as energy prices soar",
-      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Business",
-      "also_reported_by": [
-        "BBC Top Stories"
-      ],
-      "published_ts": 1798767277.0,
-      "direction": -1,
-      "confidence": 0.8,
-      "driver": "energy",
-      "reason": "UK gas or energy prices rising, a big rise (owner ruling): negative for the pound, strongly bearish for GBP/USD.",
-      "in_24h": true,
-      "base_w": 0.060562
-    },
-    {
-      "title": "European leaders address war, economic challenges in New Year messages",
-      "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798765539.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.03273
-    },
-    {
-      "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
-      "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798762635.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "politics",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.029817
-    },
-    {
-      "title": "Trump says \u2018nothing imminent\u2019 planned on Iran, Tehran warns \u2018ready for war\u2019",
-      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798762577.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.029762
-    },
-    {
-      "title": "Danes brave icy North Sea for New Year\u2019s Eve swim",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798762017.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.029232
-    },
-    {
-      "title": "Iran war live: Trump says \u2018nothing imminent\u2019 on Iran as US weighs options",
-      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798761600.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.028843
-    },
-    {
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "title_withheld": false,
-      "source": "BBC Top Stories",
-      "also_reported_by": [
-        "BBC Business"
-      ],
-      "published_ts": 1798760955.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "politics",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.035315
-    },
-    {
-      "title": "Planning\u00a0commission\u00a0approves Trump's DC golf course project despite overwhelming public opposition",
-      "url": "https://www.cnbc.com/2026/12/31/planning-commission-approves-trumps-dc-golf-course-despite-opposition.html",
-      "title_withheld": false,
-      "source": "CNBC World Markets",
-      "also_reported_by": [],
-      "published_ts": 1798760874.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.042269
-    },
-    {
-      "title": "China\u2019s Xi urges Taiwanese to support \u2018reunification\u2019 in New Year address",
-      "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-      "title_withheld": false,
-      "source": "Al Jazeera",
-      "also_reported_by": [],
-      "published_ts": 1798760845.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "other",
-      "reason": "No economic subject in the headline.",
-      "in_24h": true,
-      "base_w": 0.028153
-    },
-    {
-      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-      "title_withheld": false,
-      "source": "Guardian Business",
-      "also_reported_by": [],
-      "published_ts": 1798759227.0,
-      "direction": 0,
-      "confidence": 0.0,
-      "driver": "politics",
-      "reason": "No clear strong/weak signal in headline.",
-      "in_24h": true,
-      "base_w": 0.046775
+      "base_w": 0.05199
     }
   ],
-  "neutral_stories_24h": 31,
+  "neutral_stories_24h": 28,
   "headlines_note": "Same-story duplicates are merged and counted once. Each headline is shown with its source, link and our own reason; headline text belongs to its publisher.",
   "feeds": {
     "ok": 11,
